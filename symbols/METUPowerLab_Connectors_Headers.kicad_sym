@@ -3215,6 +3215,9 @@
 		(pin_numbers
 			(hide no)
 		)
+		(pin_names
+			(hide yes)
+		)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
