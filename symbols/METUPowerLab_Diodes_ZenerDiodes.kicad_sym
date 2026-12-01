@@ -73,7 +73,7 @@
 				(hide yes)
 			)
 		)
-		(property "Zener Voltage" "12V (11.4V to 12.7V @ 5mA)"
+		(property "Zener Voltage" "12V"
 			(at 0 -3.81 0)
 			(show_name yes)
 			(do_not_autoplace no)
@@ -81,6 +81,15 @@
 				(font
 					(size 1 1)
 				)
+			)
+		)
+		(property "Zener Voltage Range" "11.4V to 12.7V @ 5mA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "Power" "300mW"
