@@ -97,7 +97,7 @@ KEY_RATING_FIELDS = {
     "Power", "Tolerance", "Voltage Rating", "Current Rating", "Saturation Current",
     "Impedance @ Frequency", "VDS", "ID", "RDSon", "DC Reverse Voltage",
     "Reverse Standoff Voltage", "Clamping Voltage", "Current - Hold", "Current - Trip",
-    "Forward Voltage", "Load Capacitance", "Output Voltage", "Voltage Input Rating",
+    "Forward Voltage", "Zener Voltage", "Load Capacitance", "Output Voltage", "Voltage Input Rating",
 }
 
 GRID = 1.27

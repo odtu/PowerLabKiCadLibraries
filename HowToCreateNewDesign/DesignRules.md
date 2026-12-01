@@ -119,6 +119,7 @@ Any pad whose job is primarily heat spreading or carrying high current — a shi
     | GaN power stages | `Voltage Rating`, `Current Rating`, `RDSon` (name shown) |
     | Schottky diodes | `DC Reverse Voltage`, `Current Rating` |
     | TVS diodes | `Reverse Standoff Voltage`, `Clamping Voltage` (name shown) |
+    | Zener diodes | `Zener Voltage`, `Power` (name shown) |
     | PTC fuses | `Current - Hold`, `Current - Trip` (name shown) |
     | LEDs | `Forward Voltage`, `Current Rating` |
     | Crystals | `Load Capacitance` (name shown; the Value already is the frequency) |
