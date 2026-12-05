@@ -83,7 +83,8 @@ RULES = OrderedDict([
     ("fp-npth-signal", (WARNING, "np_thru_hole pads are for mechanical holes only (should have no pad number)")),
     ("fp-pad-size", (ERROR, "Pads must have a positive size; holes must have a drill smaller than the pad")),
     ("fp-annular-ring", (WARNING, "Plated holes should have an annular ring of at least 0.1 mm")),
-    ("fp-pad-overlap", (ERROR, "Copper pads with different numbers must not overlap (that is a short)")),
+    ("fp-pad-overlap", (ERROR, "Copper pads with different numbers must not overlap (that is a short); "
+                               "exactly stacked identical pads are one land with two pin numbers and allowed")),
     ("fp-pad-clearance", (WARNING, "Copper pads with different numbers should be at least 0.15 mm apart (PCBWay standard)")),
 ])
 
@@ -910,13 +911,25 @@ def _drill_size(pad):
     return (d[0], d[1] if len(d) > 1 else d[0])
 
 
+def _stacked(a, b):
+    """True if two pads are drawn exactly on top of each other: same type, shape, position,
+    size, angle, layers and drill. That is one land with two pin numbers (e.g. a USB-C
+    receptacle's GND A1/B12 and VBUS A4/B9 pairs), not a short."""
+    return (a.type == b.type and a.shape == b.shape and a.at is not None and b.at is not None
+            and len(a.size) == len(b.size) and all(feq(p, q) for p, q in zip(a.size, b.size))
+            and all(feq(p, q) for p, q in zip(a.at, b.at))
+            and feq(a.rot % 360, b.rot % 360)
+            and set(a.layers) == set(b.layers) and _drill_size(a) == _drill_size(b))
+
+
 def _min_pin_gap(pads):
-    """Smallest edge-to-edge gap between copper pads with different numbers (inf if none)."""
+    """Smallest edge-to-edge gap between copper pads with different numbers (inf if none).
+    Exactly stacked pads are one land, so they don't count."""
     copper = [p for p in pads if p.number and p.type in ("smd", "thru_hole") and len(p.size) >= 2 and p.at]
     best = float("inf")
     for i, a in enumerate(copper):
         for b in copper[i + 1:]:
-            if a.number != b.number and _copper_sides(a) & _copper_sides(b):
+            if a.number != b.number and _copper_sides(a) & _copper_sides(b) and not _stacked(a, b):
                 g = _copper_gap(a, b)
                 if g is not None:
                     best = min(best, g)
@@ -1117,7 +1130,7 @@ def check_footprint_file(path, rep):
     shorts, tight = [], []
     for i, a in enumerate(copper):
         for b in copper[i + 1:]:
-            if a.number == b.number or not (_copper_sides(a) & _copper_sides(b)):
+            if a.number == b.number or not (_copper_sides(a) & _copper_sides(b)) or _stacked(a, b):
                 continue
             gap = _copper_gap(a, b)
             if gap is None:
