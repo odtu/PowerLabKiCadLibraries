@@ -37,7 +37,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.littelfuse.com/products/fuses/axial-radial-thru-hole-fuses/pico-fuses/251_253"
+		(property "Datasheet" "https://www.littelfuse.com/assetdocs/fuse-251-datasheet?assetguid=F47A0BB7-8EDE-4679-9646-7114C3787688"
 			(at 0 0 0)
 			(effects
 				(font
@@ -74,21 +74,19 @@
 			)
 		)
 		(property "Current Rating" "1.5A"
-			(at 0 0 0)
+			(at 0 -3.81 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Voltage Rating" "125V"
-			(at 0 0 0)
+			(at 0 -5.334 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Resistance - Initial" "82.3 mOhms"
@@ -127,7 +125,7 @@
 				(hide yes)
 			)
 		)
-		(property "Digi-Key Number" ""
+		(property "Digi-Key Number" "F6001CT-ND"
 			(at 0 0 0)
 			(effects
 				(font
@@ -136,7 +134,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser Number" ""
+		(property "Mouser Number" "576-025101.5NRT1L"
 			(at 0 0 0)
 			(effects
 				(font
