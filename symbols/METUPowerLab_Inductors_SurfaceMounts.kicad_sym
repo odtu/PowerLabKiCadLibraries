@@ -1231,7 +1231,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM32ER61A107ME20-01.pdf"
+		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/74404063330.pdf"
 			(at 0 0 0)
 			(effects
 				(font
