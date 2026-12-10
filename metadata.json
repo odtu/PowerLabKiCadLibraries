@@ -13,13 +13,13 @@
     "resources": {},
     "versions": [
         {
-            "version": "2.4.0",
+            "version": "2.4.1",
             "status": "stable",
             "kicad_version": "10.0",
             "download_url": "https://github.com/odtu/PowerLabKiCadLibraries/raw/main/PowerLabKiCadLibraries.zip",
-            "download_sha256": "d7957f149e24d1ae3ce1a947d45171bdd7615e6af962c46c017466b085ae9fe6",
-            "download_size": 15889557,
-            "install_size": 99377588
+            "download_sha256": "0aa8a172a88b7e8f086f02a44b90601242bb92e8d98393b1617d800fca2f2811",
+            "download_size": 15889600,
+            "install_size": 99381286
         }
     ]
 }
