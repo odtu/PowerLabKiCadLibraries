@@ -311,7 +311,10 @@
 	)
 	(symbol "100 mA 60V"
 		(pin_numbers
-			(hide no)
+			(hide yes)
+		)
+		(pin_names
+			(hide yes)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)

@@ -7,7 +7,7 @@
 **Symbols, footprints and 3D models for power electronics design in KiCad.**
 
 [![KiCad 10](https://img.shields.io/badge/KiCad-10.0%2B-314CB0?logo=kicad&logoColor=white)](https://www.kicad.org/)
-[![Version](https://img.shields.io/badge/version-2.3.0-2ea44f)](metadata.json)
+[![Version](https://img.shields.io/badge/version-2.4.0-2ea44f)](metadata.json)
 [![Library checks](https://github.com/odtu/PowerLabKiCadLibraries/actions/workflows/library-checks.yml/badge.svg)](https://github.com/odtu/PowerLabKiCadLibraries/actions/workflows/library-checks.yml)
 [![License: CERN-OHL-S-2.0](https://img.shields.io/badge/license-CERN--OHL--S--2.0-blue)](license.txt)
 
