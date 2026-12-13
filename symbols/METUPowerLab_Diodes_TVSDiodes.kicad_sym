@@ -1267,7 +1267,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "TVS Diode 0402"
+		(property "Description" "TVS Diode X1SON-2"
 			(at 0 0 0)
 			(effects
 				(font
