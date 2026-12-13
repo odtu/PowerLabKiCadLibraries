@@ -1249,7 +1249,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "METUPowerLab_Diodes_TVSDiodes:X1SON-2_DPY0002A"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1267,7 +1267,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "TVS Diode 0402"
+		(property "Description" "TVS Diode X1SON-2"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1413,7 +1413,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "METUPowerLab_Diodes_TVSDiodes:0402_*"
+		(property "ki_fp_filters" "METUPowerLab_Diodes_TVSDiodes:X1SON-2_*"
 			(at 0 0 0)
 			(effects
 				(font
