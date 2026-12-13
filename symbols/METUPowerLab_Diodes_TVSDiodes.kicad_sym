@@ -1413,7 +1413,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "METUPowerLab_Diodes_TVSDiodes:0402_*"
+		(property "ki_fp_filters" "METUPowerLab_Diodes_TVSDiodes:X1SON-2_*"
 			(at 0 0 0)
 			(effects
 				(font
