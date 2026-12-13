@@ -1249,7 +1249,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "METUPowerLab_Diodes_TVSDiodes:X1SON-2_DPY0002A"
 			(at 0 0 0)
 			(effects
 				(font

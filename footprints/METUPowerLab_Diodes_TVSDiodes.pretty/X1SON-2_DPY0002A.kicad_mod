@@ -1,0 +1,141 @@
+(footprint "X1SON-2_DPY0002A"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "TVS Diode X1SON-2 (TI DPY0002A), 1.0 x 0.6 mm body, TI land pattern 0.3 x 0.5 mm pads at 0.7 mm")
+	(property "Reference" "REF**"
+		(at 0 -1.2 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "9fb26e40-4f92-44c3-92a6-cb3981dfa41a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "X1SON-2 DPY0002A"
+		(at 0 1.2 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2e2c3501-88cc-4c26-b621-505d52222d5f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e10b06.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "da8e2016-acd9-458b-b4a2-fef72b1f6bb1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "TVS Diode X1SON-2 DPY0002A"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "100cb87b-1dfa-4ffa-9912-4748e984fed7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -0.7 -0.45)
+		(end 0.7 -0.45)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "5be45c61-ce2c-4b51-95d3-d3c08a637a1a")
+	)
+	(fp_line
+		(start 0.7 -0.45)
+		(end 0.7 0.45)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "69cbf59c-2544-4705-9ed3-de7f1079da51")
+	)
+	(fp_line
+		(start 0.7 0.45)
+		(end -0.7 0.45)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "ea5353a8-5b6d-4430-bca2-fc6399cfc7f9")
+	)
+	(fp_line
+		(start -0.7 0.45)
+		(end -0.7 -0.45)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "661a678c-22c8-403f-ac05-640e0df85f56")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -0.7 0.95 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "f7795600-c5ca-4b81-816d-3a9ba2b74087")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left)
+		)
+	)
+	(pad "1" smd rect
+		(at -0.35 0)
+		(size 0.3 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(thermal_bridge_angle 45)
+		(uuid "8da9a8fe-5cab-4434-96f9-117d5a3b767c")
+	)
+	(pad "2" smd rect
+		(at 0.35 0)
+		(size 0.3 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(thermal_bridge_angle 45)
+		(uuid "5c07feaf-7bcd-4429-87bd-ee38f4baf76b")
+	)
+	(embedded_fonts no)
+	(model "${METUPOWERLAB_3D}/Diodes/TVSDiodes/METUPowerLab_Diodes_TVSDiodes_X1SON-2.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
