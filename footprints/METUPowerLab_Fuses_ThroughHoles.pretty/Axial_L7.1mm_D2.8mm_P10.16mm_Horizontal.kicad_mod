@@ -130,4 +130,15 @@
 		(uuid "ec05b6c7-8d9e-4f0a-9b1c-2d3e4f5a6bdb")
 	)
 	(embedded_fonts no)
+	(model "${METUPOWERLAB_3D}/Fuses/ThroughHoles/METUPowerLab_Fuses_ThroughHoles_Axial_L7.1mm_D2.8mm_P10.16mm_Horizontal.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )
