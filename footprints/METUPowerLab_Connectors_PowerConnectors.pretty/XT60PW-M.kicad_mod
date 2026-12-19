@@ -1,0 +1,229 @@
+(footprint "XT60PW-M"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Amass XT60PW-M horizontal PCB plug, 2 pins at 7.2 mm, from the Amass product specification 2025V0 (LCSC C98732); origin at pin 1, mating face toward -Y; pin 1 negative, pin 2 positive")
+	(property "Reference" "${REFERENCE}"
+		(at 3.6 -9 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "373f5a0c-cb45-46bc-8f62-cfaa894cd554")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "XT60PW-M"
+		(at 3.6 -12 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "58157af3-1786-4774-ba6f-76a3373d294a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "df0b29c2-beed-437e-af04-84d71d7a593d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "69010601-72ee-4174-8720-50314d0e7010")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 4.5 4.5)
+		(drill 2.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1)
+		(uuid "da5d8921-4349-4dc9-a741-7e56595e9cf7")
+	)
+	(pad "2" thru_hole circle
+		(at 7.2 0)
+		(size 4.5 4.5)
+		(drill 2.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1)
+		(uuid "f5c95699-6a6d-4566-8b89-a0f668c612b7")
+	)
+	(pad "" thru_hole oval
+		(at -3.15 -6)
+		(size 1.45 2.55)
+		(drill oval 0.85 1.95)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1)
+		(uuid "4290b7c0-6745-4f4d-97cc-ad5927f838cc")
+	)
+	(pad "" thru_hole oval
+		(at 10.35 -6)
+		(size 1.45 2.55)
+		(drill oval 0.85 1.95)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1)
+		(uuid "2b265701-38d5-4ced-abe6-60709edf75bc")
+	)
+	(fp_line
+		(start -4.15 -16.35)
+		(end 11.35 -16.35)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "01bda62e-f0e7-451a-83e1-82630ce8748d")
+	)
+	(fp_line
+		(start -4.15 -16.35)
+		(end -4.15 1.85)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "632c8438-811b-481c-8b5f-faf17d41b626")
+	)
+	(fp_line
+		(start 11.35 -16.35)
+		(end 11.35 1.85)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4e316912-f5b8-4419-8318-cb0714d75627")
+	)
+	(fp_line
+		(start -4.15 1.85)
+		(end -2.6 1.85)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8d532e7c-b823-4dc5-aa3b-12134769236e")
+	)
+	(fp_line
+		(start 2.6 1.85)
+		(end 4.6 1.85)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "212581ac-a6fe-4c33-86d2-3a2996edbee1")
+	)
+	(fp_line
+		(start 9.8 1.85)
+		(end 11.35 1.85)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7c01f844-0ffa-442b-8343-42847af81e40")
+	)
+	(fp_text user "-"
+		(at 0 3.4 0)
+		(layer "F.SilkS")
+		(uuid "52fbdd8c-bbb2-475a-8f1e-6b787e05e6c9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "+"
+		(at 7.2 3.4 0)
+		(layer "F.SilkS")
+		(uuid "ea1165e7-97f8-41ad-91d4-fcc148bdf042")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -4.15 -16.35)
+		(end 11.35 -16.35)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c5258776-7b88-4353-8f41-ec9199d3ac6d")
+	)
+	(fp_line
+		(start 11.35 -16.35)
+		(end 11.35 1.85)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8688e0dc-e139-4eef-a6e1-bbcdac70b4c3")
+	)
+	(fp_line
+		(start 11.35 1.85)
+		(end -4.15 1.85)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "85e0a730-95d0-4eec-b3d3-84bc5e7ec9c0")
+	)
+	(fp_line
+		(start -4.15 1.85)
+		(end -4.15 -16.35)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "75acbf42-50ce-4b12-82e6-60954e3a3431")
+	)
+	(embedded_fonts no)
+	(model "${METUPOWERLAB_3D}/Connectors/PowerConnectors/METUPowerLab_Connectors_PowerConnectors_XT60PW-M.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
