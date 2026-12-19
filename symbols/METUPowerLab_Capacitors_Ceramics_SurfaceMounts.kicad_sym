@@ -1046,7 +1046,7 @@
 				(hide yes)
 			)
 		)
-		(property "Package" "1210 (3225 Metric)"
+		(property "Package" "0603 (1608 Metric)"
 			(at 0 0 0)
 			(effects
 				(font

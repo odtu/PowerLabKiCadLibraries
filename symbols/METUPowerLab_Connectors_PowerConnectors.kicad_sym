@@ -1234,6 +1234,7 @@
 				(font
 					(size 1 1)
 				)
+				(hide yes)
 			)
 		)
 		(property "ki_keywords" "connector power"
