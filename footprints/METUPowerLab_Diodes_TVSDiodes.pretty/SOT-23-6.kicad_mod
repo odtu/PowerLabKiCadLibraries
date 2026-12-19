@@ -1,0 +1,184 @@
+(footprint "SOT-23-6"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "ST SOT23-6L, 0.95 mm pitch; footprint recommendation from the USBLC6-2 datasheet DS4260 Rev 7 p 13 Figure 19: pads 0.60 x 1.20, rows 2.30 apart, 3.50 overall; origin at the package centre")
+	(property "Reference" "REF**"
+		(at 0 -3.1 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "8aa3f4d6-9569-4028-83d7-2897db0d4084")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "SOT-23-6"
+		(at 0 2.7 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6274f881-b089-43bb-9481-87f776607963")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.st.com/resource/en/datasheet/usblc6-2.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "80188ec5-c0ba-4f0d-b294-4134bc836843")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "ST SOT23-6L, 0.95 mm pitch; footprint recommendation from the USBLC6-2 datasheet DS4260 Rev 7 p 13 Figure 19: pads 0.60 x 1.20, rows 2.30 apart, 3.50 overall; origin at the package centre"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "78093232-9ac5-44cb-a419-d58195635df5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(pad "1" smd rect
+		(at -1.15 -0.95)
+		(size 1.2 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "8d704df6-109a-4ee7-bca1-aa879e41ffca")
+	)
+	(pad "2" smd rect
+		(at -1.15 0)
+		(size 1.2 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "38a7588e-df90-4686-80da-f040c8c65c5a")
+	)
+	(pad "3" smd rect
+		(at -1.15 0.95)
+		(size 1.2 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "246b497b-97bf-4707-af92-cf0065498697")
+	)
+	(pad "4" smd rect
+		(at 1.15 0.95)
+		(size 1.2 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "8a8be221-4f59-4211-a2d9-fdb64f26047f")
+	)
+	(pad "5" smd rect
+		(at 1.15 0)
+		(size 1.2 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "8503db55-a4d4-4461-b2de-cc1b44b63df6")
+	)
+	(pad "6" smd rect
+		(at 1.15 -0.95)
+		(size 1.2 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "ec35de12-159e-48c7-9169-86efc6f03081")
+	)
+	(fp_line
+		(start -0.35 -1.6)
+		(end 0.35 -1.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "26d3742d-7849-47d2-9be5-8c8873d15b49")
+	)
+	(fp_line
+		(start -0.35 1.6)
+		(end 0.35 1.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ed581521-48d1-499d-a6fb-5016f6f68248")
+	)
+	(fp_circle
+		(center -1.15 -1.95)
+		(end -1.05 -1.95)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "f93379cd-a7eb-4756-b6fb-6853c7cae257")
+	)
+	(fp_line
+		(start -0.8 -1.45)
+		(end 0.8 -1.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "bd87c952-5d08-4341-a75e-f9473fba26f0")
+	)
+	(fp_line
+		(start 0.8 -1.45)
+		(end 0.8 1.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a75a55d4-4b5c-46ed-8530-32787d72fed6")
+	)
+	(fp_line
+		(start 0.8 1.45)
+		(end -0.8 1.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fdb07037-0da9-4115-b154-5ddd9b993ded")
+	)
+	(fp_line
+		(start -0.8 1.45)
+		(end -0.8 -1.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4cf5649e-09bc-473a-a68c-e5f96c8ae8f8")
+	)
+	(embedded_fonts no)
+	(model "${METUPOWERLAB_3D}/Diodes/TVSDiodes/METUPowerLab_Diodes_TVSDiodes_SOT-23-6.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

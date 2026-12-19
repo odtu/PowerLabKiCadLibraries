@@ -1,0 +1,290 @@
+(footprint "4-X2SON(1x1mm)"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "TI DQN0004A X2SON-4 1 x 1 mm, 0.65 mm pitch, 0.48 mm diamond exposed pad; land pattern and stencil from the TLV755P datasheet SBVS320D p 42-43 (pins chamfered to keep 0.22 mm to the pad); origin at the package centre")
+	(property "Reference" "REF**"
+		(at 0 -1.4 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "787ce518-414f-463c-971e-d3c73fb53390")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "4-X2SON(1x1mm)"
+		(at 0 1.4 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e9ab9f75-e747-4c15-bbe6-ac70948676eb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv755p.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "478c22c5-1573-45e0-b426-7680fe269d8e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "TI DQN0004A X2SON-4 1 x 1 mm, 0.65 mm pitch, 0.48 mm diamond exposed pad; land pattern and stencil from the TLV755P datasheet SBVS320D p 42-43 (pins chamfered to keep 0.22 mm to the pad); origin at the package centre"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3a3626f2-d46a-44ce-9da8-387b4695fd5b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(pad "1" smd custom
+		(at -0.5 -0.33)
+		(size 0.12 0.12)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.05)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.11 -0.1) (xy 0.25 -0.1) (xy 0.25 -0.0705) (xy 0.0695 0.11) (xy -0.11 0.11)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "38ed1deb-edca-4f97-8f09-3d839c406be8")
+	)
+	(pad "2" smd custom
+		(at -0.5 0.33)
+		(size 0.12 0.12)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.05)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.11 0.1) (xy 0.25 0.1) (xy 0.25 0.0705) (xy 0.0695 -0.11) (xy -0.11 -0.11)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "34e886be-a2fc-4752-879f-e9bc5ce032ec")
+	)
+	(pad "3" smd custom
+		(at 0.5 0.33)
+		(size 0.12 0.12)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.05)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.11 0.1) (xy -0.25 0.1) (xy -0.25 0.0705) (xy -0.0695 -0.11) (xy 0.11 -0.11)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "bd0a56ff-a34b-448d-9752-3eb47d37002b")
+	)
+	(pad "4" smd custom
+		(at 0.5 -0.33)
+		(size 0.12 0.12)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.05)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.11 -0.1) (xy -0.25 -0.1) (xy -0.25 -0.0705) (xy -0.0695 0.11) (xy 0.11 0.11)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "816dec6b-0b1b-4837-bcb9-a30d3e9d3278")
+	)
+	(pad "5" smd custom
+		(at 0 0)
+		(size 0.2 0.2)
+		(layers "F.Cu" "F.Mask")
+		(solder_mask_margin 0.05)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0 -0.3394) (xy 0.3394 0) (xy 0 0.3394) (xy -0.3394 0)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "3b48576b-7450-458b-b43d-8c4de181f8a1")
+	)
+	(pad "5" smd custom
+		(at 0 0)
+		(size 0.2 0.2)
+		(layers "B.Cu" "B.Mask")
+		(solder_mask_margin 0.05)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0 -0.3394) (xy 0.3394 0) (xy 0 0.3394) (xy -0.3394 0)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "6cea5d9e-fe40-49cb-9657-8d1fab18f372")
+	)
+	(pad "" smd custom
+		(at 0 0)
+		(size 0.2 0.2)
+		(layers "F.Paste")
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0 -0.3182) (xy 0.3182 0) (xy 0 0.3182) (xy -0.3182 0)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "86dfda81-67fb-42c6-88cb-30bba35e8e0b")
+	)
+	(pad "5" thru_hole circle
+		(at 0 0)
+		(size 0.5 0.5)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.05)
+		(uuid "d47c08d1-c57c-4f30-ab69-290e79188466")
+	)
+	(fp_line
+		(start -0.2 -0.65)
+		(end 0.2 -0.65)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1533d748-cc09-45f0-98d3-aa923b372458")
+	)
+	(fp_line
+		(start -0.2 0.65)
+		(end 0.2 0.65)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c04400cd-03c6-4fd9-a403-817be073d164")
+	)
+	(fp_circle
+		(center -1 -0.33)
+		(end -0.9 -0.33)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "a25eadbf-2709-445c-88c8-4f8b0a420613")
+	)
+	(fp_line
+		(start -0.5 -0.5)
+		(end 0.5 -0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2c190683-48b8-4397-b9a9-e4fe805f1366")
+	)
+	(fp_line
+		(start 0.5 -0.5)
+		(end 0.5 0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6bb7adbe-3061-45e1-8dd9-9d722de8406e")
+	)
+	(fp_line
+		(start 0.5 0.5)
+		(end -0.5 0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f76a44f7-0fd9-4be0-a534-67ca52f69901")
+	)
+	(fp_line
+		(start -0.5 0.5)
+		(end -0.5 -0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "417d5700-65e6-4f67-9502-45ebb473d6c8")
+	)
+	(embedded_fonts no)
+	(model "${METUPOWERLAB_3D}/Regulators/LDOs/METUPowerLab_Regulators_LDOs_4-X2SON(1x1mm).step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

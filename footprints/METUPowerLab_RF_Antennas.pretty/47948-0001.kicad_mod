@@ -1,0 +1,238 @@
+(footprint "47948-0001"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Molex 47948-0001 2.4 GHz SMD on-ground MID chip antenna 3.2 x 3.2 x 4.0 mm; pads from the Molex sales drawing 479480001 rev E (recommended PCB layout, 4 x 1.35 mm, 0.80 mm apart), pad 1 = feeding pad, pads 2 = GND; keepout/courtyard = Molex PCB keep-out 4.00 x 4.00 mm (literature 987650-5702 rev 6), no other parts in it; origin at the antenna centre")
+	(property "Reference" "${REFERENCE}"
+		(at 0 -3.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "acd1b1b6-0f25-4519-9ff5-af14681fcc6e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "47948-0001"
+		(at 0 3.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dea84138-76d2-46d6-8de0-33ef328e0833")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a4167262-f6d4-4b10-acda-0bbd5c314573")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a01d1d26-f3b3-44d0-b821-829c29c4ca15")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(pad "1" smd rect
+		(at 1.075 -1.075)
+		(size 1.35 1.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "49f57aef-9a18-4a62-b4e3-99a426831c24")
+	)
+	(pad "2" smd rect
+		(at -1.075 -1.075)
+		(size 1.35 1.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "e89cb953-946a-4d77-b60e-7afa6c8ba69e")
+	)
+	(pad "2" smd rect
+		(at -1.075 1.075)
+		(size 1.35 1.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "21446e54-eaa3-4d7a-a78c-11ffee4784a1")
+	)
+	(pad "2" smd rect
+		(at 1.075 1.075)
+		(size 1.35 1.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "7248db0b-6a1e-4fab-9ce1-3201bdf3fa27")
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layers "F.Cu")
+		(uuid "618dde46-eb4c-49ba-87d6-8e4e2168d70b")
+		(name "Antenna Keepout")
+		(hatch full 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks allowed)
+			(vias allowed)
+			(pads allowed)
+			(copperpour allowed)
+			(footprints not_allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy -2 -2)
+				(xy 2 -2)
+				(xy 2 2)
+				(xy -2 2)
+			)
+		)
+	)
+	(fp_rect
+		(start -2 -2)
+		(end 2 2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "92a69ff8-01d6-418c-8cb0-ded997a6a809")
+	)
+	(fp_line
+		(start -2.05 -2.05)
+		(end 2.05 -2.05)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9d5b3ff1-328a-4d1c-9607-56508386c791")
+	)
+	(fp_line
+		(start 2.05 -2.05)
+		(end 2.05 2.05)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "de0aab65-e886-42f1-9d70-80291e1ae6af")
+	)
+	(fp_line
+		(start 2.05 2.05)
+		(end -2.05 2.05)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3404d308-37e9-4316-af64-9a33ebbb3a60")
+	)
+	(fp_line
+		(start -2.05 2.05)
+		(end -2.05 -2.05)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c5a7f4b5-d38d-4428-8a67-674faaa7efc4")
+	)
+	(fp_circle
+		(center 2.5 -2.5)
+		(end 2.6 -2.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "0227f883-476c-4cf9-8034-83b115b2847c")
+	)
+	(fp_line
+		(start -1.6 -1.6)
+		(end 1.6 -1.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "70170313-db54-4b0c-9d90-048681839016")
+	)
+	(fp_line
+		(start 1.6 -1.6)
+		(end 1.6 1.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f6196d5d-2971-4cb6-a645-99bf7f529c56")
+	)
+	(fp_line
+		(start 1.6 1.6)
+		(end -1.6 1.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a8db5664-cde4-4174-8b22-d4dfbe376fc1")
+	)
+	(fp_line
+		(start -1.6 1.6)
+		(end -1.6 -1.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2ab72e0a-5d0b-4517-962d-cb41f9b48602")
+	)
+	(embedded_fonts no)
+	(model "${METUPOWERLAB_3D}/RF/Antennas/METUPowerLab_RF_Antennas_47948-0001.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

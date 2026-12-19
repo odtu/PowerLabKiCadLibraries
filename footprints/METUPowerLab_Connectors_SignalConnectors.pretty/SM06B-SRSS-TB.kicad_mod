@@ -1,0 +1,228 @@
+(footprint "SM06B-SRSS-TB"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "JST SH 6-pin 1.0 mm pitch side-entry SMD header SM06B-SRSS-TB; PC board layout from the JST SH catalogue eSH p 1 (side entry type), A = 5.0 / B = 8.0 from p 3; MP = solder tabs; origin at the body centre, cable entry at the bottom")
+	(property "Reference" "REF**"
+		(at 0 -4.45 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "f9fa3c93-38ed-4e4b-ba23-83ce79c3efc7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "SM06B-SRSS-TB"
+		(at 0 3.325 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ec382928-47f7-487e-909d-98ddeb422abf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eSH.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "70e33e95-b3d0-4763-aeca-63da9dd48b59")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "JST SH 6-pin 1.0 mm pitch side-entry SMD header SM06B-SRSS-TB; PC board layout from the JST SH catalogue eSH p 1 (side entry type), A = 5.0 / B = 8.0 from p 3; MP = solder tabs; origin at the body centre, cable entry at the bottom"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "008c1b88-f4a9-4da1-ad59-e99131c43d4a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(pad "1" smd rect
+		(at -2.5 -2.85)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "9671603f-8822-4b9c-bd38-56836360493c")
+	)
+	(pad "2" smd rect
+		(at -1.5 -2.85)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "650fa330-4bf1-49a1-bff1-517229334c0d")
+	)
+	(pad "3" smd rect
+		(at -0.5 -2.85)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "2c1ef15c-5ee6-48c9-8495-aa637eeb7bb1")
+	)
+	(pad "4" smd rect
+		(at 0.5 -2.85)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "5ebfa4aa-271c-450b-8c7e-5caa19c37a4c")
+	)
+	(pad "5" smd rect
+		(at 1.5 -2.85)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "9e05e67d-892b-4120-9db3-da8f8231ed43")
+	)
+	(pad "6" smd rect
+		(at 2.5 -2.85)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "3d8c3b43-829b-47dc-b64c-3f29294b12d1")
+	)
+	(pad "MP" smd rect
+		(at -3.8 1.025)
+		(size 1.2 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "c7b577d6-04bc-46de-a246-3c38c765cf52")
+	)
+	(pad "MP" smd rect
+		(at 3.8 1.025)
+		(size 1.2 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "d9548e08-d198-4130-b29d-7182a8259111")
+	)
+	(fp_line
+		(start -4 -1.925)
+		(end -3.05 -1.925)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "08e98fc8-1600-4a75-aece-4c6cd1ccc222")
+	)
+	(fp_line
+		(start 3.05 -1.925)
+		(end 4 -1.925)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2a6ca07a-548e-4d6f-9aef-65b9ebbadfc0")
+	)
+	(fp_line
+		(start -4 -1.925)
+		(end -4 -0.125)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ba9c3273-4658-47f7-a6bd-27610c0da053")
+	)
+	(fp_line
+		(start 4 -1.925)
+		(end 4 -0.125)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "152b7b5a-f8d9-4f6f-b325-8a3d25f4e821")
+	)
+	(fp_line
+		(start -3.05 2.375)
+		(end 3.05 2.375)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b5705aed-1f61-49ac-bc61-8bb579bfbf5c")
+	)
+	(fp_circle
+		(center -3.25 -3.3)
+		(end -3.15 -3.3)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "7a279749-9f23-4370-8017-024528bf1a89")
+	)
+	(fp_line
+		(start -4 -2.125)
+		(end 4 -2.125)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "229c2fd5-bb33-41d6-8982-7c50d38e38ce")
+	)
+	(fp_line
+		(start 4 -2.125)
+		(end 4 2.125)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a6f325b5-577f-4b2e-b339-453c2089ea5c")
+	)
+	(fp_line
+		(start 4 2.125)
+		(end -4 2.125)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a3cd33f1-0f0d-4bb1-bbab-e64e69a50e54")
+	)
+	(fp_line
+		(start -4 2.125)
+		(end -4 -2.125)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "abcf3ba4-1894-4230-807f-2dc6dced7ec8")
+	)
+	(embedded_fonts no)
+	(model "${METUPOWERLAB_3D}/Connectors/SignalConnectors/METUPowerLab_Connectors_SignalConnectors_SM06B-SRSS-TB.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

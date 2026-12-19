@@ -1,0 +1,272 @@
+(footprint "LGA-10_2x2x0.75mm_P0.5mm"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Bosch LGA-10 2.0 x 2.0 x 0.75 mm metal lid, 0.5 mm pitch (BMP390 BST-BMP390-DS002-07 p49, same drawing as BMP388; landing pattern = package pads 1:1 as 7.2 says); pin 1 top right as in the datasheet top view; origin at the package centre")
+	(property "Reference" "REF**"
+		(at 0 -2.4 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "9836494f-2491-49ae-84c6-7ed9dc73a5a3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "LGA-10_2x2x0.75mm_P0.5mm"
+		(at 0 2.4 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "649a1fcf-54b9-4097-acc6-b25a8906007b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmp390-ds002.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1aa2db58-9419-4cdf-bb43-2f36d238d92b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Bosch LGA-10 2.0 x 2.0 x 0.75 mm metal lid, 0.5 mm pitch (BMP390 BST-BMP390-DS002-07 p49, same drawing as BMP388; landing pattern = package pads 1:1 as 7.2 says); pin 1 top right as in the datasheet top view; origin at the package centre"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "83fcce58-8e24-472f-9820-d6a27a1a1d2a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(pad "1" smd rect
+		(at 0.25 -0.7625)
+		(size 0.25 0.275)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.05)
+		(uuid "38948a67-33c1-4c21-9604-82d591424d5d")
+	)
+	(pad "2" smd rect
+		(at -0.25 -0.7625)
+		(size 0.25 0.275)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.05)
+		(uuid "a5d4525c-7098-48ad-8af2-61d1fc862249")
+	)
+	(pad "3" smd rect
+		(at -0.7625 -0.5)
+		(size 0.275 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.05)
+		(uuid "740192fd-76b5-41ef-9e83-25e76b43d848")
+	)
+	(pad "4" smd rect
+		(at -0.7625 0)
+		(size 0.275 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.05)
+		(uuid "d48fe6a7-bd07-411d-82ff-6e1d873bc73d")
+	)
+	(pad "5" smd rect
+		(at -0.7625 0.5)
+		(size 0.275 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.05)
+		(uuid "388ed75b-de57-44cb-a6cf-4a73bb5d9bfc")
+	)
+	(pad "6" smd rect
+		(at -0.25 0.7625)
+		(size 0.25 0.275)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.05)
+		(uuid "4bfed005-d163-4e4d-ab86-d535f83db3c0")
+	)
+	(pad "7" smd rect
+		(at 0.25 0.7625)
+		(size 0.25 0.275)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.05)
+		(uuid "99fc12af-10d6-4842-b607-9a8963bd506c")
+	)
+	(pad "8" smd rect
+		(at 0.7625 0.5)
+		(size 0.275 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.05)
+		(uuid "d3e3f658-67bc-4a91-8ba7-30ed9599faa4")
+	)
+	(pad "9" smd rect
+		(at 0.7625 0)
+		(size 0.275 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.05)
+		(uuid "6fbf06a4-34cc-46fc-bc1f-060375716423")
+	)
+	(pad "10" smd rect
+		(at 0.7625 -0.5)
+		(size 0.275 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.05)
+		(uuid "0730b841-63d0-4ff2-816c-a7a8f27a37f2")
+	)
+	(fp_line
+		(start -1.15 -1.15)
+		(end -0.7 -1.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "410e39a2-e059-4eae-82cc-1cd94fa04de7")
+	)
+	(fp_line
+		(start -1.15 -1.15)
+		(end -1.15 -0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2c5865c4-27ef-4aab-99c2-5353a7024f61")
+	)
+	(fp_line
+		(start -1.15 1.15)
+		(end -0.7 1.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7e084538-2667-4d2b-b4c1-a796c8178832")
+	)
+	(fp_line
+		(start -1.15 1.15)
+		(end -1.15 0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a63ca8a4-afc4-4d47-9a3c-23abfd6f583c")
+	)
+	(fp_line
+		(start 1.15 -1.15)
+		(end 0.7 -1.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2d8b551f-b0c3-4455-af8a-6356a3da49e8")
+	)
+	(fp_line
+		(start 1.15 -1.15)
+		(end 1.15 -0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "53230a38-5601-4fcd-a3b3-b2f8c074ee80")
+	)
+	(fp_line
+		(start 1.15 1.15)
+		(end 0.7 1.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bcd27024-e86e-45db-b880-49d54c2cd9a8")
+	)
+	(fp_line
+		(start 1.15 1.15)
+		(end 1.15 0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "65acad48-7937-474d-90ae-6f2173ec678f")
+	)
+	(fp_circle
+		(center 1.5 -1.5)
+		(end 1.6 -1.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "f05556d3-8606-4c16-be3a-afa610fb21d4")
+	)
+	(fp_line
+		(start -1 -1)
+		(end 1 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "373625e6-627a-48be-833f-02cb86920f0b")
+	)
+	(fp_line
+		(start 1 -1)
+		(end 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0927d43e-1f2b-496b-9f23-5e7026336d09")
+	)
+	(fp_line
+		(start 1 1)
+		(end -1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a9c692ca-eabf-4779-a000-5a33120c34ba")
+	)
+	(fp_line
+		(start -1 1)
+		(end -1 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e6cb4525-547c-43e6-ae61-612050a80949")
+	)
+	(embedded_fonts no)
+	(model "${METUPOWERLAB_3D}/Sensors/Pressure/METUPowerLab_Sensors_Pressure_LGA-10_2x2x0.75mm_P0.5mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

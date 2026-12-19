@@ -1,0 +1,177 @@
+(footprint "SOT-23-5"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Diodes Inc. SOT25 (SOT-23-5), 0.95 mm pitch; suggested pad layout from the AP2112 datasheet DS39724 Rev 2-2 p 14 (same in AP7343 DS37952 Rev 14-2 p 18): pads 0.80 x 0.55, rows 2.40 apart; origin at the package centre")
+	(property "Reference" "REF**"
+		(at 0 -3 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "70a5cf51-e4b3-42e0-a209-005b02e83c20")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "SOT-23-5"
+		(at 0 2.6 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d8bedf7a-fbf9-486c-a9c2-4781610c1bfd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP2112.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "97c3b5f8-b068-4c4f-b92d-b8b45f6cf15a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Diodes Inc. SOT25 (SOT-23-5), 0.95 mm pitch; suggested pad layout from the AP2112 datasheet DS39724 Rev 2-2 p 14 (same in AP7343 DS37952 Rev 14-2 p 18): pads 0.80 x 0.55, rows 2.40 apart; origin at the package centre"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8ed5bfcf-9a04-482f-80d5-03fb7079c37d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(pad "1" smd rect
+		(at -1.2 -0.95)
+		(size 0.8 0.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "d78b9db1-ca8b-423b-8a4b-12ae57404217")
+	)
+	(pad "2" smd rect
+		(at -1.2 0)
+		(size 0.8 0.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "ee4d000e-f0f3-4f48-bf12-1ef37565581f")
+	)
+	(pad "3" smd rect
+		(at -1.2 0.95)
+		(size 0.8 0.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "d2e7ccbe-0fd6-4cef-afb9-801414cd5aab")
+	)
+	(pad "4" smd rect
+		(at 1.2 0.95)
+		(size 0.8 0.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "a2f654c0-760e-495c-8902-46c162b20523")
+	)
+	(pad "5" smd rect
+		(at 1.2 -0.95)
+		(size 0.8 0.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "0ea0cea5-413b-4f65-a3e0-b7ef36b81898")
+	)
+	(fp_line
+		(start -0.45 -1.6)
+		(end 0.45 -1.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "826d30ba-99d2-4568-bf03-de07e39c510e")
+	)
+	(fp_line
+		(start -0.45 1.6)
+		(end 0.45 1.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "35fb5696-9387-4671-a79d-5f17a415e979")
+	)
+	(fp_circle
+		(center -1.2 -1.9)
+		(end -1.1 -1.9)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "49471101-5ca6-4f8c-a689-c40debc1998e")
+	)
+	(fp_line
+		(start -0.8 -1.45)
+		(end 0.8 -1.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2abaa294-f744-49de-b089-66731fc778e4")
+	)
+	(fp_line
+		(start 0.8 -1.45)
+		(end 0.8 1.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "286f6344-aa3b-460d-9ab3-d42ca66816a9")
+	)
+	(fp_line
+		(start 0.8 1.45)
+		(end -0.8 1.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c2c1091c-9290-41ff-9924-c985a14de247")
+	)
+	(fp_line
+		(start -0.8 1.45)
+		(end -0.8 -1.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e4562890-b609-4620-a98b-f957d48f840c")
+	)
+	(embedded_fonts no)
+	(model "${METUPOWERLAB_3D}/Regulators/LDOs/METUPowerLab_Regulators_LDOs_SOT-23-5.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
