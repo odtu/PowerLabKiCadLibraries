@@ -3,7 +3,7 @@
 	(generator "pcbnew")
 	(generator_version "9.0")
 	(layer "F.Cu")
-	(descr "Bare rectangular solder pad 5.6 x 8 mm with a 3.1 mm plated hole, copper on every layer, no mask on either face; PCB Drone motor phase joint (3 mm shoulder screw through the pad, pads soldered to the stator board)")
+	(descr "Bare rectangular solder pad 5.6 x 8 mm with a 3.1 mm plated hole, copper on every layer, no mask on either face; for a wire or a screwed board-to-board joint (3 mm screw through the pad)")
 	(property "Reference" "${REFERENCE}"
 		(at 0 -5.5 0)
 		(unlocked yes)

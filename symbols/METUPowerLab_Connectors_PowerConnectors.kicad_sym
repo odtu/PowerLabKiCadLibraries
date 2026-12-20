@@ -1145,7 +1145,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://github.com/odtu/New-Projects-and-Startup-Ideas/blob/main/02_PCB_Drone/02_Design/Discussions/Motor_to_Main_Board_Joint.md"
+		(property "Datasheet" "https://github.com/odtu/PowerLabKiCadLibraries/blob/main/footprints/METUPowerLab_Connectors_PowerConnectors.pretty/SolderPad_8x5.6mm_Drill3.1mm.kicad_mod"
 			(at 0 0 0)
 			(effects
 				(font
