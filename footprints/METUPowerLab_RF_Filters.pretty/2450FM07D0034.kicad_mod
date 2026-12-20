@@ -1,0 +1,190 @@
+(footprint "2450FM07D0034"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Johanson 2450FM07D0034 2.45 GHz front-end filter, 1.0 x 0.5 mm 4-terminal LTCC; mounting pads from the detail specification Ver 1.2 (9/10/2019) p 2; pad 1 IN toward the SX1281, pad 3 OUT toward the antenna; origin at the package centre")
+	(property "Reference" "${REFERENCE}"
+		(at 0 -1.6 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "f8ee6844-3dc0-43d5-a8fc-4d0a682cc5fb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "2450FM07D0034"
+		(at 0 1.6 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5f1dab68-6b9c-48e9-abf1-4dec7ea78b03")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "641e23eb-cfa4-4f4b-bf30-0b73663d9504")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f60f926e-d202-4fca-ad11-3142d38d4de7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(pad "1" smd rect
+		(at -0.6 0)
+		(size 0.55 0.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.05)
+		(uuid "0eb4aaaf-a8bf-4105-abf5-408e4a91a5a9")
+	)
+	(pad "3" smd rect
+		(at 0.6 0)
+		(size 0.55 0.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.05)
+		(uuid "40c6431f-5055-4974-81ae-b99079d9cc84")
+	)
+	(pad "4" smd rect
+		(at 0 -0.35)
+		(size 0.3 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.05)
+		(uuid "907e3903-c2cc-4011-be3e-cd1c75b722be")
+	)
+	(pad "2" smd rect
+		(at 0 0.35)
+		(size 0.3 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.05)
+		(uuid "b9e7f251-acba-4d5b-b383-a71e6ce578ae")
+	)
+	(fp_line
+		(start -0.875 -0.8)
+		(end -0.35 -0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4408f02f-e6f6-4ac7-b3a1-c1db30d8dd3b")
+	)
+	(fp_line
+		(start 0.35 -0.8)
+		(end 0.875 -0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "64cb2324-7a04-4799-b79f-5dd7efcbee49")
+	)
+	(fp_line
+		(start -0.875 0.8)
+		(end -0.35 0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "25602451-b6e4-4434-b398-45e592606bc4")
+	)
+	(fp_line
+		(start 0.35 0.8)
+		(end 0.875 0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c1a131ec-1521-4045-a35a-37504595221d")
+	)
+	(fp_circle
+		(center -1.25 0)
+		(end -1.15 0)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "c1c1c344-f6e0-4942-b3fb-826939630127")
+	)
+	(fp_line
+		(start -0.5 -0.25)
+		(end 0.5 -0.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3d17fa37-ac6b-4d32-8ea3-09e9ca708686")
+	)
+	(fp_line
+		(start 0.5 -0.25)
+		(end 0.5 0.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e5a8190e-97e1-4d1e-b281-0d03855b7e3f")
+	)
+	(fp_line
+		(start 0.5 0.25)
+		(end -0.5 0.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "96612e61-ea6e-4db8-b07a-be6fafca8221")
+	)
+	(fp_line
+		(start -0.5 0.25)
+		(end -0.5 -0.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "eaf87d72-e9c6-4ff1-9e29-9c98e1bfb063")
+	)
+	(embedded_fonts no)
+	(model "${METUPOWERLAB_3D}/RF/Filters/METUPowerLab_RF_Filters_2450FM07D0034.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

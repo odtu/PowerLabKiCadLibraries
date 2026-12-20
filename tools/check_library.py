@@ -88,7 +88,7 @@ RULES = OrderedDict([
     ("fp-pad-clearance", (WARNING, "Copper pads with different numbers should be at least 0.15 mm apart (PCBWay standard)")),
 ])
 
-ALLOWED_REFERENCES = {"R", "C", "L", "D", "Q", "U", "J", "Y", "F", "FB", "SW", "TP"}
+ALLOWED_REFERENCES = {"R", "C", "L", "D", "Q", "U", "J", "Y", "F", "FB", "SW", "TP", "AE", "FL"}
 POWER_REFERENCES = {"#PWR", "#FLG"}
 NET_TIE_REFERENCE = "NT"  # KiCad's net-tie prefix; tolerated only on net-tie symbols
 SOLDER_JUMPER_REFERENCE = "JP"  # KiCad's jumper prefix; tolerated only on solder-jumper symbols
@@ -290,6 +290,8 @@ REVIEWED = [
     ("fp-pad-clearance", "*/USB4105.kicad_mod", None,
      "GCT USB4105 land pattern: the close pairs (A1/B12, A12/B1 GND; A4/B9, A9/B4 VBUS) are the same net"),
     ("fp-courtyard-keepout", "*/ESP32-WROOM-32E.kicad_mod", None, "antenna keepout from the Espressif datasheet"),
+    ("fp-courtyard-keepout", "*/47948-0001.kicad_mod", None, "chip antenna: keepout and courtyard round the radiating area"),
+    ("fp-courtyard-keepout", "*/U.FL-R-SMT-1.kicad_mod", None, "U.FL connector: no-trace area under the body from the Hirose drawing"),
     ("fp-courtyard-keepout", "*/RLC2HD.kicad_mod", None, "magnetic encoder readhead: keepout/outline from the datasheet"),
     ("fp-silk-width", "footprints/METUPowerLab_Graphics.pretty/*", None, "artwork, not a component outline"),
     ("fp-pad-mask-margin", "footprints/METUPowerLab_Mechanicals_Fiducials.pretty/*", None,

@@ -1,0 +1,190 @@
+(footprint "4-SMD_3.2x2.5mm_OSC"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "4-pad 3.2 x 2.5 mm crystal oscillator (pins 1 OE/NC, 2 GND, 3 OUT, 4 VDD); recommended land pattern from the Abracon ASE datasheet (revised 02-18-22) p 5: pads 1.3 x 1.1, 2.10 x 1.65 c-c; pin 1 bottom left; origin at the centre")
+	(property "Reference" "REF**"
+		(at 0 -2.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "a6556991-54b5-4400-909a-8ffb264da69e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "4-SMD_3.2x2.5mm_OSC"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "496a1b14-a536-4e84-b4dc-cfccc71a456d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://abracon.com/Oscillators/ASEseries.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ed0325eb-721f-4c4f-ad74-4c40b20609f3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "4-pad 3.2 x 2.5 mm crystal oscillator (pins 1 OE/NC, 2 GND, 3 OUT, 4 VDD); recommended land pattern from the Abracon ASE datasheet (revised 02-18-22) p 5: pads 1.3 x 1.1, 2.10 x 1.65 c-c; pin 1 bottom left; origin at the centre"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bd0cf1d6-f6b8-4f4a-8b45-e1ba0266ac31")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(pad "1" smd rect
+		(at -1.05 0.825)
+		(size 1.3 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "5f5fd16b-0153-42b5-b5fd-b891c4b0af4b")
+	)
+	(pad "2" smd rect
+		(at 1.05 0.825)
+		(size 1.3 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "8b561fb6-faef-45ad-9d1d-dda78c0018bd")
+	)
+	(pad "3" smd rect
+		(at 1.05 -0.825)
+		(size 1.3 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "9e971b88-d498-4f91-a424-77f8c3a0ac3e")
+	)
+	(pad "4" smd rect
+		(at -1.05 -0.825)
+		(size 1.3 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "9a061d27-0876-4c71-bb08-5af5ac394726")
+	)
+	(fp_line
+		(start -0.2 -1.65)
+		(end 0.2 -1.65)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7a70e5d1-9900-4175-b79a-b7ec4900b287")
+	)
+	(fp_line
+		(start -0.2 1.65)
+		(end 0.2 1.65)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c9a4dcd8-2c39-47b5-8628-ca4081bd0531")
+	)
+	(fp_line
+		(start -1.95 -0.2)
+		(end -1.95 0.2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f1e96c06-1b42-4a5c-9bac-bbbf3ea6c948")
+	)
+	(fp_line
+		(start 1.95 -0.2)
+		(end 1.95 0.2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2fb5debe-ed4b-4c0b-8949-5795ffd760d1")
+	)
+	(fp_circle
+		(center -2.2 0.825)
+		(end -2.1 0.825)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "ac781cb0-f4ac-4520-ba56-661a7ec01ed0")
+	)
+	(fp_line
+		(start -1.6 -1.25)
+		(end 1.6 -1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ed2727a3-8d07-44a4-bc58-48d014de4fb9")
+	)
+	(fp_line
+		(start 1.6 -1.25)
+		(end 1.6 1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c87348b1-3f66-4d60-88db-360c0395fcf6")
+	)
+	(fp_line
+		(start 1.6 1.25)
+		(end -1.6 1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4fa00e99-097b-45f2-a8f4-6413c53c91bf")
+	)
+	(fp_line
+		(start -1.6 1.25)
+		(end -1.6 -1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b5ec5b65-4f07-49f0-9bc8-59804c425395")
+	)
+	(embedded_fonts no)
+	(model "${METUPOWERLAB_3D}/Oscillators/Crystals/METUPowerLab_Oscillators_Crystals_4-SMD_3.2x2.5mm_OSC.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

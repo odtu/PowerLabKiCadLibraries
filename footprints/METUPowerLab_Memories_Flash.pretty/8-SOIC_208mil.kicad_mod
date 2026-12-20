@@ -1,0 +1,238 @@
+(footprint "8-SOIC_208mil"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "SOIC-8 208 mil (5.28 x 5.28 mm body, 7.90 mm over leads, 1.27 mm pitch), Winbond package code S (W25Q128JV Rev F p67); no maker land pattern: IPC-7351B nominal, pads 1.65 x 0.60 at +-3.575 mm; origin at the package centre")
+	(property "Reference" "REF**"
+		(at 0 -3.8 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "481fd164-d5dd-4576-9505-59edbd60022c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "8-SOIC_208mil"
+		(at 0 3.8 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6ce9dc70-e097-4031-95b6-a1e29cb22c59")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.winbond.com/resource-files/w25q128jv%20revf%2003272018%20plus.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b8a43b00-e48c-45d3-a633-eaf8fe04b5dd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "SOIC-8 208 mil (5.28 x 5.28 mm body, 7.90 mm over leads, 1.27 mm pitch), Winbond package code S (W25Q128JV Rev F p67); no maker land pattern: IPC-7351B nominal, pads 1.65 x 0.60 at +-3.575 mm; origin at the package centre"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "78e6f895-fd06-42c2-91bc-e2231949161b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(pad "1" smd rect
+		(at -3.575 -1.905)
+		(size 1.65 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "0372d51c-0d8d-41d1-9427-bd5e9a349f7c")
+	)
+	(pad "8" smd rect
+		(at 3.575 -1.905)
+		(size 1.65 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "0a29587f-3e49-4472-84e7-6ed5478de259")
+	)
+	(pad "2" smd rect
+		(at -3.575 -0.635)
+		(size 1.65 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "b6aa47d7-c257-45e1-a6b5-dbf520cf4e16")
+	)
+	(pad "7" smd rect
+		(at 3.575 -0.635)
+		(size 1.65 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "12f711d3-05d6-46fa-9bc0-c8cc09343298")
+	)
+	(pad "3" smd rect
+		(at -3.575 0.635)
+		(size 1.65 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "8435836d-7f8c-4d8d-bf46-b458d6ccad39")
+	)
+	(pad "6" smd rect
+		(at 3.575 0.635)
+		(size 1.65 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "43c8f06e-fa4e-4d40-9e86-5e7952132458")
+	)
+	(pad "4" smd rect
+		(at -3.575 1.905)
+		(size 1.65 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "5c7f01ff-b8da-4268-86d2-e7c293fe206e")
+	)
+	(pad "5" smd rect
+		(at 3.575 1.905)
+		(size 1.65 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "c06af5fb-5c1d-4da9-93b3-c60b63c79e64")
+	)
+	(fp_line
+		(start -2.64 -2.74)
+		(end 2.64 -2.74)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "12f38674-b43d-43a8-aab6-7e3d1cd30920")
+	)
+	(fp_line
+		(start -2.64 2.74)
+		(end 2.64 2.74)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3a2515ac-e11e-4e53-a629-4b4b1024c52a")
+	)
+	(fp_line
+		(start -2.64 -2.74)
+		(end -2.64 -2.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2332156c-7c23-4b1a-a4e2-b437ce8a6598")
+	)
+	(fp_line
+		(start 2.64 -2.74)
+		(end 2.64 -2.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d875f3fc-92c8-416f-8a6f-aa9d1c998518")
+	)
+	(fp_line
+		(start -2.64 2.74)
+		(end -2.64 2.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f29694c1-832f-49bc-8b98-57c3a59a077b")
+	)
+	(fp_line
+		(start 2.64 2.74)
+		(end 2.64 2.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "af8f6e29-6c73-4620-96a0-a89106c40cae")
+	)
+	(fp_circle
+		(center -3.6 -2.75)
+		(end -3.5 -2.75)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "e0031f27-4373-48d5-b2db-0dcafcc7f276")
+	)
+	(fp_line
+		(start -2.64 -2.64)
+		(end 2.64 -2.64)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2ef1dc94-58e3-4360-8e85-a366a7142e57")
+	)
+	(fp_line
+		(start 2.64 -2.64)
+		(end 2.64 2.64)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "57b9d78d-6795-4ca7-aab7-95cd5931fc23")
+	)
+	(fp_line
+		(start 2.64 2.64)
+		(end -2.64 2.64)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "07de488d-a058-406a-9f51-1023748bc733")
+	)
+	(fp_line
+		(start -2.64 2.64)
+		(end -2.64 -2.64)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "85ca8b42-969e-4513-b299-1790f47baaed")
+	)
+	(embedded_fonts no)
+	(model "${METUPOWERLAB_3D}/Memories/Flash/METUPowerLab_Memories_Flash_8-SOIC_208mil.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

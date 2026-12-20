@@ -1,0 +1,210 @@
+(footprint "U.FL-R-SMT-1"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Hirose U.FL-R-SMT-1 vertical SMT coaxial receptacle 3.0 x 2.6 mm, 50 Ohm; recommended PCB mounting pattern from the Hirose U.FL catalogue (2016) p 3, pad 1 = SIG, pads 2 = GND; keepout = the catalogue's 'no conductive traces' area between the GND lands; origin at the centre contact")
+	(property "Reference" "${REFERENCE}"
+		(at 0 -2.6 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "4e877f43-438e-460b-adfb-0f0243057a95")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "U.FL-R-SMT-1"
+		(at 0 3 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9725c436-7190-4844-a524-6d338fa8ad95")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0a5e7aa5-d038-47a8-b0da-ed851dab7ab2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "17b795cf-5228-405a-8e18-631133a96d4e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(pad "1" smd rect
+		(at 0 1.525)
+		(size 1 1.05)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "3a18bbe7-dbd8-4a09-91ec-e174b406c758")
+	)
+	(pad "2" smd rect
+		(at -1.475 0)
+		(size 1.05 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "c7f0a248-8801-4c1e-8839-4fd3ab425dc7")
+	)
+	(pad "2" smd rect
+		(at 1.475 0)
+		(size 1.05 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "b9504a95-0d51-4842-ab57-5e0695097c52")
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layers "F.Cu")
+		(uuid "77ada356-55a7-431d-a95e-8053db152380")
+		(name "U.FL Keepout")
+		(hatch full 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy -0.95 -1.1)
+				(xy 0.95 -1.1)
+				(xy 0.95 1)
+				(xy -0.95 1)
+			)
+		)
+	)
+	(fp_line
+		(start -1.3 -1.6)
+		(end 1.3 -1.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3c05cdb4-4111-473e-9ffc-dcdde2d9dc5d")
+	)
+	(fp_line
+		(start -1.3 1.6)
+		(end -0.75 1.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3ee23ba3-97b3-4b21-9659-804de3a0639b")
+	)
+	(fp_line
+		(start 0.75 1.6)
+		(end 1.3 1.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1d448e76-5d3c-49b0-99b2-2b2fe495220d")
+	)
+	(fp_circle
+		(center -0.95 1.95)
+		(end -0.85 1.95)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "077ba395-9411-42e6-a4db-99d812b5522b")
+	)
+	(fp_line
+		(start -1.3 -1.3)
+		(end 1.3 -1.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1d39d249-9edb-4a71-bfc2-2a3b94092ed0")
+	)
+	(fp_line
+		(start 1.3 -1.3)
+		(end 1.3 1.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "15bda876-6a26-4fbb-88ac-ab8b9dd6e3fc")
+	)
+	(fp_line
+		(start 1.3 1.3)
+		(end -1.3 1.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "08c913ea-a350-415f-a7c0-bcfb08d54b1d")
+	)
+	(fp_line
+		(start -1.3 1.3)
+		(end -1.3 -1.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fd20aac9-b63b-4605-9414-99090df5f6a0")
+	)
+	(embedded_fonts no)
+	(model "${METUPOWERLAB_3D}/Connectors/RFConnectors/METUPowerLab_Connectors_RFConnectors_U.FL-R-SMT-1.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
