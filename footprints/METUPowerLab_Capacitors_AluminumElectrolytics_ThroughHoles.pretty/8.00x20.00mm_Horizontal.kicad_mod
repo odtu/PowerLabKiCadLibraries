@@ -1,0 +1,234 @@
+(footprint "8.00x20.00mm_Horizontal"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Radial aluminium electrolytic D 8 x L 20 mm mounted lying flat (leads bent 90 deg, body towards +y, 2 mm from the hole line); lead pitch 3.5 mm, lead 0.6 mm per Panasonic FR-A (01-Sep-25) p 1; L tolerance +-2 mm, keep 24 mm clear")
+	(property "Reference" "REF**"
+		(at 0 -3.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "1fbd6250-d4af-46b5-8f9c-063f16d08b4a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "8.00x20.00mm_Horizontal"
+		(at 0 23.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2c812e20-9f40-4467-80f7-d1fc720066d5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDF0000/ABA0000C1259.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "929c9cb1-4068-46cf-96ad-f3ed93a61130")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Radial aluminium electrolytic D 8 x L 20 mm mounted lying flat (leads bent 90 deg, body towards +y, 2 mm from the hole line); lead pitch 3.5 mm, lead 0.6 mm per Panasonic FR-A (01-Sep-25) p 1; L tolerance +-2 mm, keep 24 mm clear"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b74febc3-ff35-4000-8255-3419010a9835")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(pad "1" thru_hole circle
+		(at -1.75 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1)
+		(uuid "93017ec3-6b17-4dee-9e32-a2fd6cb3c407")
+	)
+	(pad "2" thru_hole circle
+		(at 1.75 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1)
+		(uuid "81dbc693-558b-4ade-998e-a9aa397452c3")
+	)
+	(fp_line
+		(start -4.1 1.9)
+		(end 4.1 1.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f51cca2f-7034-4ee8-9c26-7c7fb505191e")
+	)
+	(fp_line
+		(start 4.1 1.9)
+		(end 4.1 22.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "21754719-8b64-4901-a6a2-08ea3367407d")
+	)
+	(fp_line
+		(start 4.1 22.1)
+		(end -4.1 22.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "680d531b-7b0b-499f-a473-2fd3f05cffe7")
+	)
+	(fp_line
+		(start -4.1 22.1)
+		(end -4.1 1.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f63b2758-f210-4e25-a281-3a966dc47448")
+	)
+	(fp_poly
+		(pts
+			(xy 2.4 2.8) (xy 3.4 2.8) (xy 3.4 21.2) (xy 2.4 21.2)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "cf35ce41-9426-48b9-a048-25a62af28a84")
+	)
+	(fp_line
+		(start -2.2 -1.9)
+		(end -1.3 -1.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f17dca14-10e4-4c5c-95c8-dde596ac62e0")
+	)
+	(fp_line
+		(start -1.75 -2.35)
+		(end -1.75 -1.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7746745d-e852-4418-8381-ee603786adde")
+	)
+	(fp_line
+		(start -4 2)
+		(end 4 2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "795aafda-99db-465b-b609-ae6e531cda7f")
+	)
+	(fp_line
+		(start 4 2)
+		(end 4 22)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3aff514f-200e-4947-bdc0-4cccf5566496")
+	)
+	(fp_line
+		(start 4 22)
+		(end -4 22)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9972206f-1cb7-4a03-adb3-da4d450a9d8a")
+	)
+	(fp_line
+		(start -4 22)
+		(end -4 2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "035cfa79-abe4-4efb-9c05-eab5c5a0586a")
+	)
+	(fp_line
+		(start -1.75 0)
+		(end -1.75 2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "20ff4774-2469-4a37-b288-508d59f3c4fd")
+	)
+	(fp_line
+		(start 1.75 0)
+		(end 1.75 2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d3198e1b-3a53-48bd-8b14-5869e8fc78f1")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 23.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "4dd440c5-6170-4afe-beec-ce1587344771")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(embedded_fonts no)
+	(model "${METUPOWERLAB_3D}/Capacitors/AluminumElectrolytics/ThroughHoles/METUPowerLab_Capacitors_AluminumElectrolytics_ThroughHoles_8.00x20.00_Horizontal.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
