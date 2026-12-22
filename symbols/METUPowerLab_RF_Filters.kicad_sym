@@ -2,7 +2,7 @@
 	(version 20241209)
 	(generator "kicad_symbol_editor")
 	(generator_version "9.0")
-	(symbol "2450FM07D0034T"
+	(symbol "2450FM07D0034001T"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -14,7 +14,7 @@
 				)
 			)
 		)
-		(property "Value" "2450FM07D0034T"
+		(property "Value" "2450FM07D0034001T"
 			(at 0 5.334 0)
 			(effects
 				(font
@@ -58,7 +58,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "2450FM07D0034T"
+		(property "Manufacturer Number" "2450FM07D0034001T"
 			(at 0 0 0)
 			(effects
 				(font
@@ -186,7 +186,7 @@
 				)
 			)
 		)
-		(symbol "2450FM07D0034T_0_1"
+		(symbol "2450FM07D0034001T_0_1"
 			(rectangle
 				(start -5.08 3.81)
 				(end 5.08 -3.81)
@@ -199,7 +199,7 @@
 				)
 			)
 		)
-		(symbol "2450FM07D0034T_1_1"
+		(symbol "2450FM07D0034001T_1_1"
 			(pin passive line
 				(at -8.89 1.27 0)
 				(length 3.81)
