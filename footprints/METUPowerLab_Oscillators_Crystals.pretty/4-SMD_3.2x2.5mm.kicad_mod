@@ -98,8 +98,8 @@
 		(uuid "48149560-8ed3-4026-b2af-66178e61b35e")
 	)
 	(fp_circle
-		(center -0.8 -3.3)
-		(end -0.75 -3.3)
+		(center -0.8 0.8)
+		(end -0.75 0.8)
 		(stroke
 			(width 0.15)
 			(type solid)
@@ -120,7 +120,7 @@
 			)
 		)
 	)
-	(pad "1" smd rect
+	(pad "2" smd rect
 		(at 0.2 -2.3)
 		(size 1.4 1.4)
 		(layers "F.Cu" "F.Mask" "F.Paste")
@@ -128,7 +128,7 @@
 		(thermal_bridge_angle 45)
 		(uuid "82520ead-4316-4b3e-a35f-7bbacd3a29c1")
 	)
-	(pad "2" smd rect
+	(pad "1" smd rect
 		(at 0.2 -0.2)
 		(size 1.4 1.4)
 		(layers "F.Cu" "F.Mask" "F.Paste")
@@ -136,7 +136,7 @@
 		(thermal_bridge_angle 45)
 		(uuid "52d8dec1-7ea4-43f2-818b-e666f309ed8f")
 	)
-	(pad "2" smd rect
+	(pad "3" smd rect
 		(at 2.9 -2.3)
 		(size 1.4 1.4)
 		(layers "F.Cu" "F.Mask" "F.Paste")
@@ -144,7 +144,7 @@
 		(thermal_bridge_angle 45)
 		(uuid "9fad9307-7785-454f-9838-38e8e77adb3c")
 	)
-	(pad "3" smd rect
+	(pad "2" smd rect
 		(at 2.9 -0.2)
 		(size 1.4 1.4)
 		(layers "F.Cu" "F.Mask" "F.Paste")
