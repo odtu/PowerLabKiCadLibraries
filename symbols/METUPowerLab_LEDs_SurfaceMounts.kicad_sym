@@ -1229,7 +1229,7 @@
       )
       (hide yes)
     )
-    (property "Datasheet" "http://www.world-semi.com"
+    (property "Datasheet" "https://www.world-semi.com/downloads/datasheets/en/ws2916b-mini-v1.pdf"
       (at 0 -7.62 0)
       (effects
         (font (size 1.27 1.27))

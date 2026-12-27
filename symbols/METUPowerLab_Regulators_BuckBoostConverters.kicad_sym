@@ -102,7 +102,7 @@
       )
       (hide yes)
     )
-    (property "Footprint" "Aaron:Texas_RYQ0021B_VQFN-HR-21_3x5mm_P0.5mm"
+    (property "Footprint" "METUPowerLab_Regulators_BuckBoostConverters:VQFN-HR-21_RYQ"
       (at 0 -5.08 0)
       (effects
         (font (size 1.27 1.27))

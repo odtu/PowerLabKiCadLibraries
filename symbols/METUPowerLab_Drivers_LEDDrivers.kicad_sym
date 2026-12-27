@@ -8,7 +8,7 @@
 		(on_board yes)
 		(property "Reference" "U" (at -7.62 8.89 0) (effects (font (size 1.27 1.27)) (justify left)))
 		(property "Value" "PCA9632DP1" (at 1.27 -6.35 0) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Footprint" "Package_SO:TSSOP-8_3x3mm_P0.65mm" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "METUPowerLab_Drivers_LEDDrivers:TSSOP-8_SOT505-1" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "https://www.nxp.com/docs/en/data-sheet/PCA9632.pdf" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Description" "4-Channel I2C PWM LED Driver TSSOP-8" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Manufacturer" "NXP Semiconductors" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
