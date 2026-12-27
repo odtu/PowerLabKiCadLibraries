@@ -1,0 +1,88 @@
+(footprint "NetTie_2_0.25mm"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "2-Pin Net Tie SMD 0.25mm, joins a 0.5mm-pitch IC pin to its exposed pad")
+	(net_tie_pad_groups "1, 2")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "5b0a4d52-6c0e-4f4b-9a57-2f1d8e6c7a01")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "NetTie_2_0.25mm"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5b0a4d52-6c0e-4f4b-9a57-2f1d8e6c7a02")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://github.com/odtu/Powerlab/blob/master/KiCAD/PCB_DESIGN_RULES.md"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5b0a4d52-6c0e-4f4b-9a57-2f1d8e6c7a03")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "2-Pin Net Tie SMD 0.25mm"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5b0a4d52-6c0e-4f4b-9a57-2f1d8e6c7a04")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd exclude_from_pos_files exclude_from_bom)
+	(fp_poly
+		(pts
+			(xy -0.15 -0.1) (xy 0.15 -0.1) (xy 0.15 0.1) (xy -0.15 0.1)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Cu")
+		(uuid "5b0a4d52-6c0e-4f4b-9a57-2f1d8e6c7a05")
+	)
+	(pad "1" smd rect
+		(at -0.2 0)
+		(size 0.25 0.25)
+		(layers "F.Cu")
+		(solder_mask_margin 0.05)
+		(uuid "5b0a4d52-6c0e-4f4b-9a57-2f1d8e6c7a06")
+	)
+	(pad "2" smd rect
+		(at 0.2 0)
+		(size 0.25 0.25)
+		(layers "F.Cu")
+		(solder_mask_margin 0.05)
+		(uuid "5b0a4d52-6c0e-4f4b-9a57-2f1d8e6c7a07")
+	)
+	(embedded_fonts no)
+)
