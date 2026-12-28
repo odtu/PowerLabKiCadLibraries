@@ -1019,10 +1019,11 @@ DATASHEET_CHECKS = os.path.join(FOOTPRINTS_DIR, "datasheet_checks")  # one <Libr
 DATASHEET_TOLERANCE = 0.1  # mm, pad centre and pad size ("land" entries)
 DATASHEET_FIELDS = ("part", "document", "page", "checked", "compare", "pads")
 _datasheet_checks = None
+_list_problems = []
 
 
-def datasheet_checks(rep=None):
-    """{'Library/Footprint': entry}. A broken file is reported once, when rep is given."""
+def datasheet_checks():
+    """{'Library/Footprint': entry}. Files that can't be read go to _list_problems (reported by main)."""
     global _datasheet_checks
     if _datasheet_checks is None:
         _datasheet_checks = {}
@@ -1035,8 +1036,7 @@ def datasheet_checks(rep=None):
                     entries = json.load(fh)
                 _datasheet_checks.update((f[:-len(".json")] + "/" + name, e) for name, e in entries.items())
             except (ValueError, AttributeError) as exc:
-                if rep is not None:
-                    rep.add("parse", rel(path), 1, "not a valid datasheet check list: %s" % exc)
+                _list_problems.append((path, "not a valid datasheet check list: %s" % exc))
     return _datasheet_checks
 
 
@@ -1166,7 +1166,7 @@ _must_be_listed = set()
 
 
 def check_against_datasheet(root, pads, key, path, rp, rep):
-    entry = datasheet_checks(rep).get(key)
+    entry = datasheet_checks().get(key)
     if entry is None and path in _must_be_listed and not reviewed_reason(
             "fp-datasheet-unchecked", rp, ""):
         rep.add("fp-datasheet-unchecked", rp, root.line, "a new or changed footprint needs an entry in "
@@ -1483,7 +1483,7 @@ def _listed_mods(keys, lib=None):
 
 def check_datasheet_list(rep):
     """Every entry of the list must belong to a footprint that exists."""
-    for key in sorted(datasheet_checks(rep)):
+    for key in sorted(datasheet_checks()):
         lib, _, name = key.partition("/")
         if not os.path.isfile(os.path.join(FOOTPRINTS_DIR, lib + ".pretty", name + ".kicad_mod")):
             rep.add("fp-datasheet-mismatch", rel(_list_file(lib)), 1, "'%s' has no footprint; rename or remove the "
@@ -1661,6 +1661,8 @@ def main(argv=None):
 
     if args.all or args.changed:
         check_datasheet_list(rep)
+    for path, problem in _list_problems:
+        rep.add("parse", rel(path), 1, problem)
 
     report(rep, args, len(syms), n_symbols, n_fp)
     if args.markdown:
