@@ -84,7 +84,8 @@ These are the geometric conventions found consistently across the existing libra
 `footprints/datasheet_checks.json` holds the pad positions **read from the maker's drawing**. `tools/check_library.py` compares every listed footprint with them, on each pull request and in the weekly audit:
 
 - a pad in the wrong place, with the wrong number, missing, or mirrored is an **ERROR** (`fp-datasheet-mismatch`);
-- a footprint with no entry gets a **warning** (`fp-datasheet-unchecked`): nobody has compared it with its datasheet yet.
+- a footprint that the pull request **adds or changes** and that has no entry is an **ERROR** too (`fp-datasheet-unchecked`). This holds for every contributor. An old footprint without an entry only gets a warning in the weekly audit;
+- an entry can't be removed while its footprint stays.
 
 Add an entry with every new footprint:
 
@@ -105,6 +106,9 @@ Add an entry with every new footprint:
 - `"compare": "leads"`: there is only a package drawing, or our pads differ in size on purpose. Each entry is `[number, x, y]`, the middle of the lead's foot (or of the pad in the maker's land pattern), and must lie on the pad with that number.
 - `note` (optional) explains anything unusual, such as two terminals sharing a number. `tolerance` (optional, mm) needs a `note`.
 - If the check reports a difference, open the drawing again. Fix the footprint if it is wrong; fix the entry only if you misread the drawing.
+- **A new part on an existing footprint** needs the same look: the entry was read from another part's drawing, and makers number the same package differently (crystals, SOT-23). Compare the new part's drawing with the footprint before you link it.
+- **Reviewers** open the document named in a new entry and compare the numbers with the drawing. The check only proves that the entry and the footprint agree.
+- Footprints with no maker document (test points, net ties, solder jumpers, mounting holes, fiducials, graphics) need no entry; they are listed under `REVIEWED` in `tools/check_library.py`.
 
 The check does not compare symbol pin names: read those against the pin table yourself. On a part whose pads look the same turned around (a two-pad diode, a single row of pins) it also can't tell which end is pin 1: check the polarity mark on the silkscreen.
 

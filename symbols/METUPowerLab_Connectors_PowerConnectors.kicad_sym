@@ -264,7 +264,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.molex.com/webdocs/datasheets/pdf/en-us/2002411212_PCB_HEADERS.pdf"
+		(property "Datasheet" "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/212/212520/2125201002_sd.pdf"
 			(at 0 0 0)
 			(effects
 				(font
@@ -497,7 +497,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/2157601002?display=pdf"
+		(property "Datasheet" "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/215/215760/2157601002_sd.pdf"
 			(at 0 0 0)
 			(effects
 				(font

@@ -1930,6 +1930,2361 @@
     ["23", -2.55, -1.55],
     ["24", 0, -0.075]
    ]
+  },
+  "METUPowerLab_Capacitors_Ceramics_SurfaceMounts/0201": {
+   "part": "0201 chip",
+   "document": "Yageo RC_L series datasheet (chip resistor dimensions, same EIA case size)",
+   "page": 4,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+   "pads": [
+    ["1", -0.225, 0],
+    ["2", 0.225, 0]
+   ]
+  },
+  "METUPowerLab_Capacitors_Ceramics_SurfaceMounts/0603_Large": {
+   "part": "GCM188 series",
+   "document": "Murata GCM188 datasheet, dimensions",
+   "page": 2,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+   "pads": [
+    ["1", -0.625, 0],
+    ["2", 0.625, 0]
+   ]
+  },
+  "METUPowerLab_Capacitors_Ceramics_SurfaceMounts/0603_Large_NS": {
+   "part": "GCM188 series",
+   "document": "Murata GCM188 datasheet, dimensions",
+   "page": 2,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+   "pads": [
+    ["1", -0.625, 0],
+    ["2", 0.625, 0]
+   ]
+  },
+  "METUPowerLab_Capacitors_Ceramics_SurfaceMounts/0603_Medium": {
+   "part": "GCM188 series",
+   "document": "Murata GCM188 datasheet, dimensions",
+   "page": 2,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+   "pads": [
+    ["1", -0.625, 0],
+    ["2", 0.625, 0]
+   ]
+  },
+  "METUPowerLab_Capacitors_Ceramics_SurfaceMounts/0603_Medium_NS": {
+   "part": "GCM188 series",
+   "document": "Murata GCM188 datasheet, dimensions",
+   "page": 2,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+   "pads": [
+    ["1", -0.625, 0],
+    ["2", 0.625, 0]
+   ]
+  },
+  "METUPowerLab_Capacitors_Ceramics_SurfaceMounts/0603_Small": {
+   "part": "GCM188 series",
+   "document": "Murata GCM188 datasheet, dimensions",
+   "page": 2,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+   "pads": [
+    ["1", -0.625, 0],
+    ["2", 0.625, 0]
+   ]
+  },
+  "METUPowerLab_Capacitors_Ceramics_SurfaceMounts/0603_Small_NS": {
+   "part": "GCM188 series",
+   "document": "Murata GCM188 datasheet, dimensions",
+   "page": 2,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+   "pads": [
+    ["1", -0.625, 0],
+    ["2", 0.625, 0]
+   ]
+  },
+  "METUPowerLab_Capacitors_Ceramics_SurfaceMounts/0805_Large": {
+   "part": "0805 chip",
+   "document": "KEMET C0G (NP0) datasheet, land table density level B",
+   "page": 12,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+   "pads": [
+    ["1", -0.8, 0],
+    ["2", 0.8, 0]
+   ]
+  },
+  "METUPowerLab_Capacitors_Ceramics_SurfaceMounts/0805_Large_NS": {
+   "part": "0805 chip",
+   "document": "KEMET C0G (NP0) datasheet, land table density level B",
+   "page": 12,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+   "pads": [
+    ["1", -0.8, 0],
+    ["2", 0.8, 0]
+   ]
+  },
+  "METUPowerLab_Capacitors_Ceramics_SurfaceMounts/0805_Medium": {
+   "part": "0805 chip",
+   "document": "KEMET C0G (NP0) datasheet, land table density level B",
+   "page": 12,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+   "pads": [
+    ["1", -0.8, 0],
+    ["2", 0.8, 0]
+   ]
+  },
+  "METUPowerLab_Capacitors_Ceramics_SurfaceMounts/0805_Medium_NS": {
+   "part": "0805 chip",
+   "document": "KEMET C0G (NP0) datasheet, land table density level B",
+   "page": 12,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+   "pads": [
+    ["1", -0.8, 0],
+    ["2", 0.8, 0]
+   ]
+  },
+  "METUPowerLab_Capacitors_Ceramics_SurfaceMounts/0805_Small": {
+   "part": "0805 chip",
+   "document": "KEMET C0G (NP0) datasheet, land table density level B",
+   "page": 12,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+   "pads": [
+    ["1", -0.8, 0],
+    ["2", 0.8, 0]
+   ]
+  },
+  "METUPowerLab_Capacitors_Ceramics_SurfaceMounts/0805_Small_NS": {
+   "part": "0805 chip",
+   "document": "KEMET C0G (NP0) datasheet, land table density level B",
+   "page": 12,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+   "pads": [
+    ["1", -0.8, 0],
+    ["2", 0.8, 0]
+   ]
+  },
+  "METUPowerLab_Capacitors_Ceramics_SurfaceMounts/1206_Large": {
+   "part": "1206 chip",
+   "document": "KEMET C0G (NP0) datasheet, land table density level B",
+   "page": 12,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+   "pads": [
+    ["1", -1.33, 0],
+    ["2", 1.33, 0]
+   ]
+  },
+  "METUPowerLab_Capacitors_Ceramics_SurfaceMounts/1206_Large_NS": {
+   "part": "1206 chip",
+   "document": "KEMET C0G (NP0) datasheet, land table density level B",
+   "page": 12,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+   "pads": [
+    ["1", -1.33, 0],
+    ["2", 1.33, 0]
+   ]
+  },
+  "METUPowerLab_Capacitors_Ceramics_SurfaceMounts/1206_Medium": {
+   "part": "1206 chip",
+   "document": "KEMET C0G (NP0) datasheet, land table density level B",
+   "page": 12,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+   "pads": [
+    ["1", -1.33, 0],
+    ["2", 1.33, 0]
+   ]
+  },
+  "METUPowerLab_Capacitors_Ceramics_SurfaceMounts/1206_Medium_NS": {
+   "part": "1206 chip",
+   "document": "KEMET C0G (NP0) datasheet, land table density level B",
+   "page": 12,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+   "pads": [
+    ["1", -1.33, 0],
+    ["2", 1.33, 0]
+   ]
+  },
+  "METUPowerLab_Capacitors_Ceramics_SurfaceMounts/1206_Small": {
+   "part": "1206 chip",
+   "document": "KEMET C0G (NP0) datasheet, land table density level B",
+   "page": 12,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+   "pads": [
+    ["1", -1.33, 0],
+    ["2", 1.33, 0]
+   ]
+  },
+  "METUPowerLab_Capacitors_Ceramics_SurfaceMounts/1206_Small_NS": {
+   "part": "1206 chip",
+   "document": "KEMET C0G (NP0) datasheet, land table density level B",
+   "page": 12,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+   "pads": [
+    ["1", -1.33, 0],
+    ["2", 1.33, 0]
+   ]
+  },
+  "METUPowerLab_Capacitors_Ceramics_SurfaceMounts/1210_Large": {
+   "part": "1210 chip",
+   "document": "KEMET C0G (NP0) datasheet, land table density level B",
+   "page": 12,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+   "pads": [
+    ["1", -1.3, 0],
+    ["2", 1.3, 0]
+   ]
+  },
+  "METUPowerLab_Capacitors_Ceramics_SurfaceMounts/1210_Large_NS": {
+   "part": "1210 chip",
+   "document": "KEMET C0G (NP0) datasheet, land table density level B",
+   "page": 12,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+   "pads": [
+    ["1", -1.3, 0],
+    ["2", 1.3, 0]
+   ]
+  },
+  "METUPowerLab_Capacitors_Ceramics_SurfaceMounts/1210_Medium": {
+   "part": "1210 chip",
+   "document": "KEMET C0G (NP0) datasheet, land table density level B",
+   "page": 12,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+   "pads": [
+    ["1", -1.3, 0],
+    ["2", 1.3, 0]
+   ]
+  },
+  "METUPowerLab_Capacitors_Ceramics_SurfaceMounts/1210_Medium_NS": {
+   "part": "1210 chip",
+   "document": "KEMET C0G (NP0) datasheet, land table density level B",
+   "page": 12,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+   "pads": [
+    ["1", -1.3, 0],
+    ["2", 1.3, 0]
+   ]
+  },
+  "METUPowerLab_Capacitors_Ceramics_SurfaceMounts/1210_Small": {
+   "part": "1210 chip",
+   "document": "KEMET C0G (NP0) datasheet, land table density level B",
+   "page": 12,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+   "pads": [
+    ["1", -1.3, 0],
+    ["2", 1.3, 0]
+   ]
+  },
+  "METUPowerLab_Capacitors_Ceramics_SurfaceMounts/1210_Small_NS": {
+   "part": "1210 chip",
+   "document": "KEMET C0G (NP0) datasheet, land table density level B",
+   "page": 12,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+   "pads": [
+    ["1", -1.3, 0],
+    ["2", 1.3, 0]
+   ]
+  },
+  "METUPowerLab_Capacitors_Ceramics_SurfaceMounts/2220": {
+   "part": "C5750 series",
+   "document": "KEMET C0G (NP0) datasheet, land table density level B",
+   "page": 12,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+   "pads": [
+    ["1", -2.65, 0],
+    ["2", 2.65, 0]
+   ]
+  },
+  "METUPowerLab_CircuitProtections_FerriteBeads/0603_Large": {
+   "part": "BLM18EG221SN1D",
+   "document": "Murata BLM18 series datasheet, dimensions and land pattern",
+   "page": 5,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "pads": [
+    ["1", -0.65, 0],
+    ["2", 0.65, 0]
+   ]
+  },
+  "METUPowerLab_CircuitProtections_FerriteBeads/0603_Large_NS": {
+   "part": "BLM18EG221SN1D",
+   "document": "Murata BLM18 series datasheet, dimensions and land pattern",
+   "page": 5,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "pads": [
+    ["1", -0.65, 0],
+    ["2", 0.65, 0]
+   ]
+  },
+  "METUPowerLab_CircuitProtections_FerriteBeads/0603_Medium": {
+   "part": "BLM18EG221SN1D",
+   "document": "Murata BLM18 series datasheet, dimensions and land pattern",
+   "page": 5,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "pads": [
+    ["1", -0.65, 0],
+    ["2", 0.65, 0]
+   ]
+  },
+  "METUPowerLab_CircuitProtections_FerriteBeads/0603_Medium_NS": {
+   "part": "BLM18EG221SN1D",
+   "document": "Murata BLM18 series datasheet, dimensions and land pattern",
+   "page": 5,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "pads": [
+    ["1", -0.65, 0],
+    ["2", 0.65, 0]
+   ]
+  },
+  "METUPowerLab_CircuitProtections_FerriteBeads/0603_Small": {
+   "part": "BLM18EG221SN1D",
+   "document": "Murata BLM18 series datasheet, dimensions and land pattern",
+   "page": 5,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "pads": [
+    ["1", -0.65, 0],
+    ["2", 0.65, 0]
+   ]
+  },
+  "METUPowerLab_CircuitProtections_FerriteBeads/0603_Small_NS": {
+   "part": "BLM18EG221SN1D",
+   "document": "Murata BLM18 series datasheet, dimensions and land pattern",
+   "page": 5,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "pads": [
+    ["1", -0.65, 0],
+    ["2", 0.65, 0]
+   ]
+  },
+  "METUPowerLab_Fuses_PTCs/0603_Large": {
+   "part": "MF-FSMF020X-2",
+   "document": "Bourns MF-FSMF datasheet, dimensions and land pattern",
+   "page": 2,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "pads": [
+    ["1", -0.72, 0],
+    ["2", 0.72, 0]
+   ]
+  },
+  "METUPowerLab_Fuses_PTCs/0603_Large_NS": {
+   "part": "MF-FSMF020X-2",
+   "document": "Bourns MF-FSMF datasheet, dimensions and land pattern",
+   "page": 2,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "pads": [
+    ["1", -0.72, 0],
+    ["2", 0.72, 0]
+   ]
+  },
+  "METUPowerLab_Fuses_PTCs/0603_Medium": {
+   "part": "MF-FSMF020X-2",
+   "document": "Bourns MF-FSMF datasheet, dimensions and land pattern",
+   "page": 2,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "pads": [
+    ["1", -0.72, 0],
+    ["2", 0.72, 0]
+   ]
+  },
+  "METUPowerLab_Fuses_PTCs/0603_Medium_NS": {
+   "part": "MF-FSMF020X-2",
+   "document": "Bourns MF-FSMF datasheet, dimensions and land pattern",
+   "page": 2,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "pads": [
+    ["1", -0.72, 0],
+    ["2", 0.72, 0]
+   ]
+  },
+  "METUPowerLab_Fuses_PTCs/0603_Small": {
+   "part": "MF-FSMF020X-2",
+   "document": "Bourns MF-FSMF datasheet, dimensions and land pattern",
+   "page": 2,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "pads": [
+    ["1", -0.72, 0],
+    ["2", 0.72, 0]
+   ]
+  },
+  "METUPowerLab_Fuses_PTCs/0603_Small_NS": {
+   "part": "MF-FSMF020X-2",
+   "document": "Bourns MF-FSMF datasheet, dimensions and land pattern",
+   "page": 2,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "pads": [
+    ["1", -0.72, 0],
+    ["2", 0.72, 0]
+   ]
+  },
+  "METUPowerLab_Diodes_TVSDiodes/0603_Large": {
+   "part": "SP0115-01UTG",
+   "document": "Littelfuse SP0115-01UTG datasheet, 1610DFN package dimensions",
+   "page": 5,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "terminal pitch 1.10 mm (BSC); maker land pattern 0.58 x 1.0 mm, 1.70 mm overall",
+   "pads": [
+    ["1", -0.55, 0],
+    ["2", 0.55, 0]
+   ]
+  },
+  "METUPowerLab_Diodes_TVSDiodes/0603_Large_NS": {
+   "part": "SP0115-01UTG",
+   "document": "Littelfuse SP0115-01UTG datasheet, 1610DFN package dimensions",
+   "page": 5,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "terminal pitch 1.10 mm (BSC); maker land pattern 0.58 x 1.0 mm, 1.70 mm overall",
+   "pads": [
+    ["1", -0.55, 0],
+    ["2", 0.55, 0]
+   ]
+  },
+  "METUPowerLab_Diodes_TVSDiodes/0603_Medium": {
+   "part": "SP0115-01UTG",
+   "document": "Littelfuse SP0115-01UTG datasheet, 1610DFN package dimensions",
+   "page": 5,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "terminal pitch 1.10 mm (BSC); maker land pattern 0.58 x 1.0 mm, 1.70 mm overall",
+   "pads": [
+    ["1", -0.55, 0],
+    ["2", 0.55, 0]
+   ]
+  },
+  "METUPowerLab_Diodes_TVSDiodes/0603_Medium_NS": {
+   "part": "SP0115-01UTG",
+   "document": "Littelfuse SP0115-01UTG datasheet, 1610DFN package dimensions",
+   "page": 5,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "terminal pitch 1.10 mm (BSC); maker land pattern 0.58 x 1.0 mm, 1.70 mm overall",
+   "pads": [
+    ["1", -0.55, 0],
+    ["2", 0.55, 0]
+   ]
+  },
+  "METUPowerLab_Diodes_TVSDiodes/0603_Small": {
+   "part": "SP0115-01UTG",
+   "document": "Littelfuse SP0115-01UTG datasheet, 1610DFN package dimensions",
+   "page": 5,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "terminal pitch 1.10 mm (BSC); maker land pattern 0.58 x 1.0 mm, 1.70 mm overall",
+   "pads": [
+    ["1", -0.55, 0],
+    ["2", 0.55, 0]
+   ]
+  },
+  "METUPowerLab_Diodes_TVSDiodes/0603_Small_NS": {
+   "part": "SP0115-01UTG",
+   "document": "Littelfuse SP0115-01UTG datasheet, 1610DFN package dimensions",
+   "page": 5,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "terminal pitch 1.10 mm (BSC); maker land pattern 0.58 x 1.0 mm, 1.70 mm overall",
+   "pads": [
+    ["1", -0.55, 0],
+    ["2", 0.55, 0]
+   ]
+  },
+  "METUPowerLab_Diodes_TVSDiodes/0402_Large": {
+   "part": "DESD5V0U1BL-7B",
+   "document": "Diodes Inc. DESD5V0U1BL datasheet, suggested pad layout",
+   "page": 4,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "middle of the maker's 0.40 x 0.70 mm lands",
+   "pads": [
+    ["1", -0.35, 0],
+    ["2", 0.35, 0]
+   ]
+  },
+  "METUPowerLab_Diodes_TVSDiodes/0402_Large_NS": {
+   "part": "DESD5V0U1BL-7B",
+   "document": "Diodes Inc. DESD5V0U1BL datasheet, suggested pad layout",
+   "page": 4,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "middle of the maker's 0.40 x 0.70 mm lands",
+   "pads": [
+    ["1", -0.35, 0],
+    ["2", 0.35, 0]
+   ]
+  },
+  "METUPowerLab_Diodes_TVSDiodes/0402_Medium": {
+   "part": "DESD5V0U1BL-7B",
+   "document": "Diodes Inc. DESD5V0U1BL datasheet, suggested pad layout",
+   "page": 4,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "middle of the maker's 0.40 x 0.70 mm lands",
+   "pads": [
+    ["1", -0.35, 0],
+    ["2", 0.35, 0]
+   ]
+  },
+  "METUPowerLab_Diodes_TVSDiodes/0402_Medium_NS": {
+   "part": "DESD5V0U1BL-7B",
+   "document": "Diodes Inc. DESD5V0U1BL datasheet, suggested pad layout",
+   "page": 4,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "middle of the maker's 0.40 x 0.70 mm lands",
+   "pads": [
+    ["1", -0.35, 0],
+    ["2", 0.35, 0]
+   ]
+  },
+  "METUPowerLab_Diodes_TVSDiodes/0402_Small": {
+   "part": "DESD5V0U1BL-7B",
+   "document": "Diodes Inc. DESD5V0U1BL datasheet, suggested pad layout",
+   "page": 4,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "middle of the maker's 0.40 x 0.70 mm lands",
+   "pads": [
+    ["1", -0.35, 0],
+    ["2", 0.35, 0]
+   ]
+  },
+  "METUPowerLab_Diodes_TVSDiodes/0402_Small_NS": {
+   "part": "DESD5V0U1BL-7B",
+   "document": "Diodes Inc. DESD5V0U1BL datasheet, suggested pad layout",
+   "page": 4,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "middle of the maker's 0.40 x 0.70 mm lands",
+   "pads": [
+    ["1", -0.35, 0],
+    ["2", 0.35, 0]
+   ]
+  },
+  "METUPowerLab_Diodes_TVSDiodes/0201_Medium": {
+   "part": "ESDL2012MX4T5G",
+   "document": "onsemi ESDL2012 datasheet, case X4DFN-2",
+   "page": 6,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "terminals are 0.155 mm wide at +-0.18 mm",
+   "pads": [
+    ["1", -0.18, 0],
+    ["2", 0.18, 0]
+   ]
+  },
+  "METUPowerLab_Diodes_TVSDiodes/0201_Medium_NS": {
+   "part": "ESDL2012MX4T5G",
+   "document": "onsemi ESDL2012 datasheet, case X4DFN-2",
+   "page": 6,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "terminals are 0.155 mm wide at +-0.18 mm",
+   "pads": [
+    ["1", -0.18, 0],
+    ["2", 0.18, 0]
+   ]
+  },
+  "METUPowerLab_Diodes_TVSDiodes/0201_Small": {
+   "part": "ESDL2012MX4T5G",
+   "document": "onsemi ESDL2012 datasheet, case X4DFN-2",
+   "page": 6,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "terminals are 0.155 mm wide at +-0.18 mm",
+   "pads": [
+    ["1", -0.18, 0],
+    ["2", 0.18, 0]
+   ]
+  },
+  "METUPowerLab_Diodes_TVSDiodes/0201_Small_NS": {
+   "part": "ESDL2012MX4T5G",
+   "document": "onsemi ESDL2012 datasheet, case X4DFN-2",
+   "page": 6,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "terminals are 0.155 mm wide at +-0.18 mm",
+   "pads": [
+    ["1", -0.18, 0],
+    ["2", 0.18, 0]
+   ]
+  },
+  "METUPowerLab_LEDs_SurfaceMounts/0603_Large": {
+   "part": "150060RS75000",
+   "document": "Wuerth 150060RS75000 datasheet, dimensions",
+   "page": 1,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "the library uses pad 2 for the cathode (symbol and silkscreen dot agree); Wuerth calls the cathode 1",
+   "pads": [
+    ["2", -0.575, 0],
+    ["1", 0.575, 0]
+   ]
+  },
+  "METUPowerLab_LEDs_SurfaceMounts/0603_Large_NS": {
+   "part": "150060RS75000",
+   "document": "Wuerth 150060RS75000 datasheet, dimensions",
+   "page": 1,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "the library uses pad 2 for the cathode (symbol and silkscreen dot agree); Wuerth calls the cathode 1",
+   "pads": [
+    ["2", -0.575, 0],
+    ["1", 0.575, 0]
+   ]
+  },
+  "METUPowerLab_LEDs_SurfaceMounts/0603_Medium": {
+   "part": "150060RS75000",
+   "document": "Wuerth 150060RS75000 datasheet, dimensions",
+   "page": 1,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "the library uses pad 2 for the cathode (symbol and silkscreen dot agree); Wuerth calls the cathode 1",
+   "pads": [
+    ["2", -0.575, 0],
+    ["1", 0.575, 0]
+   ]
+  },
+  "METUPowerLab_LEDs_SurfaceMounts/0603_Medium_NS": {
+   "part": "150060RS75000",
+   "document": "Wuerth 150060RS75000 datasheet, dimensions",
+   "page": 1,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "the library uses pad 2 for the cathode (symbol and silkscreen dot agree); Wuerth calls the cathode 1",
+   "pads": [
+    ["2", -0.575, 0],
+    ["1", 0.575, 0]
+   ]
+  },
+  "METUPowerLab_LEDs_SurfaceMounts/0603_Small": {
+   "part": "150060RS75000",
+   "document": "Wuerth 150060RS75000 datasheet, dimensions",
+   "page": 1,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "the library uses pad 2 for the cathode (symbol and silkscreen dot agree); Wuerth calls the cathode 1",
+   "pads": [
+    ["2", -0.575, 0],
+    ["1", 0.575, 0]
+   ]
+  },
+  "METUPowerLab_LEDs_SurfaceMounts/0603_Small_NS": {
+   "part": "150060RS75000",
+   "document": "Wuerth 150060RS75000 datasheet, dimensions",
+   "page": 1,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "the library uses pad 2 for the cathode (symbol and silkscreen dot agree); Wuerth calls the cathode 1",
+   "pads": [
+    ["2", -0.575, 0],
+    ["1", 0.575, 0]
+   ]
+  },
+  "METUPowerLab_Resistors_ChipResistors/0603_Large": {
+   "part": "0603 chip",
+   "document": "Yageo RC_L series datasheet (chip resistor dimensions, same EIA case size)",
+   "page": 4,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "pads": [
+    ["1", -0.675, 0],
+    ["2", 0.675, 0]
+   ]
+  },
+  "METUPowerLab_Resistors_ChipResistors/0603_Large_NS": {
+   "part": "0603 chip",
+   "document": "Yageo RC_L series datasheet (chip resistor dimensions, same EIA case size)",
+   "page": 4,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "pads": [
+    ["1", -0.675, 0],
+    ["2", 0.675, 0]
+   ]
+  },
+  "METUPowerLab_Resistors_ChipResistors/0603_Medium": {
+   "part": "0603 chip",
+   "document": "Yageo RC_L series datasheet (chip resistor dimensions, same EIA case size)",
+   "page": 4,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "pads": [
+    ["1", -0.675, 0],
+    ["2", 0.675, 0]
+   ]
+  },
+  "METUPowerLab_Resistors_ChipResistors/0603_Medium_NS": {
+   "part": "0603 chip",
+   "document": "Yageo RC_L series datasheet (chip resistor dimensions, same EIA case size)",
+   "page": 4,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "pads": [
+    ["1", -0.675, 0],
+    ["2", 0.675, 0]
+   ]
+  },
+  "METUPowerLab_Resistors_ChipResistors/0603_Small": {
+   "part": "0603 chip",
+   "document": "Yageo RC_L series datasheet (chip resistor dimensions, same EIA case size)",
+   "page": 4,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "pads": [
+    ["1", -0.675, 0],
+    ["2", 0.675, 0]
+   ]
+  },
+  "METUPowerLab_Resistors_ChipResistors/0603_Small_NS": {
+   "part": "0603 chip",
+   "document": "Yageo RC_L series datasheet (chip resistor dimensions, same EIA case size)",
+   "page": 4,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "pads": [
+    ["1", -0.675, 0],
+    ["2", 0.675, 0]
+   ]
+  },
+  "METUPowerLab_Resistors_ShuntResistors/0805_Large": {
+   "part": "PA0805FRE470R003L",
+   "document": "Yageo PA series datasheet (LCSC copy, 28 May 2025)",
+   "page": 4,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "pads": [
+    ["1", -0.765, 0],
+    ["2", 0.765, 0]
+   ]
+  },
+  "METUPowerLab_Resistors_ShuntResistors/0805_Large_NS": {
+   "part": "PA0805FRE470R003L",
+   "document": "Yageo PA series datasheet (LCSC copy, 28 May 2025)",
+   "page": 4,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "pads": [
+    ["1", -0.765, 0],
+    ["2", 0.765, 0]
+   ]
+  },
+  "METUPowerLab_Resistors_ShuntResistors/0805_Medium": {
+   "part": "PA0805FRE470R003L",
+   "document": "Yageo PA series datasheet (LCSC copy, 28 May 2025)",
+   "page": 4,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "pads": [
+    ["1", -0.765, 0],
+    ["2", 0.765, 0]
+   ]
+  },
+  "METUPowerLab_Resistors_ShuntResistors/0805_Medium_NS": {
+   "part": "PA0805FRE470R003L",
+   "document": "Yageo PA series datasheet (LCSC copy, 28 May 2025)",
+   "page": 4,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "pads": [
+    ["1", -0.765, 0],
+    ["2", 0.765, 0]
+   ]
+  },
+  "METUPowerLab_Resistors_ShuntResistors/0805_Small": {
+   "part": "PA0805FRE470R003L",
+   "document": "Yageo PA series datasheet (LCSC copy, 28 May 2025)",
+   "page": 4,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "pads": [
+    ["1", -0.765, 0],
+    ["2", 0.765, 0]
+   ]
+  },
+  "METUPowerLab_Resistors_ShuntResistors/0805_Small_NS": {
+   "part": "PA0805FRE470R003L",
+   "document": "Yageo PA series datasheet (LCSC copy, 28 May 2025)",
+   "page": 4,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "pads": [
+    ["1", -0.765, 0],
+    ["2", 0.765, 0]
+   ]
+  },
+  "METUPowerLab_Resistors_ShuntResistors/2010": {
+   "part": "VMP series",
+   "document": "VMP series current-sense resistor datasheet",
+   "page": 3,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "pads": [
+    ["1", -2.19, 0],
+    ["2", 2.19, 0]
+   ]
+  },
+  "METUPowerLab_Resistors_ShuntResistors/2512": {
+   "part": "SSA2512",
+   "document": "Littelfuse SSA series datasheet",
+   "page": 4,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "L 6.35 mm, terminal 1.00 mm",
+   "pads": [
+    ["1", -2.675, 0],
+    ["2", 2.675, 0]
+   ]
+  },
+  "METUPowerLab_Inductors_SurfaceMounts/1212_Medium": {
+   "part": "LQH3NPN4R7MMEL",
+   "document": "Murata LQH3NP datasheet, land pattern",
+   "page": 6,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "middle of the maker's 0.8 x 2.7 mm lands",
+   "pads": [
+    ["1", -1.1, 0],
+    ["2", 1.1, 0]
+   ]
+  },
+  "METUPowerLab_Inductors_SurfaceMounts/1212_Medium_NS": {
+   "part": "LQH3NPN4R7MMEL",
+   "document": "Murata LQH3NP datasheet, land pattern",
+   "page": 6,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "middle of the maker's 0.8 x 2.7 mm lands",
+   "pads": [
+    ["1", -1.1, 0],
+    ["2", 1.1, 0]
+   ]
+  },
+  "METUPowerLab_Inductors_SurfaceMounts/1212_Small": {
+   "part": "LQH3NPN4R7MMEL",
+   "document": "Murata LQH3NP datasheet, land pattern",
+   "page": 6,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "middle of the maker's 0.8 x 2.7 mm lands",
+   "pads": [
+    ["1", -1.1, 0],
+    ["2", 1.1, 0]
+   ]
+  },
+  "METUPowerLab_Inductors_SurfaceMounts/1212_Small_NS": {
+   "part": "LQH3NPN4R7MMEL",
+   "document": "Murata LQH3NP datasheet, land pattern",
+   "page": 6,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "middle of the maker's 0.8 x 2.7 mm lands",
+   "pads": [
+    ["1", -1.1, 0],
+    ["2", 1.1, 0]
+   ]
+  },
+  "METUPowerLab_Inductors_SurfaceMounts/0805_Medium": {
+   "part": "MLZ2012 series",
+   "document": "TDK MLZ2012 datasheet, recommended land pattern",
+   "page": 11,
+   "checked": "2026-12-28",
+   "compare": "land",
+   "pads": [
+    ["1", -0.9, 0, 0.8, 1.2],
+    ["2", 0.9, 0, 0.8, 1.2]
+   ]
+  },
+  "METUPowerLab_Inductors_SurfaceMounts/6x5_7mm": {
+   "part": "EXLA1V0505-4R7-R",
+   "document": "Eaton EXLA1V05 datasheet ELX1220",
+   "page": 2,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "terminals 1.1 mm wide, 2.3 mm apart; the pads are longer than Eaton's land (2.0 mm gap, 4.5 mm overall)",
+   "pads": [
+    ["1", -1.7, 0],
+    ["2", 1.7, 0]
+   ]
+  },
+  "METUPowerLab_Inductors_SurfaceMounts/6x6mm": {
+   "part": "VLS6045EX-101M",
+   "document": "TDK VLS6045EX datasheet, shape and dimensions",
+   "page": 4,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "terminals 1.7 mm wide, 2.6 mm apart; Wuerth 74404063 (p 1: 1.55 mm wide, 2.9 mm apart) uses the same footprint",
+   "pads": [
+    ["1", -2.15, 0],
+    ["2", 2.15, 0]
+   ]
+  },
+  "METUPowerLab_Inductors_SurfaceMounts/SMNR6045": {
+   "part": "SMNR6045",
+   "document": "SMNR6045 datasheet, land pattern",
+   "page": 2,
+   "checked": "2026-12-28",
+   "compare": "land",
+   "pads": [
+    ["1", -2.25, 0, 1.7, 5.7],
+    ["2", 2.25, 0, 1.7, 5.7]
+   ]
+  },
+  "METUPowerLab_Inductors_SurfaceMounts/XAL1010": {
+   "part": "XAL1010-103MED",
+   "document": "Coilcraft XAL1010 datasheet, document 804-4 (09/08/15), recommended land pattern",
+   "page": 4,
+   "checked": "2026-12-28",
+   "compare": "land",
+   "pads": [
+    ["1", -3.325, 0, 2.38, 9.0],
+    ["2", 3.325, 0, 2.38, 9.0]
+   ]
+  },
+  "METUPowerLab_Fuses_PTCs/1812_Style2": {
+   "part": "MF-MSMF style 2",
+   "document": "Bourns MF-MSMF datasheet, recommended pad layout style 2",
+   "page": 7,
+   "checked": "2026-12-28",
+   "compare": "land",
+   "pads": [
+    ["1", -2.39, 0, 1.68, 2.95],
+    ["2", 2.39, 0, 1.68, 2.95]
+   ]
+  },
+  "METUPowerLab_Diodes_TVSDiodes/SOD-323": {
+   "part": "CDSOD323-T24SC",
+   "document": "Bourns CDSOD323-TxxSC datasheet, recommended footprint",
+   "page": 3,
+   "checked": "2026-12-28",
+   "compare": "land",
+   "pads": [
+    ["1", -1.1, 0, 0.8, 0.5],
+    ["2", 1.1, 0, 0.8, 0.5]
+   ]
+  },
+  "METUPowerLab_Diodes_TVSDiodes/DO-214AC": {
+   "part": "SMAJ54CA",
+   "document": "SMAJ series datasheet, suggested pad layout",
+   "page": 5,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "pads are 2.0 mm long, the maker suggests 2.5 mm",
+   "pads": [
+    ["1", -2.0, 0],
+    ["2", 2.0, 0]
+   ]
+  },
+  "METUPowerLab_Diodes_TVSDiodes/DO-214AA": {
+   "part": "SMBJ48CA-13-F",
+   "document": "SMBJ series datasheet, suggested pad layout",
+   "page": 6,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "pads are 2.0 x 2.1 mm, the maker suggests 2.5 x 2.3 mm",
+   "pads": [
+    ["1", -2.15, 0],
+    ["2", 2.15, 0]
+   ]
+  },
+  "METUPowerLab_Diodes_SchottkyDiodes/SOD-323": {
+   "part": "NSR0320MW2T1G",
+   "document": "onsemi NSR0320MW2T1 datasheet, case SOD-323 soldering footprint",
+   "page": 3,
+   "checked": "2026-12-28",
+   "compare": "land",
+   "note": "the library uses pad 2 for the cathode (symbol and silkscreen bar agree); onsemi calls the cathode 1",
+   "pads": [
+    ["2", -1.115, 0, 0.63, 0.83],
+    ["1", 1.115, 0, 0.63, 0.83]
+   ]
+  },
+  "METUPowerLab_Capacitors_AluminumElectrolytics_ThroughHoles/8.00x20.00mm_Horizontal": {
+   "part": "EEU-FR series",
+   "document": "Panasonic FR-A datasheet, D 8 x L 20 lead pitch 3.5 mm",
+   "page": 1,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "pads": [
+    ["1", -1.75, 0],
+    ["2", 1.75, 0]
+   ]
+  },
+  "METUPowerLab_Capacitors_AluminumPolymers_SurfaceMounts/6.3x5.9mm": {
+   "part": "25SVPF47M",
+   "document": "Panasonic OS-CON 25SVPF47M datasheet, size C6",
+   "page": 1,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "pads": [
+    ["1", -2.35, 0],
+    ["2", 2.35, 0]
+   ]
+  },
+  "METUPowerLab_Capacitors_AluminumPolymers_ThroughHoles/8.00x13.50mm": {
+   "part": "107AVG063MFBJ",
+   "document": "Cornell Dubilier AVG series datasheet, D 8 lead spacing 3.5 +-0.5 mm",
+   "page": 1,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "holes are 4.0 mm apart, inside the maker's tolerance",
+   "pads": [
+    ["1", -1.75, 0],
+    ["2", 1.75, 0]
+   ]
+  },
+  "METUPowerLab_Connectors_PowerConnectors/XT60PW-M": {
+   "part": "XT60PW-M",
+   "document": "Amass XT60PW-M product specification 2025V0",
+   "page": 2,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "pads": [
+    ["1", -3.6, 0],
+    ["2", 3.6, 0]
+   ]
+  },
+  "METUPowerLab_CircuitProtections_IdealDiodes/SOT-23-6": {
+   "part": "LM5050-1",
+   "document": "TI LM5050-1 datasheet, drawing DDC0006A",
+   "page": 28,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "pads are 0.8 x 0.4 mm, smaller than TI's",
+   "pads": [
+    ["1", -1.35, -0.95],
+    ["2", -1.35, 0.0],
+    ["3", -1.35, 0.95],
+    ["4", 1.35, 0.95],
+    ["5", 1.35, 0.0],
+    ["6", 1.35, -0.95]
+   ]
+  },
+  "METUPowerLab_Memories_EEPROM/SOT-23-6": {
+   "part": "93LC56BT-I/OT",
+   "document": "Microchip 93LC56B datasheet, 6-lead SOT-23 land pattern",
+   "page": 30,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "pads are 0.8 x 0.4 mm, smaller than Microchip's 1.10 x 0.60 mm",
+   "pads": [
+    ["1", -1.4, -0.95],
+    ["2", -1.4, 0.0],
+    ["3", -1.4, 0.95],
+    ["4", 1.4, 0.95],
+    ["5", 1.4, 0.0],
+    ["6", 1.4, -0.95]
+   ]
+  },
+  "METUPowerLab_Logics_Comparators/SOT-23-5": {
+   "part": "TS391ILT",
+   "document": "ST TS391 datasheet, SOT23-5L package",
+   "page": 9,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "pads": [
+    ["1", -1.22, -0.95],
+    ["2", -1.22, 0],
+    ["3", -1.22, 0.95],
+    ["4", 1.22, 0.95],
+    ["5", 1.22, -0.95]
+   ]
+  },
+  "METUPowerLab_Logics_Comparators/8-SOIC": {
+   "part": "LM211DT",
+   "document": "ST LM211 datasheet, SO-8 package",
+   "page": 12,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "pads": [
+    ["1", -2.6, -1.905],
+    ["2", -2.6, -0.635],
+    ["3", -2.6, 0.635],
+    ["4", -2.6, 1.905],
+    ["5", 2.6, 1.905],
+    ["6", 2.6, 0.635],
+    ["7", 2.6, -0.635],
+    ["8", 2.6, -1.905]
+   ]
+  },
+  "METUPowerLab_Logics_Counters/SOIC-16": {
+   "part": "CD4017BM96",
+   "document": "TI CD4017B datasheet, drawing 4040047-6 (D, R-PDSO-G16)",
+   "page": 13,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "middle of the lead foot (E 5.80-6.20, L 0.40-1.27 mm); pads are 2.0 x 0.4 mm",
+   "pads": [
+    ["1", -2.58, -4.445],
+    ["2", -2.58, -3.175],
+    ["3", -2.58, -1.905],
+    ["4", -2.58, -0.635],
+    ["5", -2.58, 0.635],
+    ["6", -2.58, 1.905],
+    ["7", -2.58, 3.175],
+    ["8", -2.58, 4.445],
+    ["9", 2.58, 4.445],
+    ["10", 2.58, 3.175],
+    ["11", 2.58, 1.905],
+    ["12", 2.58, 0.635],
+    ["13", 2.58, -0.635],
+    ["14", 2.58, -1.905],
+    ["15", 2.58, -3.175],
+    ["16", 2.58, -4.445]
+   ]
+  },
+  "METUPowerLab_Switching_PWMControllers/SOIC-16": {
+   "part": "TL494CDR",
+   "document": "TI TL494 datasheet, drawing 4040047-6 (D, R-PDSO-G16)",
+   "page": 28,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "middle of the lead foot (E 5.80-6.20, L 0.40-1.27 mm); pads are 2.0 x 0.4 mm",
+   "pads": [
+    ["1", -2.58, -4.445],
+    ["2", -2.58, -3.175],
+    ["3", -2.58, -1.905],
+    ["4", -2.58, -0.635],
+    ["5", -2.58, 0.635],
+    ["6", -2.58, 1.905],
+    ["7", -2.58, 3.175],
+    ["8", -2.58, 4.445],
+    ["9", 2.58, 4.445],
+    ["10", 2.58, 3.175],
+    ["11", 2.58, 1.905],
+    ["12", 2.58, 0.635],
+    ["13", 2.58, -0.635],
+    ["14", 2.58, -1.905],
+    ["15", 2.58, -3.175],
+    ["16", 2.58, -4.445]
+   ]
+  },
+  "METUPowerLab_Regulators_LDOs/SOT-223": {
+   "part": "NCP1117ST33T3G",
+   "document": "onsemi NCP1117 datasheet, case 318E soldering footprint",
+   "page": 17,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "pads are narrower than onsemi's (1.5 x 2.0, tab 3.8 x 2.0 mm)",
+   "pads": [
+    ["1", -2.3, 3.15],
+    ["2", 0, 3.15],
+    ["3", 2.3, 3.15],
+    ["2", 0, -3.15]
+   ]
+  },
+  "METUPowerLab_Sensors_HallEffect/SOT-23W": {
+   "part": "A1220LLHLT-T",
+   "document": "Allegro A1220 datasheet, package LH (SOT-23W) reference land pattern",
+   "page": 13,
+   "checked": "2026-12-28",
+   "compare": "land",
+   "pads": [
+    ["1", -1.2, -0.95, 1.0, 0.7],
+    ["2", -1.2, 0.95, 1.0, 0.7],
+    ["3", 1.2, 0, 1.0, 0.7]
+   ]
+  },
+  "METUPowerLab_Interfaces_USBBridges/24-QFN": {
+   "part": "CP2102N-A02-GQFN24R",
+   "document": "Silicon Labs CP2102N datasheet, QFN24 land pattern",
+   "page": 39,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "pads": [
+    ["1", -1.95, -1.25],
+    ["2", -1.95, -0.75],
+    ["3", -1.95, -0.25],
+    ["4", -1.95, 0.25],
+    ["5", -1.95, 0.75],
+    ["6", -1.95, 1.25],
+    ["7", -1.25, 1.95],
+    ["8", -0.75, 1.95],
+    ["9", -0.25, 1.95],
+    ["10", 0.25, 1.95],
+    ["11", 0.75, 1.95],
+    ["12", 1.25, 1.95],
+    ["13", 1.95, 1.25],
+    ["14", 1.95, 0.75],
+    ["15", 1.95, 0.25],
+    ["16", 1.95, -0.25],
+    ["17", 1.95, -0.75],
+    ["18", 1.95, -1.25],
+    ["19", 1.25, -1.95],
+    ["20", 0.75, -1.95],
+    ["21", 0.25, -1.95],
+    ["22", -0.25, -1.95],
+    ["23", -0.75, -1.95],
+    ["24", -1.25, -1.95],
+    ["25", 0, 0]
+   ]
+  },
+  "METUPowerLab_Interfaces_USBBridges/48-LQFP": {
+   "part": "FT232HL-REEL",
+   "document": "FTDI FT232H datasheet, LQFP-48 package",
+   "page": 59,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "pads": [
+    ["1", -4.2, -2.75],
+    ["2", -4.2, -2.25],
+    ["3", -4.2, -1.75],
+    ["4", -4.2, -1.25],
+    ["5", -4.2, -0.75],
+    ["6", -4.2, -0.25],
+    ["7", -4.2, 0.25],
+    ["8", -4.2, 0.75],
+    ["9", -4.2, 1.25],
+    ["10", -4.2, 1.75],
+    ["11", -4.2, 2.25],
+    ["12", -4.2, 2.75],
+    ["13", -2.75, 4.2],
+    ["14", -2.25, 4.2],
+    ["15", -1.75, 4.2],
+    ["16", -1.25, 4.2],
+    ["17", -0.75, 4.2],
+    ["18", -0.25, 4.2],
+    ["19", 0.25, 4.2],
+    ["20", 0.75, 4.2],
+    ["21", 1.25, 4.2],
+    ["22", 1.75, 4.2],
+    ["23", 2.25, 4.2],
+    ["24", 2.75, 4.2],
+    ["25", 4.2, 2.75],
+    ["26", 4.2, 2.25],
+    ["27", 4.2, 1.75],
+    ["28", 4.2, 1.25],
+    ["29", 4.2, 0.75],
+    ["30", 4.2, 0.25],
+    ["31", 4.2, -0.25],
+    ["32", 4.2, -0.75],
+    ["33", 4.2, -1.25],
+    ["34", 4.2, -1.75],
+    ["35", 4.2, -2.25],
+    ["36", 4.2, -2.75],
+    ["37", 2.75, -4.2],
+    ["38", 2.25, -4.2],
+    ["39", 1.75, -4.2],
+    ["40", 1.25, -4.2],
+    ["41", 0.75, -4.2],
+    ["42", 0.25, -4.2],
+    ["43", -0.25, -4.2],
+    ["44", -0.75, -4.2],
+    ["45", -1.25, -4.2],
+    ["46", -1.75, -4.2],
+    ["47", -2.25, -4.2],
+    ["48", -2.75, -4.2]
+   ]
+  },
+  "METUPowerLab_Microcontrollers_STM32/LQFP-144_20x20mm_P0.5mm": {
+   "part": "STM32H743ZIT6",
+   "document": "ST STM32H743 datasheet, LQFP144 recommended footprint",
+   "page": 327,
+   "checked": "2026-12-28",
+   "compare": "land",
+   "pads": [
+    ["1", -10.625, -8.75, 1.35, 0.35],
+    ["2", -10.625, -8.25, 1.35, 0.35],
+    ["3", -10.625, -7.75, 1.35, 0.35],
+    ["4", -10.625, -7.25, 1.35, 0.35],
+    ["5", -10.625, -6.75, 1.35, 0.35],
+    ["6", -10.625, -6.25, 1.35, 0.35],
+    ["7", -10.625, -5.75, 1.35, 0.35],
+    ["8", -10.625, -5.25, 1.35, 0.35],
+    ["9", -10.625, -4.75, 1.35, 0.35],
+    ["10", -10.625, -4.25, 1.35, 0.35],
+    ["11", -10.625, -3.75, 1.35, 0.35],
+    ["12", -10.625, -3.25, 1.35, 0.35],
+    ["13", -10.625, -2.75, 1.35, 0.35],
+    ["14", -10.625, -2.25, 1.35, 0.35],
+    ["15", -10.625, -1.75, 1.35, 0.35],
+    ["16", -10.625, -1.25, 1.35, 0.35],
+    ["17", -10.625, -0.75, 1.35, 0.35],
+    ["18", -10.625, -0.25, 1.35, 0.35],
+    ["19", -10.625, 0.25, 1.35, 0.35],
+    ["20", -10.625, 0.75, 1.35, 0.35],
+    ["21", -10.625, 1.25, 1.35, 0.35],
+    ["22", -10.625, 1.75, 1.35, 0.35],
+    ["23", -10.625, 2.25, 1.35, 0.35],
+    ["24", -10.625, 2.75, 1.35, 0.35],
+    ["25", -10.625, 3.25, 1.35, 0.35],
+    ["26", -10.625, 3.75, 1.35, 0.35],
+    ["27", -10.625, 4.25, 1.35, 0.35],
+    ["28", -10.625, 4.75, 1.35, 0.35],
+    ["29", -10.625, 5.25, 1.35, 0.35],
+    ["30", -10.625, 5.75, 1.35, 0.35],
+    ["31", -10.625, 6.25, 1.35, 0.35],
+    ["32", -10.625, 6.75, 1.35, 0.35],
+    ["33", -10.625, 7.25, 1.35, 0.35],
+    ["34", -10.625, 7.75, 1.35, 0.35],
+    ["35", -10.625, 8.25, 1.35, 0.35],
+    ["36", -10.625, 8.75, 1.35, 0.35],
+    ["37", -8.75, 10.625, 0.35, 1.35],
+    ["38", -8.25, 10.625, 0.35, 1.35],
+    ["39", -7.75, 10.625, 0.35, 1.35],
+    ["40", -7.25, 10.625, 0.35, 1.35],
+    ["41", -6.75, 10.625, 0.35, 1.35],
+    ["42", -6.25, 10.625, 0.35, 1.35],
+    ["43", -5.75, 10.625, 0.35, 1.35],
+    ["44", -5.25, 10.625, 0.35, 1.35],
+    ["45", -4.75, 10.625, 0.35, 1.35],
+    ["46", -4.25, 10.625, 0.35, 1.35],
+    ["47", -3.75, 10.625, 0.35, 1.35],
+    ["48", -3.25, 10.625, 0.35, 1.35],
+    ["49", -2.75, 10.625, 0.35, 1.35],
+    ["50", -2.25, 10.625, 0.35, 1.35],
+    ["51", -1.75, 10.625, 0.35, 1.35],
+    ["52", -1.25, 10.625, 0.35, 1.35],
+    ["53", -0.75, 10.625, 0.35, 1.35],
+    ["54", -0.25, 10.625, 0.35, 1.35],
+    ["55", 0.25, 10.625, 0.35, 1.35],
+    ["56", 0.75, 10.625, 0.35, 1.35],
+    ["57", 1.25, 10.625, 0.35, 1.35],
+    ["58", 1.75, 10.625, 0.35, 1.35],
+    ["59", 2.25, 10.625, 0.35, 1.35],
+    ["60", 2.75, 10.625, 0.35, 1.35],
+    ["61", 3.25, 10.625, 0.35, 1.35],
+    ["62", 3.75, 10.625, 0.35, 1.35],
+    ["63", 4.25, 10.625, 0.35, 1.35],
+    ["64", 4.75, 10.625, 0.35, 1.35],
+    ["65", 5.25, 10.625, 0.35, 1.35],
+    ["66", 5.75, 10.625, 0.35, 1.35],
+    ["67", 6.25, 10.625, 0.35, 1.35],
+    ["68", 6.75, 10.625, 0.35, 1.35],
+    ["69", 7.25, 10.625, 0.35, 1.35],
+    ["70", 7.75, 10.625, 0.35, 1.35],
+    ["71", 8.25, 10.625, 0.35, 1.35],
+    ["72", 8.75, 10.625, 0.35, 1.35],
+    ["73", 10.625, 8.75, 1.35, 0.35],
+    ["74", 10.625, 8.25, 1.35, 0.35],
+    ["75", 10.625, 7.75, 1.35, 0.35],
+    ["76", 10.625, 7.25, 1.35, 0.35],
+    ["77", 10.625, 6.75, 1.35, 0.35],
+    ["78", 10.625, 6.25, 1.35, 0.35],
+    ["79", 10.625, 5.75, 1.35, 0.35],
+    ["80", 10.625, 5.25, 1.35, 0.35],
+    ["81", 10.625, 4.75, 1.35, 0.35],
+    ["82", 10.625, 4.25, 1.35, 0.35],
+    ["83", 10.625, 3.75, 1.35, 0.35],
+    ["84", 10.625, 3.25, 1.35, 0.35],
+    ["85", 10.625, 2.75, 1.35, 0.35],
+    ["86", 10.625, 2.25, 1.35, 0.35],
+    ["87", 10.625, 1.75, 1.35, 0.35],
+    ["88", 10.625, 1.25, 1.35, 0.35],
+    ["89", 10.625, 0.75, 1.35, 0.35],
+    ["90", 10.625, 0.25, 1.35, 0.35],
+    ["91", 10.625, -0.25, 1.35, 0.35],
+    ["92", 10.625, -0.75, 1.35, 0.35],
+    ["93", 10.625, -1.25, 1.35, 0.35],
+    ["94", 10.625, -1.75, 1.35, 0.35],
+    ["95", 10.625, -2.25, 1.35, 0.35],
+    ["96", 10.625, -2.75, 1.35, 0.35],
+    ["97", 10.625, -3.25, 1.35, 0.35],
+    ["98", 10.625, -3.75, 1.35, 0.35],
+    ["99", 10.625, -4.25, 1.35, 0.35],
+    ["100", 10.625, -4.75, 1.35, 0.35],
+    ["101", 10.625, -5.25, 1.35, 0.35],
+    ["102", 10.625, -5.75, 1.35, 0.35],
+    ["103", 10.625, -6.25, 1.35, 0.35],
+    ["104", 10.625, -6.75, 1.35, 0.35],
+    ["105", 10.625, -7.25, 1.35, 0.35],
+    ["106", 10.625, -7.75, 1.35, 0.35],
+    ["107", 10.625, -8.25, 1.35, 0.35],
+    ["108", 10.625, -8.75, 1.35, 0.35],
+    ["109", 8.75, -10.625, 0.35, 1.35],
+    ["110", 8.25, -10.625, 0.35, 1.35],
+    ["111", 7.75, -10.625, 0.35, 1.35],
+    ["112", 7.25, -10.625, 0.35, 1.35],
+    ["113", 6.75, -10.625, 0.35, 1.35],
+    ["114", 6.25, -10.625, 0.35, 1.35],
+    ["115", 5.75, -10.625, 0.35, 1.35],
+    ["116", 5.25, -10.625, 0.35, 1.35],
+    ["117", 4.75, -10.625, 0.35, 1.35],
+    ["118", 4.25, -10.625, 0.35, 1.35],
+    ["119", 3.75, -10.625, 0.35, 1.35],
+    ["120", 3.25, -10.625, 0.35, 1.35],
+    ["121", 2.75, -10.625, 0.35, 1.35],
+    ["122", 2.25, -10.625, 0.35, 1.35],
+    ["123", 1.75, -10.625, 0.35, 1.35],
+    ["124", 1.25, -10.625, 0.35, 1.35],
+    ["125", 0.75, -10.625, 0.35, 1.35],
+    ["126", 0.25, -10.625, 0.35, 1.35],
+    ["127", -0.25, -10.625, 0.35, 1.35],
+    ["128", -0.75, -10.625, 0.35, 1.35],
+    ["129", -1.25, -10.625, 0.35, 1.35],
+    ["130", -1.75, -10.625, 0.35, 1.35],
+    ["131", -2.25, -10.625, 0.35, 1.35],
+    ["132", -2.75, -10.625, 0.35, 1.35],
+    ["133", -3.25, -10.625, 0.35, 1.35],
+    ["134", -3.75, -10.625, 0.35, 1.35],
+    ["135", -4.25, -10.625, 0.35, 1.35],
+    ["136", -4.75, -10.625, 0.35, 1.35],
+    ["137", -5.25, -10.625, 0.35, 1.35],
+    ["138", -5.75, -10.625, 0.35, 1.35],
+    ["139", -6.25, -10.625, 0.35, 1.35],
+    ["140", -6.75, -10.625, 0.35, 1.35],
+    ["141", -7.25, -10.625, 0.35, 1.35],
+    ["142", -7.75, -10.625, 0.35, 1.35],
+    ["143", -8.25, -10.625, 0.35, 1.35],
+    ["144", -8.75, -10.625, 0.35, 1.35]
+   ]
+  },
+  "METUPowerLab_Microcontrollers_ESP32/ESP32-WROOM-32E": {
+   "part": "ESP32-WROOM-32E",
+   "document": "Espressif ESP32-WROOM-32E datasheet, recommended PCB land pattern",
+   "page": 43,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "pads": [
+    ["1", -8.75, -5.26],
+    ["2", -8.75, -3.99],
+    ["3", -8.75, -2.72],
+    ["4", -8.75, -1.45],
+    ["5", -8.75, -0.18],
+    ["6", -8.75, 1.09],
+    ["7", -8.75, 2.36],
+    ["8", -8.75, 3.63],
+    ["9", -8.75, 4.9],
+    ["10", -8.75, 6.17],
+    ["11", -8.75, 7.44],
+    ["12", -8.75, 8.71],
+    ["13", -8.75, 9.98],
+    ["14", -8.75, 11.25],
+    ["15", -5.715, 12.5],
+    ["16", -4.445, 12.5],
+    ["17", -3.175, 12.5],
+    ["18", -1.905, 12.5],
+    ["19", -0.635, 12.5],
+    ["20", 0.635, 12.5],
+    ["21", 1.905, 12.5],
+    ["22", 3.175, 12.5],
+    ["23", 4.445, 12.5],
+    ["24", 5.715, 12.5],
+    ["25", 8.75, 11.25],
+    ["26", 8.75, 9.98],
+    ["27", 8.75, 8.71],
+    ["28", 8.75, 7.44],
+    ["29", 8.75, 6.17],
+    ["30", 8.75, 4.9],
+    ["31", 8.75, 3.63],
+    ["32", 8.75, 2.36],
+    ["33", 8.75, 1.09],
+    ["34", 8.75, -0.18],
+    ["35", 8.75, -1.45],
+    ["36", 8.75, -2.72],
+    ["37", 8.75, -3.99],
+    ["38", 8.75, -5.26],
+    ["39", -2.9, 1.06],
+    ["39", -2.9, 2.46],
+    ["39", -2.9, 3.86],
+    ["39", -1.5, 1.06],
+    ["39", -1.5, 2.46],
+    ["39", -1.5, 3.86],
+    ["39", -0.1, 1.06],
+    ["39", -0.1, 2.46],
+    ["39", -0.1, 3.86]
+   ]
+  },
+  "METUPowerLab_Sensors_Encoders/16-VFQFN": {
+   "part": "MA730GQ-Z",
+   "document": "MPS MA730 datasheet rev 1.1, QFN-16 (3x3 mm) recommended land pattern",
+   "page": 26,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "MPS land: 0.70 x 0.25 mm pads, 2.90 mm between row centres, 1.70 mm exposed pad (called Shield in the library)",
+   "pads": [
+    ["1", -1.45, -0.75],
+    ["2", -1.45, -0.25],
+    ["3", -1.45, 0.25],
+    ["4", -1.45, 0.75],
+    ["5", -0.75, 1.45],
+    ["6", -0.25, 1.45],
+    ["7", 0.25, 1.45],
+    ["8", 0.75, 1.45],
+    ["9", 1.45, 0.75],
+    ["10", 1.45, 0.25],
+    ["11", 1.45, -0.25],
+    ["12", 1.45, -0.75],
+    ["13", 0.75, -1.45],
+    ["14", 0.25, -1.45],
+    ["15", -0.25, -1.45],
+    ["16", -0.75, -1.45],
+    ["Shield", 0, 0]
+   ]
+  },
+  "METUPowerLab_Sensors_Encoders/RLC2HD": {
+   "part": "RLC2HD",
+   "document": "RLS RLC2HD datasheet RLCD03, PCB footprint",
+   "page": 4,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "pads": [
+    ["8", -3.55, 0],
+    ["7", -3.55, -1.5],
+    ["6", -3.55, -3],
+    ["5", -3.55, -4.5],
+    ["4", -3.55, -6.5],
+    ["1", 3.55, -1.2],
+    ["2", 3.55, -2.7],
+    ["3", 3.55, -4.2]
+   ]
+  },
+  "METUPowerLab_Sensors_Encoders/RLM": {
+   "part": "RLM2HD",
+   "document": "RLS RLM datasheet RLMD01_16, PCB footprint",
+   "page": 4,
+   "checked": "2026-12-28",
+   "compare": "land",
+   "note": "pin row 1.05 mm from the case pin: 3.6 mm from the edge of the 5.1 mm wide case",
+   "pads": [
+    ["Shield", 0, 0, 2, 2],
+    ["8", 2.5, -1.05, 0.8, 1.4],
+    ["7", 3.5, -1.05, 0.8, 1.4],
+    ["6", 4.5, -1.05, 0.8, 1.4],
+    ["5", 5.5, -1.05, 0.8, 1.4],
+    ["4", 6.5, -1.05, 0.8, 1.4],
+    ["3", 7.5, -1.05, 0.8, 1.4],
+    ["2", 8.5, -1.05, 0.8, 1.4],
+    ["1", 9.5, -1.05, 0.8, 1.4]
+   ]
+  },
+  "METUPowerLab_Oscillators_Crystals/4-SMD_2x1.6mm": {
+   "part": "402F2001XIAR",
+   "document": "CTS 402 datasheet, suggested land pattern",
+   "page": 3,
+   "checked": "2026-12-28",
+   "compare": "land",
+   "note": "CTS pins 2 and 4 are ground: both pad 2 in the library; CTS pin 3 is pad 3",
+   "pads": [
+    ["1", -0.7, 0.55, 0.9, 0.8],
+    ["2", -0.7, -0.55, 0.9, 0.8],
+    ["2", 0.7, 0.55, 0.9, 0.8],
+    ["3", 0.7, -0.55, 0.9, 0.8]
+   ]
+  },
+  "METUPowerLab_Switches_TactileSwitches/TL6330AF200Q": {
+   "part": "TL6330AF200Q",
+   "document": "E-Switch TL6330 datasheet, recommended PCB layout",
+   "page": 2,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "E-Switch numbers the four pads 1-4; 1 and 2 (one contact) are pad 1, 3 and 4 are pad 2",
+   "pads": [
+    ["1", -2.05, 0.8],
+    ["1", 2.05, 0.8],
+    ["2", -2.05, -0.8],
+    ["2", 2.05, -0.8]
+   ]
+  },
+  "METUPowerLab_Transistors_PowerBlocks/22-PowerTFDFN": {
+   "part": "CSD88599Q5DC",
+   "document": "TI CSD88584Q5DC datasheet, drawing DMM0022A",
+   "page": 25,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "same TI package drawing, read in another part's datasheet; TI pins 3-11 are pad 3, 12-20 pad 4, 21 pad 5, 22 pad 6, corner pads 7-10, exposed pad 11",
+   "pads": [
+    ["1", -2.35, -2.5],
+    ["2", -2.35, -2.0],
+    ["3", -2.35, -1.5],
+    ["3", -2.35, -1.0],
+    ["3", -2.35, -0.5],
+    ["3", -2.35, 0.0],
+    ["3", -2.35, 0.5],
+    ["3", -2.35, 1.0],
+    ["3", -2.35, 1.5],
+    ["3", -2.35, 2.0],
+    ["3", -2.35, 2.5],
+    ["6", 2.35, -2.5],
+    ["5", 2.35, -2.0],
+    ["4", 2.35, -1.5],
+    ["4", 2.35, -1.0],
+    ["4", 2.35, -0.5],
+    ["4", 2.35, 0.0],
+    ["4", 2.35, 0.5],
+    ["4", 2.35, 1.0],
+    ["4", 2.35, 1.5],
+    ["4", 2.35, 2.0],
+    ["4", 2.35, 2.5],
+    ["8", -2.115, -3.013],
+    ["7", 2.115, -3.013],
+    ["9", -2.115, 3.013],
+    ["10", 2.115, 3.013],
+    ["11", 0, 0]
+   ]
+  },
+  "METUPowerLab_Transistors_GaNFETs_PowerStages/13-PowerWFQFN": {
+   "part": "EPC23102",
+   "document": "EPC EPC23102 datasheet, recommended land pattern",
+   "page": 16,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "pads": [
+    ["1", -2.25, -0.575],
+    ["2", -2.25, -0.075],
+    ["3", -2.25, 0.425],
+    ["4", -2.25, 0.925],
+    ["5", -2.263, 1.425],
+    ["6", -1.325, 1.5],
+    ["7", -0.825, 1.5],
+    ["8", -0.325, 1.7],
+    ["8", 0.175, 1.7],
+    ["8", 0.675, 1.7],
+    ["8", 1.175, 1.7],
+    ["8", 1.675, 1.7],
+    ["8", 2.175, 1.7],
+    ["9", 0.863, 0],
+    ["10", -0.325, -1.7],
+    ["10", 0.175, -1.7],
+    ["10", 0.675, -1.7],
+    ["10", 1.175, -1.7],
+    ["10", 1.675, -1.7],
+    ["10", 2.175, -1.7],
+    ["11", -1.175, -1.5],
+    ["12", -1.675, -1.5],
+    ["13", -2.4375, -1.425]
+   ]
+  },
+  "METUPowerLab_Transistors_MOSFETs/8-PowerTDFN(5x6mm)": {
+   "part": "NTMFS006N08MC",
+   "document": "onsemi NTMFS006N08MC datasheet, case 483AE",
+   "page": 7,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "onsemi pins 1-3 (source) are pad 1, 4 (gate) pad 2, 5-8 (drain) pad 3; NVMFS6H800N case 507BA fits too",
+   "pads": [
+    ["1", -1.905, 2.745],
+    ["1", -0.635, 2.745],
+    ["1", 0.635, 2.745],
+    ["2", 1.905, 2.745],
+    ["3", 0, -0.9]
+   ]
+  },
+  "METUPowerLab_Transistors_MOSFETs/8-PowerTDFN(5x6mm)Dual": {
+   "part": "NVMFD6H840NLWFT1G",
+   "document": "onsemi NVMFD6H840NL datasheet, case 506BT",
+   "page": 7,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "onsemi pins 5, 6 (drain 2) are pad 5 and 7, 8 (drain 1) are pad 6",
+   "pads": [
+    ["1", 0.595, -0.23],
+    ["2", 1.865, -0.23],
+    ["3", 3.135, -0.23],
+    ["4", 4.405, -0.23],
+    ["5", 3.7, -3.45],
+    ["6", 1.3, -3.45]
+   ]
+  },
+  "METUPowerLab_Connectors_RFConnectors/U.FL-R-SMT-1": {
+   "part": "U.FL-R-SMT-1(80)",
+   "document": "Hirose U.FL datasheet, recommended PCB mounting pattern",
+   "page": 3,
+   "checked": "2026-12-28",
+   "compare": "land",
+   "pads": [
+    ["1", 0, 1.525, 1, 1.05],
+    ["2", -1.475, 0, 1.05, 2.2],
+    ["2", 1.475, 0, 1.05, 2.2]
+   ]
+  },
+  "METUPowerLab_RF_Antennas/47948-0001": {
+   "part": "47948-0001",
+   "document": "Molex drawing SD-47948-001",
+   "page": 1,
+   "checked": "2026-12-28",
+   "compare": "land",
+   "note": "symmetrical pads; the feed pad was compared by eye (bottom right in Molex's bottom view)",
+   "pads": [
+    ["1", 1.075, -1.075, 1.35, 1.35],
+    ["2", -1.075, -1.075, 1.35, 1.35],
+    ["2", -1.075, 1.075, 1.35, 1.35],
+    ["2", 1.075, 1.075, 1.35, 1.35]
+   ]
+  },
+  "METUPowerLab_Connectors_SignalConnectors/0430451209": {
+   "part": "0430451209",
+   "document": "Molex drawing SD-43045-004, PCB layout component side",
+   "page": 1,
+   "checked": "2026-12-28",
+   "compare": "land",
+   "note": "circuits run in the same direction in both rows (7 is behind 1)",
+   "pads": [
+    ["1", -7.5, 0, 1.27, 2.92],
+    ["2", -4.5, 0, 1.27, 2.92],
+    ["3", -1.5, 0, 1.27, 2.92],
+    ["4", 1.5, 0, 1.27, 2.92],
+    ["5", 4.5, 0, 1.27, 2.92],
+    ["6", 7.5, 0, 1.27, 2.92],
+    ["7", -7.5, 4.63, 1.27, 2.92],
+    ["8", -4.5, 4.63, 1.27, 2.92],
+    ["9", -1.5, 4.63, 1.27, 2.92],
+    ["10", 1.5, 4.63, 1.27, 2.92],
+    ["11", 4.5, 4.63, 1.27, 2.92],
+    ["12", 7.5, 4.63, 1.27, 2.92],
+    ["Shield", -11.395, -5.47, 3.43, 1.65],
+    ["Shield", 11.395, -5.47, 3.43, 1.65]
+   ]
+  },
+  "METUPowerLab_Connectors_SignalConnectors/0430451809": {
+   "part": "0430451809",
+   "document": "Molex drawing SD-43045-004, PCB layout component side",
+   "page": 1,
+   "checked": "2026-12-28",
+   "compare": "land",
+   "note": "circuits run in the same direction in both rows (10 is behind 1)",
+   "pads": [
+    ["1", -12.0, 0, 1.27, 2.92],
+    ["2", -9.0, 0, 1.27, 2.92],
+    ["3", -6.0, 0, 1.27, 2.92],
+    ["4", -3.0, 0, 1.27, 2.92],
+    ["5", 0.0, 0, 1.27, 2.92],
+    ["6", 3.0, 0, 1.27, 2.92],
+    ["7", 6.0, 0, 1.27, 2.92],
+    ["8", 9.0, 0, 1.27, 2.92],
+    ["9", 12.0, 0, 1.27, 2.92],
+    ["10", -12.0, 4.63, 1.27, 2.92],
+    ["11", -9.0, 4.63, 1.27, 2.92],
+    ["12", -6.0, 4.63, 1.27, 2.92],
+    ["13", -3.0, 4.63, 1.27, 2.92],
+    ["14", 0.0, 4.63, 1.27, 2.92],
+    ["15", 3.0, 4.63, 1.27, 2.92],
+    ["16", 6.0, 4.63, 1.27, 2.92],
+    ["17", 9.0, 4.63, 1.27, 2.92],
+    ["18", 12.0, 4.63, 1.27, 2.92],
+    ["Shield", -15.895, -5.47, 3.43, 1.65],
+    ["Shield", 15.895, -5.47, 3.43, 1.65]
+   ]
+  },
+  "METUPowerLab_Connectors_SignalConnectors/2147210040": {
+   "part": "2147210040",
+   "document": "Molex drawing 214721000-SD, recommended PCB layout",
+   "page": 2,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "pads are 1.5 mm long, Molex shows 1.0 mm",
+   "pads": [
+    ["1", -1.2, 0],
+    ["2", -0.4, 0],
+    ["3", 0.4, 0],
+    ["4", 1.2, 0],
+    ["Shield", -2.5, 1.95],
+    ["Shield", 2.5, 1.95]
+   ]
+  },
+  "METUPowerLab_Connectors_SignalConnectors/384471-E": {
+   "part": "384471-E",
+   "document": "TE customer drawing C-324068-E, PCB layout proposal",
+   "page": 1,
+   "checked": "2026-12-28",
+   "compare": "land",
+   "note": "contact a1 is on the right with the tails towards the viewer",
+   "pads": [
+    ["4", -3.81, 5.9, 1.02, 3.2],
+    ["3", -1.27, 5.9, 1.02, 3.2],
+    ["2", 1.27, 5.9, 1.02, 3.2],
+    ["1", 3.81, 5.9, 1.02, 3.2],
+    ["Shield", -7.535, -2.45, 1.95, 2.7],
+    ["Shield", -7.535, 2.45, 1.95, 2.7],
+    ["Shield", 7.535, -2.45, 1.95, 2.7],
+    ["Shield", 7.535, 2.45, 1.95, 2.7]
+   ]
+  },
+  "METUPowerLab_Connectors_PowerConnectors/2157601002": {
+   "part": "2157601002",
+   "document": "Molex drawing 215760003-SD, PCB layout 2 ckt header",
+   "page": 1,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "circuit 1 is on the right with the pins up and the mating face down: a swapped pair can't be found automatically, compared by eye",
+   "pads": [
+    ["1", 1.5, 0],
+    ["2", -1.5, 0]
+   ]
+  },
+  "METUPowerLab_Connectors_PowerConnectors/2125201002": {
+   "part": "2125201002",
+   "document": "Molex drawing 2125200001-SD, PCB layout",
+   "page": 2,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "pin order compared by eye with the positioning peg",
+   "pads": [
+    ["1", 0, 2.1],
+    ["2", 0, -2.1]
+   ]
+  },
+  "METUPowerLab_Connectors_PowerConnectors/2002411212": {
+   "part": "2002411212",
+   "document": "Molex drawing 2002412000 rev D, PCB layout",
+   "page": 2,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "pin order compared by eye; peg hole 7.30 mm from the pins",
+   "pads": [
+    ["1", 2.85, 0],
+    ["2", -2.85, 0]
+   ]
+  },
+  "METUPowerLab_Connectors_Headers/0530480210": {
+   "part": "0530480210",
+   "document": "Molex drawing 530480001-SD, PCB layout",
+   "page": 1,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "pin order compared by eye with the mating face",
+   "pads": [
+    ["1", -0.625, 0],
+    ["2", 0.625, 0]
+   ]
+  },
+  "METUPowerLab_Connectors_Headers/L-KLS1-207C-1.50-2-10-R2": {
+   "part": "L-KLS1-207C-1.50-2-10-R2",
+   "document": "KLS KLS1-207C datasheet, PCB layout",
+   "page": 3,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "KLS gives no pin numbers; both rows are numbered in the same direction in the library",
+   "pads": [
+    ["1", -2.54, 0],
+    ["2", -1.27, 0],
+    ["3", 0.0, 0],
+    ["4", 1.27, 0],
+    ["5", 2.54, 0],
+    ["6", -2.54, -1.27],
+    ["7", -1.27, -1.27],
+    ["8", 0.0, -1.27],
+    ["9", 1.27, -1.27],
+    ["10", 2.54, -1.27]
+   ]
+  },
+  "METUPowerLab_Connectors_Headers/61300211121": {
+   "part": "61300211121",
+   "document": "Wuerth 61300211121 datasheet, recommended hole pattern",
+   "page": 1,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "pads": [
+    ["1", -1.27, 0],
+    ["2", 1.27, 0]
+   ]
+  },
+  "METUPowerLab_Connectors_Headers/61300511121": {
+   "part": "61300511121",
+   "document": "Wuerth 61300511121 datasheet, recommended hole pattern",
+   "page": 1,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "pads": [
+    ["1", -5.08, 0],
+    ["2", -2.54, 0],
+    ["3", 0.0, 0],
+    ["4", 2.54, 0],
+    ["5", 5.08, 0]
+   ]
+  },
+  "METUPowerLab_Connectors_Headers/61301911121": {
+   "part": "613019 11121 (cut from a longer strip)",
+   "document": "Wuerth 61300511121 datasheet, recommended hole pattern",
+   "page": 1,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "same series (WR-PHD 2.54 mm); Wuerth has no datasheet for 19 pins",
+   "pads": [
+    ["1", -22.86, 0],
+    ["2", -20.32, 0],
+    ["3", -17.78, 0],
+    ["4", -15.24, 0],
+    ["5", -12.7, 0],
+    ["6", -10.16, 0],
+    ["7", -7.62, 0],
+    ["8", -5.08, 0],
+    ["9", -2.54, 0],
+    ["10", 0.0, 0],
+    ["11", 2.54, 0],
+    ["12", 5.08, 0],
+    ["13", 7.62, 0],
+    ["14", 10.16, 0],
+    ["15", 12.7, 0],
+    ["16", 15.24, 0],
+    ["17", 17.78, 0],
+    ["18", 20.32, 0],
+    ["19", 22.86, 0]
+   ]
+  },
+  "METUPowerLab_Connectors_Headers/61301221121": {
+   "part": "61301221121",
+   "document": "Wuerth 61301221121 datasheet, recommended hole pattern",
+   "page": 1,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "pads": [
+    ["1", 0.0, 2.54],
+    ["2", 0.0, 0.0],
+    ["3", 2.54, 2.54],
+    ["4", 2.54, 0.0],
+    ["5", 5.08, 2.54],
+    ["6", 5.08, 0.0],
+    ["7", 7.62, 2.54],
+    ["8", 7.62, 0.0],
+    ["9", 10.16, 2.54],
+    ["10", 10.16, 0.0],
+    ["11", 12.7, 2.54],
+    ["12", 12.7, 0.0]
+   ]
+  },
+  "METUPowerLab_Connectors_Headers/61301221821": {
+   "part": "61301221821",
+   "document": "Wuerth 61301221821 datasheet, recommended hole pattern",
+   "page": 1,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "the two rows are numbered the other way round than in Wuerth's drawing, so that pin n meets pin n of the male header 61301221121 on the facing board; the socket itself has no polarity",
+   "pads": [
+    ["1", 0.0, 0.0],
+    ["2", 0.0, 2.54],
+    ["3", 2.54, 0.0],
+    ["4", 2.54, 2.54],
+    ["5", 5.08, 0.0],
+    ["6", 5.08, 2.54],
+    ["7", 7.62, 0.0],
+    ["8", 7.62, 2.54],
+    ["9", 10.16, 0.0],
+    ["10", 10.16, 2.54],
+    ["11", 12.7, 0.0],
+    ["12", 12.7, 2.54]
+   ]
+  },
+  "METUPowerLab_Connectors_Headers/FTSH-120-04-F-DH-A": {
+   "part": "FTSH-120-04-F-DH-A",
+   "document": "Samtec FTSH-1xx-xx-xxx-DH drawing",
+   "page": "1-2",
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "the library counts 1-20 along the inner row and 21-40 back; Samtec counts odd pins in one row and even in the other: match the mating part by position, not by number",
+   "pads": [
+    ["1", -12.065, -1.435],
+    ["2", -10.795, -1.435],
+    ["3", -9.525, -1.435],
+    ["4", -8.255, -1.435],
+    ["5", -6.985, -1.435],
+    ["6", -5.715, -1.435],
+    ["7", -4.445, -1.435],
+    ["8", -3.175, -1.435],
+    ["9", -1.905, -1.435],
+    ["10", -0.635, -1.435],
+    ["11", 0.635, -1.435],
+    ["12", 1.905, -1.435],
+    ["13", 3.175, -1.435],
+    ["14", 4.445, -1.435],
+    ["15", 5.715, -1.435],
+    ["16", 6.985, -1.435],
+    ["17", 8.255, -1.435],
+    ["18", 9.525, -1.435],
+    ["19", 10.795, -1.435],
+    ["20", 12.065, -1.435],
+    ["21", 12.065, 1.435],
+    ["22", 10.795, 1.435],
+    ["23", 9.525, 1.435],
+    ["24", 8.255, 1.435],
+    ["25", 6.985, 1.435],
+    ["26", 5.715, 1.435],
+    ["27", 4.445, 1.435],
+    ["28", 3.175, 1.435],
+    ["29", 1.905, 1.435],
+    ["30", 0.635, 1.435],
+    ["31", -0.635, 1.435],
+    ["32", -1.905, 1.435],
+    ["33", -3.175, 1.435],
+    ["34", -4.445, 1.435],
+    ["35", -5.715, 1.435],
+    ["36", -6.985, 1.435],
+    ["37", -8.255, 1.435],
+    ["38", -9.525, 1.435],
+    ["39", -10.795, 1.435],
+    ["40", -12.065, 1.435]
+   ]
+  },
+  "METUPowerLab_Connectors_ScrewTerminals/7770": {
+   "part": "7770",
+   "document": "Keystone Sturdi-Mount M3 PCB screw terminal page, 9/16/2011 (LCSC copy)",
+   "page": 1,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "pads": [
+    ["1", -2.5, -3.505],
+    ["1", -2.5, 3.505],
+    ["1", 2.5, -3.505],
+    ["1", 2.5, 3.505]
+   ]
+  },
+  "METUPowerLab_Connectors_USBConnectors_TYPE-A/Wurth_614004190021": {
+   "part": "614004190021",
+   "document": "Wuerth 614004190021 datasheet, recommended hole pattern",
+   "page": 1,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "Wuerth gives no pin numbers in the drawing: 1 VBUS, 2 D-, 3 D+, 4 GND as in the USB standard",
+   "pads": [
+    ["1", -3.5, 0],
+    ["2", -1, 0],
+    ["3", 1, 0],
+    ["4", 3.5, 0],
+    ["5", -6.57, 2.71],
+    ["5", 6.57, 2.71]
+   ]
+  },
+  "METUPowerLab_Inductors_SurfaceMounts/1210_Large": {
+   "part": "BCL322520RT-2R2M-D",
+   "document": "TDK BCL322520RT-D datasheet, recommended land pattern",
+   "page": 3,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "middle of the maker's 1.0 x 2.5 mm lands; Murata DFE322520F (p 1: 3.2 mm long, terminal 0.6 mm) also fits",
+   "pads": [
+    ["1", -1.3, 0],
+    ["2", 1.3, 0]
+   ]
+  },
+  "METUPowerLab_Inductors_SurfaceMounts/1210_Large_NS": {
+   "part": "BCL322520RT-2R2M-D",
+   "document": "TDK BCL322520RT-D datasheet, recommended land pattern",
+   "page": 3,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "middle of the maker's 1.0 x 2.5 mm lands; Murata DFE322520F (p 1: 3.2 mm long, terminal 0.6 mm) also fits",
+   "pads": [
+    ["1", -1.3, 0],
+    ["2", 1.3, 0]
+   ]
+  },
+  "METUPowerLab_Inductors_SurfaceMounts/1210_Medium": {
+   "part": "BCL322520RT-2R2M-D",
+   "document": "TDK BCL322520RT-D datasheet, recommended land pattern",
+   "page": 3,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "middle of the maker's 1.0 x 2.5 mm lands; Murata DFE322520F (p 1: 3.2 mm long, terminal 0.6 mm) also fits",
+   "pads": [
+    ["1", -1.3, 0],
+    ["2", 1.3, 0]
+   ]
+  },
+  "METUPowerLab_Inductors_SurfaceMounts/1210_Medium_NS": {
+   "part": "BCL322520RT-2R2M-D",
+   "document": "TDK BCL322520RT-D datasheet, recommended land pattern",
+   "page": 3,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "middle of the maker's 1.0 x 2.5 mm lands; Murata DFE322520F (p 1: 3.2 mm long, terminal 0.6 mm) also fits",
+   "pads": [
+    ["1", -1.3, 0],
+    ["2", 1.3, 0]
+   ]
+  },
+  "METUPowerLab_Inductors_SurfaceMounts/1210_Small": {
+   "part": "BCL322520RT-2R2M-D",
+   "document": "TDK BCL322520RT-D datasheet, recommended land pattern",
+   "page": 3,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "middle of the maker's 1.0 x 2.5 mm lands; Murata DFE322520F (p 1: 3.2 mm long, terminal 0.6 mm) also fits",
+   "pads": [
+    ["1", -1.3, 0],
+    ["2", 1.3, 0]
+   ]
+  },
+  "METUPowerLab_Inductors_SurfaceMounts/1210_Small_NS": {
+   "part": "BCL322520RT-2R2M-D",
+   "document": "TDK BCL322520RT-D datasheet, recommended land pattern",
+   "page": 3,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "middle of the maker's 1.0 x 2.5 mm lands; Murata DFE322520F (p 1: 3.2 mm long, terminal 0.6 mm) also fits",
+   "pads": [
+    ["1", -1.3, 0],
+    ["2", 1.3, 0]
+   ]
+  },
+  "METUPowerLab_Transistors_MOSFETs/SOT-23": {
+   "part": "AO3400A",
+   "document": "AOS package outline PO-00001 version N (SOT23), recommended land pattern",
+   "page": 1,
+   "checked": "2026-12-28",
+   "compare": "leads",
+   "note": "pads are 0.8 x 0.4 mm, AOS suggests 0.8 x 0.8 mm; pin 2 is the drain in the library (AOS shows G, S and D without numbers)",
+   "pads": [
+    ["1", -1.2, -0.95],
+    ["3", -1.2, 0.95],
+    ["2", 1.2, 0]
+   ]
+  },
+  "METUPowerLab_Modules_ComputeModules/RaspberryPi_CM4_DF40C-1.5mm": {
+   "part": "Compute Module 4, 2x DF40C-100DS-0.4V(51)",
+   "document": "Raspberry Pi CM4 datasheet Figure 4 (connector positions, pin corners); Hirose DF40 series catalogue p. 4 (land pattern)",
+   "page": 14,
+   "checked": "2026-12-28",
+   "compare": "land",
+   "pads": [
+    ["1", 7.3, -18.54, 0.2, 0.7],
+    ["2", 7.3, -15.46, 0.2, 0.7],
+    ["3", 6.9, -18.54, 0.2, 0.7],
+    ["4", 6.9, -15.46, 0.2, 0.7],
+    ["5", 6.5, -18.54, 0.2, 0.7],
+    ["6", 6.5, -15.46, 0.2, 0.7],
+    ["7", 6.1, -18.54, 0.2, 0.7],
+    ["8", 6.1, -15.46, 0.2, 0.7],
+    ["9", 5.7, -18.54, 0.2, 0.7],
+    ["10", 5.7, -15.46, 0.2, 0.7],
+    ["11", 5.3, -18.54, 0.2, 0.7],
+    ["12", 5.3, -15.46, 0.2, 0.7],
+    ["13", 4.9, -18.54, 0.2, 0.7],
+    ["14", 4.9, -15.46, 0.2, 0.7],
+    ["15", 4.5, -18.54, 0.2, 0.7],
+    ["16", 4.5, -15.46, 0.2, 0.7],
+    ["17", 4.1, -18.54, 0.2, 0.7],
+    ["18", 4.1, -15.46, 0.2, 0.7],
+    ["19", 3.7, -18.54, 0.2, 0.7],
+    ["20", 3.7, -15.46, 0.2, 0.7],
+    ["21", 3.3, -18.54, 0.2, 0.7],
+    ["22", 3.3, -15.46, 0.2, 0.7],
+    ["23", 2.9, -18.54, 0.2, 0.7],
+    ["24", 2.9, -15.46, 0.2, 0.7],
+    ["25", 2.5, -18.54, 0.2, 0.7],
+    ["26", 2.5, -15.46, 0.2, 0.7],
+    ["27", 2.1, -18.54, 0.2, 0.7],
+    ["28", 2.1, -15.46, 0.2, 0.7],
+    ["29", 1.7, -18.54, 0.2, 0.7],
+    ["30", 1.7, -15.46, 0.2, 0.7],
+    ["31", 1.3, -18.54, 0.2, 0.7],
+    ["32", 1.3, -15.46, 0.2, 0.7],
+    ["33", 0.9, -18.54, 0.2, 0.7],
+    ["34", 0.9, -15.46, 0.2, 0.7],
+    ["35", 0.5, -18.54, 0.2, 0.7],
+    ["36", 0.5, -15.46, 0.2, 0.7],
+    ["37", 0.1, -18.54, 0.2, 0.7],
+    ["38", 0.1, -15.46, 0.2, 0.7],
+    ["39", -0.3, -18.54, 0.2, 0.7],
+    ["40", -0.3, -15.46, 0.2, 0.7],
+    ["41", -0.7, -18.54, 0.2, 0.7],
+    ["42", -0.7, -15.46, 0.2, 0.7],
+    ["43", -1.1, -18.54, 0.2, 0.7],
+    ["44", -1.1, -15.46, 0.2, 0.7],
+    ["45", -1.5, -18.54, 0.2, 0.7],
+    ["46", -1.5, -15.46, 0.2, 0.7],
+    ["47", -1.9, -18.54, 0.2, 0.7],
+    ["48", -1.9, -15.46, 0.2, 0.7],
+    ["49", -2.3, -18.54, 0.2, 0.7],
+    ["50", -2.3, -15.46, 0.2, 0.7],
+    ["51", -2.7, -18.54, 0.2, 0.7],
+    ["52", -2.7, -15.46, 0.2, 0.7],
+    ["53", -3.1, -18.54, 0.2, 0.7],
+    ["54", -3.1, -15.46, 0.2, 0.7],
+    ["55", -3.5, -18.54, 0.2, 0.7],
+    ["56", -3.5, -15.46, 0.2, 0.7],
+    ["57", -3.9, -18.54, 0.2, 0.7],
+    ["58", -3.9, -15.46, 0.2, 0.7],
+    ["59", -4.3, -18.54, 0.2, 0.7],
+    ["60", -4.3, -15.46, 0.2, 0.7],
+    ["61", -4.7, -18.54, 0.2, 0.7],
+    ["62", -4.7, -15.46, 0.2, 0.7],
+    ["63", -5.1, -18.54, 0.2, 0.7],
+    ["64", -5.1, -15.46, 0.2, 0.7],
+    ["65", -5.5, -18.54, 0.2, 0.7],
+    ["66", -5.5, -15.46, 0.2, 0.7],
+    ["67", -5.9, -18.54, 0.2, 0.7],
+    ["68", -5.9, -15.46, 0.2, 0.7],
+    ["69", -6.3, -18.54, 0.2, 0.7],
+    ["70", -6.3, -15.46, 0.2, 0.7],
+    ["71", -6.7, -18.54, 0.2, 0.7],
+    ["72", -6.7, -15.46, 0.2, 0.7],
+    ["73", -7.1, -18.54, 0.2, 0.7],
+    ["74", -7.1, -15.46, 0.2, 0.7],
+    ["75", -7.5, -18.54, 0.2, 0.7],
+    ["76", -7.5, -15.46, 0.2, 0.7],
+    ["77", -7.9, -18.54, 0.2, 0.7],
+    ["78", -7.9, -15.46, 0.2, 0.7],
+    ["79", -8.3, -18.54, 0.2, 0.7],
+    ["80", -8.3, -15.46, 0.2, 0.7],
+    ["81", -8.7, -18.54, 0.2, 0.7],
+    ["82", -8.7, -15.46, 0.2, 0.7],
+    ["83", -9.1, -18.54, 0.2, 0.7],
+    ["84", -9.1, -15.46, 0.2, 0.7],
+    ["85", -9.5, -18.54, 0.2, 0.7],
+    ["86", -9.5, -15.46, 0.2, 0.7],
+    ["87", -9.9, -18.54, 0.2, 0.7],
+    ["88", -9.9, -15.46, 0.2, 0.7],
+    ["89", -10.3, -18.54, 0.2, 0.7],
+    ["90", -10.3, -15.46, 0.2, 0.7],
+    ["91", -10.7, -18.54, 0.2, 0.7],
+    ["92", -10.7, -15.46, 0.2, 0.7],
+    ["93", -11.1, -18.54, 0.2, 0.7],
+    ["94", -11.1, -15.46, 0.2, 0.7],
+    ["95", -11.5, -18.54, 0.2, 0.7],
+    ["96", -11.5, -15.46, 0.2, 0.7],
+    ["97", -11.9, -18.54, 0.2, 0.7],
+    ["98", -11.9, -15.46, 0.2, 0.7],
+    ["99", -12.3, -18.54, 0.2, 0.7],
+    ["100", -12.3, -15.46, 0.2, 0.7],
+    ["101", 7.3, 15.46, 0.2, 0.7],
+    ["102", 7.3, 18.54, 0.2, 0.7],
+    ["103", 6.9, 15.46, 0.2, 0.7],
+    ["104", 6.9, 18.54, 0.2, 0.7],
+    ["105", 6.5, 15.46, 0.2, 0.7],
+    ["106", 6.5, 18.54, 0.2, 0.7],
+    ["107", 6.1, 15.46, 0.2, 0.7],
+    ["108", 6.1, 18.54, 0.2, 0.7],
+    ["109", 5.7, 15.46, 0.2, 0.7],
+    ["110", 5.7, 18.54, 0.2, 0.7],
+    ["111", 5.3, 15.46, 0.2, 0.7],
+    ["112", 5.3, 18.54, 0.2, 0.7],
+    ["113", 4.9, 15.46, 0.2, 0.7],
+    ["114", 4.9, 18.54, 0.2, 0.7],
+    ["115", 4.5, 15.46, 0.2, 0.7],
+    ["116", 4.5, 18.54, 0.2, 0.7],
+    ["117", 4.1, 15.46, 0.2, 0.7],
+    ["118", 4.1, 18.54, 0.2, 0.7],
+    ["119", 3.7, 15.46, 0.2, 0.7],
+    ["120", 3.7, 18.54, 0.2, 0.7],
+    ["121", 3.3, 15.46, 0.2, 0.7],
+    ["122", 3.3, 18.54, 0.2, 0.7],
+    ["123", 2.9, 15.46, 0.2, 0.7],
+    ["124", 2.9, 18.54, 0.2, 0.7],
+    ["125", 2.5, 15.46, 0.2, 0.7],
+    ["126", 2.5, 18.54, 0.2, 0.7],
+    ["127", 2.1, 15.46, 0.2, 0.7],
+    ["128", 2.1, 18.54, 0.2, 0.7],
+    ["129", 1.7, 15.46, 0.2, 0.7],
+    ["130", 1.7, 18.54, 0.2, 0.7],
+    ["131", 1.3, 15.46, 0.2, 0.7],
+    ["132", 1.3, 18.54, 0.2, 0.7],
+    ["133", 0.9, 15.46, 0.2, 0.7],
+    ["134", 0.9, 18.54, 0.2, 0.7],
+    ["135", 0.5, 15.46, 0.2, 0.7],
+    ["136", 0.5, 18.54, 0.2, 0.7],
+    ["137", 0.1, 15.46, 0.2, 0.7],
+    ["138", 0.1, 18.54, 0.2, 0.7],
+    ["139", -0.3, 15.46, 0.2, 0.7],
+    ["140", -0.3, 18.54, 0.2, 0.7],
+    ["141", -0.7, 15.46, 0.2, 0.7],
+    ["142", -0.7, 18.54, 0.2, 0.7],
+    ["143", -1.1, 15.46, 0.2, 0.7],
+    ["144", -1.1, 18.54, 0.2, 0.7],
+    ["145", -1.5, 15.46, 0.2, 0.7],
+    ["146", -1.5, 18.54, 0.2, 0.7],
+    ["147", -1.9, 15.46, 0.2, 0.7],
+    ["148", -1.9, 18.54, 0.2, 0.7],
+    ["149", -2.3, 15.46, 0.2, 0.7],
+    ["150", -2.3, 18.54, 0.2, 0.7],
+    ["151", -2.7, 15.46, 0.2, 0.7],
+    ["152", -2.7, 18.54, 0.2, 0.7],
+    ["153", -3.1, 15.46, 0.2, 0.7],
+    ["154", -3.1, 18.54, 0.2, 0.7],
+    ["155", -3.5, 15.46, 0.2, 0.7],
+    ["156", -3.5, 18.54, 0.2, 0.7],
+    ["157", -3.9, 15.46, 0.2, 0.7],
+    ["158", -3.9, 18.54, 0.2, 0.7],
+    ["159", -4.3, 15.46, 0.2, 0.7],
+    ["160", -4.3, 18.54, 0.2, 0.7],
+    ["161", -4.7, 15.46, 0.2, 0.7],
+    ["162", -4.7, 18.54, 0.2, 0.7],
+    ["163", -5.1, 15.46, 0.2, 0.7],
+    ["164", -5.1, 18.54, 0.2, 0.7],
+    ["165", -5.5, 15.46, 0.2, 0.7],
+    ["166", -5.5, 18.54, 0.2, 0.7],
+    ["167", -5.9, 15.46, 0.2, 0.7],
+    ["168", -5.9, 18.54, 0.2, 0.7],
+    ["169", -6.3, 15.46, 0.2, 0.7],
+    ["170", -6.3, 18.54, 0.2, 0.7],
+    ["171", -6.7, 15.46, 0.2, 0.7],
+    ["172", -6.7, 18.54, 0.2, 0.7],
+    ["173", -7.1, 15.46, 0.2, 0.7],
+    ["174", -7.1, 18.54, 0.2, 0.7],
+    ["175", -7.5, 15.46, 0.2, 0.7],
+    ["176", -7.5, 18.54, 0.2, 0.7],
+    ["177", -7.9, 15.46, 0.2, 0.7],
+    ["178", -7.9, 18.54, 0.2, 0.7],
+    ["179", -8.3, 15.46, 0.2, 0.7],
+    ["180", -8.3, 18.54, 0.2, 0.7],
+    ["181", -8.7, 15.46, 0.2, 0.7],
+    ["182", -8.7, 18.54, 0.2, 0.7],
+    ["183", -9.1, 15.46, 0.2, 0.7],
+    ["184", -9.1, 18.54, 0.2, 0.7],
+    ["185", -9.5, 15.46, 0.2, 0.7],
+    ["186", -9.5, 18.54, 0.2, 0.7],
+    ["187", -9.9, 15.46, 0.2, 0.7],
+    ["188", -9.9, 18.54, 0.2, 0.7],
+    ["189", -10.3, 15.46, 0.2, 0.7],
+    ["190", -10.3, 18.54, 0.2, 0.7],
+    ["191", -10.7, 15.46, 0.2, 0.7],
+    ["192", -10.7, 18.54, 0.2, 0.7],
+    ["193", -11.1, 15.46, 0.2, 0.7],
+    ["194", -11.1, 18.54, 0.2, 0.7],
+    ["195", -11.5, 15.46, 0.2, 0.7],
+    ["196", -11.5, 18.54, 0.2, 0.7],
+    ["197", -11.9, 15.46, 0.2, 0.7],
+    ["198", -11.9, 18.54, 0.2, 0.7],
+    ["199", -12.3, 15.46, 0.2, 0.7],
+    ["200", -12.3, 18.54, 0.2, 0.7]
+   ]
   }
  }
 }

@@ -39,7 +39,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://weblib.samsungsem.com/mlcc/mlcc-ec-data-sheet.do?partNumber=CL05Y105KP6VPN"
+		(property "Datasheet" "https://www.cde.com/resources/catalogs/AVG.pdf"
 			(at 0 0 0)
 			(effects
 				(font

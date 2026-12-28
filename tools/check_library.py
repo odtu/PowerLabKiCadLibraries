@@ -90,7 +90,8 @@ RULES = OrderedDict([
     ("fp-datasheet-mismatch", (ERROR, "Pad numbers, positions and sizes must match the maker's drawing recorded in "
                                       "footprints/datasheet_checks.json")),
     ("fp-datasheet-unchecked", (WARNING, "Pads not yet compared with the maker's drawing: no entry in "
-                                         "footprints/datasheet_checks.json")),
+                                         "footprints/datasheet_checks.json (an ERROR for a footprint that a pull "
+                                         "request adds or changes)")),
 ])
 
 ALLOWED_REFERENCES = {"R", "C", "L", "D", "Q", "U", "J", "Y", "F", "FB", "SW", "TP", "AE", "FL"}
@@ -325,6 +326,10 @@ REVIEWED = [
     ("fp-datasheet-unchecked", "footprints/METUPowerLab_NetTies_*", None, "copper only, no maker document"),
     ("fp-datasheet-unchecked", "footprints/METUPowerLab_Jumpers_SolderJumpers.pretty/*", None,
      "copper only, no maker document"),
+    ("fp-datasheet-unchecked", "footprints/METUPowerLab_Mechanicals_MountingHoles.pretty/*", None,
+     "holes for screws, no maker document"),
+    ("fp-datasheet-unchecked", "*/Axial_L7.1mm_D2.8mm_P10.16mm_Horizontal.kicad_mod", None,
+     "axial leads are bent on assembly: the 10.16 mm hole pitch is our choice"),
     ("fp-datasheet-unchecked", "footprints/METUPowerLab_Mechanicals_Fiducials.pretty/*", None,
      "copper only, no maker document"),
     ("fp-datasheet-unchecked", "footprints/METUPowerLab_Graphics.pretty/*", None, "artwork, no maker document"),
@@ -1152,8 +1157,19 @@ def _fit_distance(pads, entry, quarter, shifted, mirror=False):
     return sum(min(math.hypot(q[1] - x, q[2] - y) for q in have if q[0] == n) for n, x, y in want) / len(want)
 
 
-def check_against_datasheet(root, pads, key, rp, rep):
+# Footprints a pull request adds or changes (--changed): these must be in the list.
+_must_be_listed = set()
+
+
+def check_against_datasheet(root, pads, key, path, rp, rep):
     entry = datasheet_checks(rep).get(key)
+    if entry is None and path in _must_be_listed and not reviewed_reason(
+            "fp-datasheet-unchecked", rp, ""):
+        rep.add("fp-datasheet-unchecked", rp, root.line, "a new or changed footprint needs an entry in "
+                "footprints/datasheet_checks.json: open the maker's drawing, read the pad numbers and positions from it "
+                "(not from the footprint) and add them; see 'Datasheet check' in HowToCreateNewDesign/DesignRules.md",
+                severity=ERROR)
+        return
     if entry is None:
         rep.add("fp-datasheet-unchecked", rp, root.line, "pads not yet compared with the maker's drawing; read the "
                 "positions from the datasheet and add them to footprints/datasheet_checks.json (DesignRules.md)")
@@ -1447,7 +1463,7 @@ def check_footprint_file(path, rep):
                        "missing" if thick is None else "%g" % thick, want_t))
 
 
-    check_against_datasheet(root, pads, "%s/%s" % (parent[:-len(".pretty")], stem), rp, rep)
+    check_against_datasheet(root, pads, "%s/%s" % (parent[:-len(".pretty")], stem), os.path.abspath(path), rp, rep)
 
 
 def check_datasheet_list(rep):
@@ -1488,6 +1504,18 @@ def all_targets():
     return syms, pretties, []
 
 
+def _keys_before(base):
+    """Footprints in the datasheet list where this branch left BASE_REF."""
+    git = ["git", "-C", REPO_ROOT]
+    try:
+        fork = subprocess.check_output(git + ["merge-base", base, "HEAD"]).decode().strip()
+        old = subprocess.check_output(git + ["show", fork + ":footprints/datasheet_checks.json"],
+                                      stderr=subprocess.DEVNULL)
+        return set(json.loads(old.decode("utf-8"))["footprints"])
+    except (OSError, subprocess.CalledProcessError, ValueError, KeyError, TypeError):
+        return set()  # the list is new on this branch
+
+
 def changed_targets(base):
     cmd = ["git", "-C", REPO_ROOT, "diff", "-z", "--name-only", "--diff-filter=AMR", base + "...HEAD", "--"]
     try:
@@ -1497,19 +1525,22 @@ def changed_targets(base):
         sys.exit(2)
     names = [n.decode("utf-8", "surrogateescape") for n in out.split(b"\0") if n]
     syms, mods, pretties = [], [], []
+    listed = lambda key: os.path.join(FOOTPRINTS_DIR, *(key.replace("/", ".pretty/", 1) + ".kicad_mod").split("/"))
     for n in names:
         full = os.path.join(REPO_ROOT, *n.split("/"))
         if n.endswith(".kicad_sym") and os.path.isfile(full):
             syms.append(full)
         elif n.endswith(".kicad_mod") and os.path.isfile(full):
             mods.append(full)
+            _must_be_listed.add(os.path.abspath(full))
         elif os.path.abspath(full) == os.path.abspath(DATASHEET_CHECKS):
-            # The list changed: compare every footprint in it again.
-            for key in datasheet_checks():
-                lib, _, name = key.partition("/")
-                f = os.path.join(FOOTPRINTS_DIR, lib + ".pretty", name + ".kicad_mod")
+            # The list changed: compare every footprint in it again. An entry may not be dropped
+            # while its footprint stays.
+            mods.extend(f for f in map(listed, datasheet_checks()) if os.path.isfile(f))
+            for f in map(listed, _keys_before(base) - set(datasheet_checks())):
                 if os.path.isfile(f):
                     mods.append(f)
+                    _must_be_listed.add(os.path.abspath(f))
     mods = list(OrderedDict.fromkeys(os.path.normpath(m) for m in mods))
     return sorted(syms), pretties, sorted(mods)
 
