@@ -1,0 +1,31 @@
+{
+ "USB4105-GF-A": {
+  "part": "USB4105-GF-A",
+  "document": "GCT USB4105 drawing rev. B4, pin table",
+  "page": 1,
+  "checked": "2026-12-28",
+  "pins": {
+   "A1": "GND",
+   "A12": "GND",
+   "A4": "VBUS",
+   "A5": "CC1",
+   "A6": "Dp1",
+   "A7": "Dn1",
+   "A8": "SBU1",
+   "A9": "VBUS",
+   "B1": "GND",
+   "B12": "GND",
+   "B4": "VBUS",
+   "B5": "CC2",
+   "B6": "Dp2",
+   "B7": "Dn2",
+   "B8": "SBU2",
+   "B9": "VBUS",
+   "SHELL": "Shell"
+  },
+  "pads": {
+   "Shield": "SHELL"
+  },
+  "graphic": ["Shield"]
+ }
+}

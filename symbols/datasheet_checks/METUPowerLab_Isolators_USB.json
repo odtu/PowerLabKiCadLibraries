@@ -1,0 +1,26 @@
+{
+ "ADUM4160BRIZ": {
+  "part": "ADUM4160BRIZ",
+  "document": "Analog Devices ADuM4160 datasheet Rev. D, Table 9",
+  "page": 8,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "VBUS1",
+   "2": "GND1",
+   "3": "VDD1",
+   "4": "PDEN",
+   "5": "SPU",
+   "6": "UD-",
+   "7": "UD+",
+   "8": "GND1",
+   "9": "GND2",
+   "10": "DD+",
+   "11": "DD-",
+   "12": "PIN",
+   "13": "SPD",
+   "14": "VDD2",
+   "15": "GND2",
+   "16": "VBUS2"
+  }
+ }
+}

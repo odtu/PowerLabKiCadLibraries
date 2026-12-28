@@ -1,0 +1,32 @@
+{
+ "IP2721": {
+  "part": "IP2721",
+  "document": "Injoinic IP2721 datasheet V1.02, pin description",
+  "page": 2,
+  "checked": "2026-12-28",
+  "note": "6-8 are test pins, Injoinic: keep floating; the symbol calls them NC",
+  "pins": {
+   "1": "VBUSG",
+   "2": "VIN",
+   "3": "NC",
+   "4": "NC",
+   "5": "GND",
+   "6": "TST1",
+   "7": "TST2",
+   "8": "TST3",
+   "9": "NC",
+   "10": "NC",
+   "11": "SEL",
+   "12": "CC2",
+   "13": "CC1",
+   "14": "NC",
+   "15": "NC",
+   "16": "VBUS"
+  },
+  "names": {
+   "6:NC": "TST1",
+   "7:NC": "TST2",
+   "8:NC": "TST3"
+  }
+ }
+}

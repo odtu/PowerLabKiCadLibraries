@@ -1,0 +1,18 @@
+{
+ "PCA9632DP1": {
+  "part": "PCA9632DP1",
+  "document": "NXP PCA9632 datasheet Rev. 6, Table 3",
+  "page": 5,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "LED0",
+   "2": "LED1",
+   "3": "LED2",
+   "4": "LED3",
+   "5": "VSS",
+   "6": "SCL",
+   "7": "SDA",
+   "8": "VDD"
+  }
+ }
+}

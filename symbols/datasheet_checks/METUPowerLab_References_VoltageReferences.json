@@ -1,0 +1,31 @@
+{
+ "REF35330QDBVR": {
+  "part": "REF35330QDBVR",
+  "document": "TI REF35 datasheet, Table 5-1, DBV column",
+  "page": 3,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "GND",
+   "2": "GND",
+   "3": "EN",
+   "4": "VIN",
+   "5": "NR",
+   "6": "VREF"
+  }
+ },
+ "LM4041C12IDBZR": {
+  "part": "LM4041C12IDBZR",
+  "document": "TI LM4041C12 datasheet, pin functions, DBZ column",
+  "page": 3,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "Cathode",
+   "2": "Anode",
+   "3": "NC"
+  },
+  "names": {
+   "K": "Cathode",
+   "A": "Anode"
+  }
+ }
+}

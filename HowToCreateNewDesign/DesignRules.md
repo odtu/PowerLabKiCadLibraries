@@ -110,7 +110,33 @@ Add an entry with every new footprint. In `footprints/datasheet_checks/<Library>
 - **Reviewers** open the document named in a new entry and compare the numbers with the drawing. The check only proves that the entry and the footprint agree.
 - Footprints with no maker document (test points, net ties, solder jumpers, mounting holes, fiducials, graphics) need no entry; they are listed under `REVIEWED` in `tools/check_library.py`.
 
-The check does not compare symbol pin names: read those against the pin table yourself. On a part whose pads look the same turned around (a two-pad diode, a single row of pins) it also can't tell which end is pin 1: check the polarity mark on the silkscreen.
+On a part whose pads look the same turned around (a two-pad diode, a single row of pins) it also can't tell which end is pin 1: check the polarity mark on the silkscreen.
+
+### Pin table check
+
+`symbols/datasheet_checks/<Library>.json` (one file per symbol library) holds the pin table **read from the maker's document**: which name the maker gives to which pin. `tools/check_library.py` compares the symbols with it, on each pull request and in the weekly audit:
+
+- a pin with another function than the maker's, a missing pin, or a pin the maker doesn't have is an **ERROR** (`sym-datasheet-mismatch`);
+- a symbol without an entry is an **ERROR** (`sym-datasheet-unchecked`) if it has named pins or is an IC, transistor, diode, LED or crystal. Resistors, capacitors, inductors, and headers whose pins are only numbered need none;
+- a pin whose name is just a number must carry its own number (`sym-pin-label`).
+
+```json
+"NTMFS006N08MC": {
+ "part": "NTMFS006N08MC",
+ "document": "onsemi NTMFS006N08MC datasheet, schematic",
+ "page": 1,
+ "checked": "2026-12-28",
+ "pins": {"1": "S", "2": "S", "3": "S", "4": "G", "5": "D", "6": "D", "7": "D", "8": "D"},
+ "pads": {"1": ["1", "2", "3"], "2": "4", "3": ["5", "6", "7", "8"]}
+}
+```
+
+- **`pins`: every pin of the part, number and name as the maker prints them**, for the exact package you use. Read them from the pin table, never from the symbol: a copied entry always passes. Use `EP` for an exposed pad without a number.
+- `pads` (optional): library pin number -> maker's number(s), when the library numbers the part differently.
+- `names` (optional): library pin name -> maker's name, when the symbol uses another word (`"SW1": "LX1"`). To rename one pin only, write its number in front (`"4:GND": "NC"`) and say why in `note`.
+- `graphic` (optional): pins without a name in the symbol, whose job only the drawing shows (diode, crystal, gate inputs). Compare the symbol's drawing with the maker's by eye, polarity included, before you list them.
+- Bars, spaces, underscores and upper/lower case don't matter, and a symbol may show only some of a pin's functions (`PA13` for `PA13 (JTMS/SWDIO)`). The check doesn't see a wrong bar or a wrong pin type (input, output, power): look at those yourself.
+- If the check reports a difference, open the document again and fix whichever is wrong.
 
 ### Thermal / high-current pads (shield, ground, VIN, and other big pads)
 

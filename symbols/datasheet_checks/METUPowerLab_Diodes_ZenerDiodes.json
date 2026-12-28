@@ -1,0 +1,16 @@
+{
+ "MM3Z12VT1G": {
+  "part": "MM3Z12VT1G",
+  "document": "onsemi MM3Z12V datasheet",
+  "page": 1,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "Cathode",
+   "2": "Anode"
+  },
+  "names": {
+   "K": "Cathode",
+   "A": "Anode"
+  }
+ }
+}

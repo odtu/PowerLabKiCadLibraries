@@ -1,0 +1,33 @@
+{
+ "HV816K6-G": {
+  "part": "HV816K6-G",
+  "document": "Supertex HV816 datasheet, pin configuration table",
+  "page": 5,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "RSW-Osc",
+   "2": "REL-Osc",
+   "3": "SEL",
+   "4": "VREG",
+   "5": "VOUT",
+   "6": "VDD",
+   "7": "GND",
+   "8": "RSLEW-OUT",
+   "9": "EN",
+   "10": "VA",
+   "11": "VB",
+   "12": "CS",
+   "13": "HVGND",
+   "14": "VDRIVE",
+   "15": "GATE",
+   "16": "LX",
+   "EP": "Exposed pad"
+  },
+  "pads": {
+   "17": "EP"
+  },
+  "names": {
+   "EP": "Exposed pad"
+  }
+ }
+}

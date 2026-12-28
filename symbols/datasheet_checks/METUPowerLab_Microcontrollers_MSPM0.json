@@ -1,0 +1,49 @@
+{
+ "MSPM0G3507SRHBR": {
+  "part": "MSPM0G3507SRHBR",
+  "document": "TI MSPM0G3507 datasheet SLASEX6C, Figure 6-5 and Table 6-2, 32 VQFN column",
+  "page": "10-13",
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "PA0/FCC_IN/I2C0_SDA",
+   "2": "PA1/I2C0_SCL",
+   "3": "NRST",
+   "4": "VDD",
+   "5": "VSS",
+   "6": "PA2/ROSC",
+   "7": "PA3/LFXIN",
+   "8": "PA4/LFCLK_IN/LFXOUT",
+   "9": "PA5/HFXIN/FCC_IN",
+   "10": "PA6/HFCLK_IN/HFXOUT",
+   "11": "PA7/CLK_OUT",
+   "12": "PA8",
+   "13": "PA9/RTC_OUT/CLK_OUT",
+   "14": "PA10/CLK_OUT/UART0_TX",
+   "15": "PA11/UART0_RX",
+   "16": "PA12/FCC_IN",
+   "17": "PA13",
+   "18": "PA14/CLK_OUT/A0_12",
+   "19": "PA15/A1_0/DAC_OUT",
+   "20": "PA16/A1_1/FCC_IN",
+   "21": "PA17/A1_2",
+   "22": "PA18/A1_3",
+   "23": "PA19/SWDIO",
+   "24": "PA20/SWCLK",
+   "25": "PA21/A1_7/VREF-",
+   "26": "PA22/CLK_OUT/A0_7",
+   "27": "PA23/VREF+",
+   "28": "PA24/A0_3",
+   "29": "PA25/A0_2",
+   "30": "PA26/A0_1",
+   "31": "PA27/RTC_OUT/A0_0",
+   "32": "VCORE",
+   "EP": "Thermal pad"
+  },
+  "pads": {
+   "33": "EP"
+  },
+  "names": {
+   "EP": "Thermal pad"
+  }
+ }
+}

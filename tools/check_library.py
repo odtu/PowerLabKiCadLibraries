@@ -87,6 +87,11 @@ RULES = OrderedDict([
     ("fp-pad-overlap", (ERROR, "Copper pads with different numbers must not overlap (that is a short); "
                                "exactly stacked identical pads are one land with two pin numbers and allowed")),
     ("fp-pad-clearance", (WARNING, "Copper pads with different numbers should be at least 0.15 mm apart (PCBWay standard)")),
+    ("sym-pin-label", (ERROR, "A pin whose name is only a number must carry its own pin number")),
+    ("sym-datasheet-mismatch", (ERROR, "Pin numbers and names must match the maker's pin table recorded in "
+                                       "symbols/datasheet_checks/")),
+    ("sym-datasheet-unchecked", (ERROR, "ICs, transistors, diodes, crystals and other parts with named pins need the "
+                                        "maker's pin table in symbols/datasheet_checks/")),
     ("fp-datasheet-mismatch", (ERROR, "Pad numbers, positions and sizes must match the maker's drawing recorded in "
                                       "footprints/datasheet_checks/")),
     ("fp-datasheet-unchecked", (WARNING, "Pads not yet compared with the maker's drawing: no entry in "
@@ -662,6 +667,8 @@ def check_symbol_file(path, rep, field_index, tree=None):
                 rep.add("sym-reference", rp, rline, "%s: Reference '%s' is not an allowed prefix (%s)"
                         % (where, ref, " ".join(sorted(ALLOWED_REFERENCES))))
 
+        check_symbol_pins(sym, symbol_pins(sym, by_name), ref, "%s/%s" % (stem, sname), rp, rep)
+
         # Datasheet
         ds = val("Datasheet")
         if ds is None or ds.strip() in ("", "~"):
@@ -859,6 +866,146 @@ def check_symbol_file(path, rep, field_index, tree=None):
 
 
 # --------------------------------------------------------------------------
+# Comparison with the maker's pin table (symbols/datasheet_checks/)
+#
+# Every entry holds the pin table a person or agent READ FROM THE MAKER'S DOCUMENT (never copied
+# from the symbol): {"pin number": "maker's pin name"}. Differences the library makes on purpose are
+# written down next to it: "pads" (library pin number -> maker's number or numbers), "names"
+# (library pin name -> maker's name, or "4:GND" for the name of pin 4 only) and "graphic" (pins whose job only the drawing shows, compared
+# by eye: diode and crystal terminals, op amp inputs).
+# --------------------------------------------------------------------------
+
+PIN_CHECKS = os.path.join(SYMBOLS_DIR, "datasheet_checks")  # one <Library>.json per symbol library
+PIN_FIELDS = ("part", "document", "page", "checked", "pins")
+# On these a bare number as pin name still hides a function (cathode, gate, crystal ground).
+PIN_TABLE_REFERENCES = {"D", "Q", "U", "Y"}
+_pin_checks = None
+
+
+def pin_checks():
+    """{'Library/Symbol': entry}. Files that can't be read go to _list_problems (reported by main)."""
+    global _pin_checks
+    if _pin_checks is None:
+        _pin_checks = _read_lists(PIN_CHECKS)
+    return _pin_checks
+
+
+def _plain_pin(number, name):
+    return name in ("", "~", number)
+
+
+def needs_pin_table(ref, pins):
+    """Named pins, or a part whose unnamed pins have a fixed job. Not for two-terminal passives, headers and
+    connectors that only count their contacts."""
+    if not pins or (ref or "").startswith("#") or ref in ("JP", "NT", "TP"):
+        return False
+    if ref in PIN_TABLE_REFERENCES:
+        return True
+    return len(pins) > 2 and not all(_plain_pin(n, m) for n, m, _ in pins)
+
+
+def _name_parts(name):
+    """The set of names in a pin name: "~{HOLD}/IO3" -> {"HOLD", "IO3"}, "PA13-SWDIO" -> {"PA13", "SWDIO"}.
+    A sign at either end stays ("IN-" is not "IN+")."""
+    name = re.sub(r"~\{([^}]*)\}", r"\1", name).replace("\u2212", "-").replace("\u2013", "-").upper()
+    name = re.sub(r"(?<=[A-Z0-9])-(?=[A-Z])", "/", name)
+    parts = (re.sub(r"[^A-Z0-9+-]", "", p) for p in re.split(r"[/,()|]", name))
+    return {p for p in parts if p}
+
+
+def _as_list(value):
+    return value if isinstance(value, list) else [value]
+
+
+def _pin_entry_problem(entry):
+    """What is wrong with a pin table entry, or None."""
+    if not isinstance(entry, dict):
+        return "the entry is not an object"
+    missing = [k for k in PIN_FIELDS if not entry.get(k)]
+    if missing:
+        return "the entry has no %s" % ", ".join(missing)
+    for field in ("pins", "names"):
+        value = entry.get(field, {})
+        if not isinstance(value, dict) or not all(isinstance(v, str) and v.strip() for v in value.values()):
+            return "'%s' must be an object of text values" % field
+    pads = entry.get("pads", {})
+    if not isinstance(pads, dict):
+        return "'pads' must be an object"
+    if not isinstance(entry.get("graphic", []), list):
+        return "'graphic' must be a list of pin numbers"
+    for lib, makers in pads.items():
+        unknown = [str(m) for m in _as_list(makers) if m not in entry["pins"]]
+        if unknown:
+            return "'pads' sends pin %s to %s, which is not in 'pins'" % (lib, ", ".join(unknown))
+    # A new name for a pin is fine; the name of ANOTHER pin of the maker is how swapped pins would be hidden.
+    makers = {frozenset(_name_parts(n)) for n in entry["pins"].values()}
+    for lib, maker in entry.get("names", {}).items():
+        if frozenset(_name_parts(maker)) not in makers:
+            return "'names' maps '%s' to '%s', which is no pin name in 'pins'" % (lib, maker)
+        if ":" in lib:  # one pin only: the entry says why
+            if not entry.get("note"):
+                return "'names' renames pin %s; say why in 'note'" % lib
+        elif frozenset(_name_parts(lib)) in makers:
+            return "'names' renames '%s', but the maker has a pin with that name" % lib
+    return None
+
+
+def _compare_pins(pins, entry):
+    """Differences between a symbol's pins and the maker's pin table."""
+    table, pads, names = entry["pins"], entry.get("pads", {}), entry.get("names", {})
+    graphic = set(entry.get("graphic", []))
+    diff, used = [], set()
+    for number, name in sorted({(n, m) for n, m, _ in pins}):
+        makers = _as_list(pads.get(number, number))
+        used.update(makers)
+        parts = _name_parts(names.get("%s:%s" % (number, name), names.get(name, name)))
+        for m in makers:
+            if m not in table:
+                diff.append("pin %s (%s) is not in the maker's pin table" % (number, name))
+            elif _plain_pin(number, name):
+                if number not in graphic:
+                    diff.append("pin %s has no name in the symbol, the maker calls it %s; compare the drawing by eye "
+                                "and list the pin in 'graphic'" % (number, table[m]))
+            elif not (parts and parts <= _name_parts(table[m])):
+                diff.append("pin %s is '%s' in the symbol, the maker calls %s '%s'"
+                            % (number, name, "it" if m == number else "pin " + m, table[m]))
+    rest = sorted(set(table) - used, key=lambda s: (0, int(s)) if s.isdigit() else (1, s))
+    if rest:
+        diff.append("the symbol has no pin for %s" % _fmt_list("%s (%s)" % (n, table[n]) for n in rest))
+    return diff
+
+
+def check_symbol_pins(sym, pins, ref, key, rp, rep):
+    where = "symbol '%s'" % key.partition("/")[2]
+    for number, name, line in pins:
+        if name.isdigit() and name != number:
+            rep.add("sym-pin-label", rp, line, "%s: pin %s is named '%s'" % (where, number, name))
+    entry = pin_checks().get(key)
+    if entry is None:
+        if needs_pin_table(ref, pins):
+            rep.add("sym-datasheet-unchecked", rp, sym.line, "%s needs an entry in symbols/datasheet_checks/%s.json: "
+                    "open the datasheet, read the pin table of this package (not the symbol) and add it; see "
+                    "'Pin table check' in HowToCreateNewDesign/DesignRules.md" % (where, key.partition("/")[0]))
+        return
+    _pins_compared.add(key)
+    problem = _pin_entry_problem(entry)
+    diff = ["its entry in symbols/datasheet_checks/: %s" % problem] if problem else _compare_pins(pins, entry)
+    if diff:
+        rep.add("sym-datasheet-mismatch", rp, sym.line, "%s: %s%s" % (
+            where, "; ".join(diff[:4]) + ("; ... (%d differences)" % len(diff) if len(diff) > 4 else ""),
+            "" if problem else " [%s, p. %s]" % (entry["document"], entry["page"])))
+
+
+_pins_compared = set()
+
+
+def pin_coverage(rep):
+    """(symbols compared with the maker's pin table, symbols that need it)"""
+    todo = sum(1 for f in rep.findings if f.rule == "sym-datasheet-unchecked")
+    return len(_pins_compared), len(_pins_compared) + todo
+
+
+# --------------------------------------------------------------------------
 # Footprint checks
 # --------------------------------------------------------------------------
 
@@ -1022,21 +1169,27 @@ _datasheet_checks = None
 _list_problems = []
 
 
+def _read_lists(folder):
+    """{'Library/Name': entry} of every <Library>.json in the folder."""
+    found = {}
+    for f in sorted(os.listdir(folder)) if os.path.isdir(folder) else []:
+        if not f.endswith(".json"):
+            continue
+        path = os.path.join(folder, f)
+        try:
+            with open(path, encoding="utf-8") as fh:
+                entries = json.load(fh)
+            found.update((f[:-len(".json")] + "/" + name, e) for name, e in entries.items())
+        except (ValueError, AttributeError) as exc:
+            _list_problems.append((path, "not a valid datasheet check list: %s" % exc))
+    return found
+
+
 def datasheet_checks():
     """{'Library/Footprint': entry}. Files that can't be read go to _list_problems (reported by main)."""
     global _datasheet_checks
     if _datasheet_checks is None:
-        _datasheet_checks = {}
-        for f in sorted(os.listdir(DATASHEET_CHECKS)) if os.path.isdir(DATASHEET_CHECKS) else []:
-            if not f.endswith(".json"):
-                continue
-            path = os.path.join(DATASHEET_CHECKS, f)
-            try:
-                with open(path, encoding="utf-8") as fh:
-                    entries = json.load(fh)
-                _datasheet_checks.update((f[:-len(".json")] + "/" + name, e) for name, e in entries.items())
-            except (ValueError, AttributeError) as exc:
-                _list_problems.append((path, "not a valid datasheet check list: %s" % exc))
+        _datasheet_checks = _read_lists(DATASHEET_CHECKS)
     return _datasheet_checks
 
 
@@ -1490,6 +1643,15 @@ def check_datasheet_list(rep):
                     "entry" % key)
 
 
+def check_pin_list(rep, trees):
+    """Every pin table must belong to a symbol that exists. `trees`: {library name: parsed file}."""
+    for key in sorted(pin_checks()):
+        lib, _, name = key.partition("/")
+        if lib not in trees or not any(s[1:2] == [name] for s in children(trees[lib], "symbol")):
+            rep.add("sym-datasheet-mismatch", rel(os.path.join(PIN_CHECKS, lib + ".json")), 1,
+                    "'%s' has no symbol; rename or remove the entry" % key)
+
+
 def datasheet_coverage(rep, n_fp):
     """(footprints compared with a drawing, footprints that need it)"""
     skip = sum(1 for f in rep.reviewed if f.rule == "fp-datasheet-unchecked")
@@ -1555,12 +1717,29 @@ def changed_targets(base):
             dropped = _listed_mods(_keys_before(base, name) - set(datasheet_checks()))
             mods.extend(dropped)
             _must_be_listed.update(map(os.path.abspath, dropped))
+        elif _is_pin_list(full):
+            syms.extend(_library_of(full))
+    syms = list(OrderedDict.fromkeys(os.path.normpath(s) for s in syms))
     mods = list(OrderedDict.fromkeys(os.path.normpath(m) for m in mods))
     return sorted(syms), pretties, sorted(mods)
 
 
+def _in_folder(path, folder):
+    return path.endswith(".json") and os.path.dirname(os.path.abspath(path)) == os.path.abspath(folder)
+
+
 def _is_list_file(path):
-    return path.endswith(".json") and os.path.dirname(os.path.abspath(path)) == os.path.abspath(DATASHEET_CHECKS)
+    return _in_folder(path, DATASHEET_CHECKS)
+
+
+def _is_pin_list(path):
+    return _in_folder(path, PIN_CHECKS)
+
+
+def _library_of(pin_list):
+    """[the symbol library that a pin table file belongs to], [] if it is gone."""
+    lib = os.path.join(SYMBOLS_DIR, os.path.basename(pin_list)[:-len(".json")] + ".kicad_sym")
+    return [lib] if os.path.isfile(lib) else []
 
 
 def classify_paths(paths):
@@ -1585,9 +1764,12 @@ def classify_paths(paths):
             _must_be_listed.add(os.path.abspath(p))
         elif os.path.isfile(p) and _is_list_file(p):
             mods.extend(_listed_mods(datasheet_checks(), os.path.basename(p)[:-len(".json")]))
+        elif os.path.isfile(p) and _is_pin_list(p):
+            syms.extend(_library_of(p))
         else:
             sys.stderr.write("error: '%s' is not a .kicad_sym file, .kicad_mod file or directory\n" % p)
             sys.exit(2)
+    syms = list(OrderedDict((os.path.abspath(s), s) for s in reversed(syms)).values())[::-1]
     return syms, pretties, list(OrderedDict.fromkeys(os.path.normpath(os.path.abspath(m)) for m in mods))
 
 
@@ -1632,6 +1814,7 @@ def main(argv=None):
 
     # Library-wide field-name index: every repo symbol library plus the targets.
     trees = {}
+    libraries = {}  # name -> tree, for the pin tables without a symbol
     field_index = FieldIndex()
     index_files = set(os.path.abspath(p) for p in syms)
     if os.path.isdir(SYMBOLS_DIR):
@@ -1642,6 +1825,7 @@ def main(argv=None):
         tree = read_and_parse(f, sink, ("kicad_symbol_lib",))
         if tree is not None:
             field_index.add_tree(tree)
+            libraries[os.path.basename(f)[:-len(".kicad_sym")]] = tree
         if f in target_set:
             trees[f] = tree
 
@@ -1661,6 +1845,7 @@ def main(argv=None):
 
     if args.all or args.changed:
         check_datasheet_list(rep)
+        check_pin_list(rep, libraries)
     for path, problem in _list_problems:
         rep.add("parse", rel(path), 1, problem)
 
@@ -1699,6 +1884,8 @@ def report(rep, args, n_sym_files, n_symbols, n_fp):
     if n_fp:
         lines.append("Datasheet check: %d of %d footprint(s) compared with the maker's drawing"
                      % datasheet_coverage(rep, n_fp))
+    if n_symbols:
+        lines.append("Pin table check: %d of %d symbol(s) compared with the maker's pin table" % pin_coverage(rep))
     lines.append("Total: %d error(s), %d warning(s)" % (n_err, n_warn))
     if rep.reviewed:
         lines.append("(%d reviewed exception(s) not counted; see REVIEWED in tools/check_library.py)"
@@ -1739,7 +1926,9 @@ def write_markdown(rep, path, n_sym_files, n_symbols, n_fp):
     md = ["Checked %d symbol libraries (%d symbols) and %d footprints: **%d error(s)**, %d warning(s)."
           % (n_sym_files, n_symbols, n_fp, n_err, n_warn), "",
           "**%d of %d** footprints have been compared with the maker's drawing (`footprints/datasheet_checks/`)."
-          % datasheet_coverage(rep, n_fp), ""]
+          % datasheet_coverage(rep, n_fp), "",
+          "**%d of %d** symbols with named pins have been compared with the maker's pin table "
+          "(`symbols/datasheet_checks/`)." % pin_coverage(rep), ""]
     if rep.reviewed:
         md += ["%d reviewed exception(s) are not counted (`REVIEWED` in `tools/check_library.py`)."
                % len(rep.reviewed), ""]

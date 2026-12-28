@@ -1,0 +1,137 @@
+{
+ "AO3400A": {
+  "part": "AO3400A",
+  "document": "AOS AO3400A datasheet, SOT23 top view",
+  "page": 1,
+  "checked": "2026-12-28",
+  "note": "AOS prints no pin numbers: G and S are on the two-lead side, D alone on the other; in the library footprint pad 2 is the lone pad",
+  "pins": {
+   "D": "D",
+   "G": "G",
+   "S": "S"
+  },
+  "pads": {
+   "1": "G",
+   "2": "D",
+   "3": "S"
+  }
+ },
+ "IAUZ30N06S5L140ATMA1": {
+  "part": "IAUZ30N06S5L140ATMA1",
+  "document": "Infineon IAUZ30N06S5L140 datasheet Rev. 1.2, pinout",
+  "page": 1,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "S",
+   "2": "S",
+   "3": "S",
+   "4": "G",
+   "5": "D",
+   "6": "D",
+   "7": "D",
+   "8": "D"
+  },
+  "pads": {
+   "5": ["5", "6", "7", "8"]
+  }
+ },
+ "BSZ018N04LS6ATMA1": {
+  "part": "BSZ018N04LS6ATMA1",
+  "document": "Infineon BSZ018N04LS6 datasheet Rev. 2.1, pinout",
+  "page": 1,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "S",
+   "2": "S",
+   "3": "S",
+   "4": "G",
+   "5": "D",
+   "6": "D",
+   "7": "D",
+   "8": "D"
+  },
+  "pads": {
+   "5": ["5", "6", "7", "8"]
+  }
+ },
+ "NTMFS006N08MC": {
+  "part": "NTMFS006N08MC",
+  "document": "onsemi NTMFS006N08MC datasheet, schematic",
+  "page": 1,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "S",
+   "2": "S",
+   "3": "S",
+   "4": "G",
+   "5": "D",
+   "6": "D",
+   "7": "D",
+   "8": "D"
+  },
+  "pads": {
+   "1": ["1", "2", "3"],
+   "2": "4",
+   "3": ["5", "6", "7", "8"]
+  }
+ },
+ "NVMFS6H800NT1G": {
+  "part": "NVMFS6H800NT1G",
+  "document": "onsemi NVMFS6H800N datasheet, schematic",
+  "page": 1,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "S",
+   "2": "S",
+   "3": "S",
+   "4": "G",
+   "5": "D",
+   "6": "D"
+  },
+  "pads": {
+   "1": ["1", "2", "3"],
+   "2": "4",
+   "3": ["5", "6"]
+  }
+ },
+ "NVMFD6H840NLWFT1G": {
+  "part": "NVMFD6H840NLWFT1G",
+  "document": "onsemi NVMFD6H840NL datasheet, schematic and marking diagram",
+  "page": 1,
+  "checked": "2026-12-28",
+  "note": "the symbol has one unit per FET, so the names carry no 1 or 2: pins 1, 2, 6 are FET 1, pins 3, 4, 5 are FET 2",
+  "pins": {
+   "1": "S1",
+   "2": "G1",
+   "3": "S2",
+   "4": "G2",
+   "5": "D2",
+   "6": "D2",
+   "7": "D1",
+   "8": "D1"
+  },
+  "pads": {
+   "5": ["5", "6"],
+   "6": ["7", "8"]
+  },
+  "names": {
+   "1:S": "S1",
+   "2:G": "G1",
+   "3:S": "S2",
+   "4:G": "G2",
+   "5:D": "D2",
+   "6:D": "D1"
+  }
+ },
+ "STN4NF20L": {
+  "part": "STN4NF20L",
+  "document": "ST STN4NF20L datasheet Doc ID 17445 Rev. 2, Figure 1",
+  "page": 1,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "G",
+   "2": "D",
+   "3": "S"
+  }
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "TMP235A4DCKR": {
+  "part": "TMP235A4DCKR",
+  "document": "TI TMP235 datasheet, pin functions, SC70 column",
+  "page": 3,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "NC",
+   "2": "GND",
+   "3": "VOUT",
+   "4": "VDD",
+   "5": "NC"
+  }
+ }
+}

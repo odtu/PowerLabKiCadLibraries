@@ -1,0 +1,20 @@
+{
+ "BMP390": {
+  "part": "BMP390",
+  "document": "Bosch BMP390 datasheet, pin-out table",
+  "page": 46,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "VDDIO",
+   "2": "SCK",
+   "3": "VSS",
+   "4": "SDI",
+   "5": "SDO",
+   "6": "CSB",
+   "7": "INT",
+   "8": "VSS",
+   "9": "VSS",
+   "10": "VDD"
+  }
+ }
+}

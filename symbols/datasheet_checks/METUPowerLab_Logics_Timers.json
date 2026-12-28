@@ -1,0 +1,18 @@
+{
+ "NE555DR": {
+  "part": "NE555DR",
+  "document": "TI NE555 datasheet SLFS022K, Table 4-1, D column",
+  "page": 3,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "GND",
+   "2": "TRIG",
+   "3": "OUT",
+   "4": "RESET",
+   "5": "CONT",
+   "6": "THRES",
+   "7": "DISCH",
+   "8": "VCC"
+  }
+ }
+}

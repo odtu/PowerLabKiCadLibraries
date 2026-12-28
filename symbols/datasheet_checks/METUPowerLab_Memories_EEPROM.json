@@ -1,0 +1,19 @@
+{
+ "93LC56BT-I/OT": {
+  "part": "93LC56BT-I/OT",
+  "document": "Microchip 93LC56B datasheet DS20001794J, package types, SOT-23",
+  "page": 2,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "DO",
+   "2": "VSS",
+   "3": "DI",
+   "4": "CLK",
+   "5": "CS",
+   "6": "VCC"
+  },
+  "names": {
+   "GND": "VSS"
+  }
+ }
+}

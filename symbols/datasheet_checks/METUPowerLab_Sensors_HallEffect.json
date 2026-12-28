@@ -1,0 +1,35 @@
+{
+ "A1220LLHLT-T": {
+  "part": "A1220LLHLT-T",
+  "document": "Allegro A1220 datasheet, terminal list, package LH",
+  "page": 3,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "VCC",
+   "2": "VOUT",
+   "3": "GND"
+  }
+ },
+ "DRV5055A2EDBZRQ1": {
+  "part": "DRV5055A2EDBZRQ1",
+  "document": "TI DRV5055-Q1 datasheet, Table 4-1, SOT-23 column",
+  "page": 3,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "VCC",
+   "2": "OUT",
+   "3": "GND"
+  }
+ },
+ "DRV5055A3EDBZRQ1": {
+  "part": "DRV5055A3EDBZRQ1",
+  "document": "TI DRV5055-Q1 datasheet, Table 4-1, SOT-23 column",
+  "page": 3,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "VCC",
+   "2": "OUT",
+   "3": "GND"
+  }
+ }
+}

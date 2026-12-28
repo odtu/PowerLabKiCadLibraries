@@ -1,0 +1,95 @@
+{
+ "MA730GQ-Z": {
+  "part": "MA730GQ-Z",
+  "document": "MPS MA730 datasheet Rev. 1.1, package reference",
+  "page": 2,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "SSD",
+   "2": "A",
+   "3": "Z",
+   "4": "MOSI",
+   "5": "CS",
+   "6": "B",
+   "7": "MISO",
+   "8": "GND",
+   "9": "PWM",
+   "10": "TEST",
+   "11": "MGL",
+   "12": "SCLK",
+   "13": "VDD",
+   "14": "N.C",
+   "15": "SSCK",
+   "16": "MGH",
+   "17": "PAD"
+  },
+  "pads": {
+   "Shield": "17"
+  },
+  "graphic": ["Shield"]
+ },
+ "RLC2HD ": {
+  "part": "RLC2HD",
+  "document": "RLS RLC2HD datasheet, pin table",
+  "page": 7,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "Vdd",
+   "2": "Vdd",
+   "3": "GND",
+   "4": "NC",
+   "5": "NC",
+   "6": "Z",
+   "7": "B",
+   "8": "A"
+  }
+ },
+ "LDC5072EPWRQ1": {
+  "part": "LDC5072EPWRQ1",
+  "document": "TI LDC5072-Q1 datasheet, Pin Functions",
+  "page": 5,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "LCIN",
+   "2": "LCOUT",
+   "3": "TM0",
+   "4": "IN0P",
+   "5": "IN1P",
+   "6": "IN0N",
+   "7": "IN1N",
+   "8": "AGC_EN",
+   "9": "TOUT",
+   "10": "OUT1N",
+   "11": "OUT1P",
+   "12": "OUT0N",
+   "13": "OUT0P",
+   "14": "VREG",
+   "15": "GND",
+   "16": "VCC"
+  }
+ },
+ "RAA2P3226E4GSP#HA0": {
+  "part": "RAA2P3226E4GSP#HA0",
+  "document": "Renesas RAA2P3226 datasheet, pin assignments",
+  "page": 6,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "RX8",
+   "2": "RX7",
+   "3": "RX6",
+   "4": "RX5",
+   "5": "RX4",
+   "6": "RX3",
+   "7": "RX2",
+   "8": "RX1",
+   "9": "TX1",
+   "10": "IO1",
+   "11": "TX2",
+   "12": "OUT2",
+   "13": "OUT1",
+   "14": "VDD",
+   "15": "GND",
+   "16": "VDDD"
+  }
+ }
+}

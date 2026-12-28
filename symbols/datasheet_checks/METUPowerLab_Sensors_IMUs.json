@@ -1,0 +1,68 @@
+{
+ "LSM6DSV16XTR": {
+  "part": "LSM6DSV16XTR",
+  "document": "ST LSM6DSV16X datasheet DS13510 Rev. 4, Table 2",
+  "page": 11,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "SDO/SA0",
+   "2": "SDx/AH1/Qvar1",
+   "3": "SCx/AH2/Qvar2",
+   "4": "INT1",
+   "5": "Vdd_IO",
+   "6": "GND",
+   "7": "GND",
+   "8": "Vdd",
+   "9": "INT2",
+   "10": "OCS_Aux",
+   "11": "SDO_Aux",
+   "12": "CS",
+   "13": "SCL/SPC",
+   "14": "SDA/SDI/SDO"
+  }
+ },
+ "ICM-42688-P": {
+  "part": "ICM-42688-P",
+  "document": "TDK InvenSense ICM-42688-P datasheet, pin table",
+  "page": 19,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "AP_SDO/AP_AD0",
+   "2": "RESV",
+   "3": "RESV",
+   "4": "INT1/INT",
+   "5": "VDDIO",
+   "6": "GND",
+   "7": "RESV",
+   "8": "VDD",
+   "9": "INT2/FSYNC/CLKIN",
+   "10": "RESV",
+   "11": "RESV",
+   "12": "AP_CS",
+   "13": "AP_SCL/AP_SCLK",
+   "14": "AP_SDA/AP_SDIO/AP_SDI"
+  }
+ },
+ "BMI270": {
+  "part": "BMI270",
+  "document": "Bosch BMI270 datasheet, pin description",
+  "page": 135,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "SDO",
+   "2": "ASDx",
+   "3": "ASCx",
+   "4": "INT1",
+   "5": "VDDIO",
+   "6": "GNDIO",
+   "7": "GND",
+   "8": "VDD",
+   "9": "INT2",
+   "10": "OCSB",
+   "11": "OSDO",
+   "12": "CSB",
+   "13": "SCx",
+   "14": "SDx"
+  }
+ }
+}

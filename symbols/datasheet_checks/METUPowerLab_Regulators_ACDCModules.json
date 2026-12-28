@@ -1,0 +1,18 @@
+{
+ "RAC20-05SK": {
+  "part": "RAC20-05SK",
+  "document": "RECOM RAC20-K datasheet, pinning information, single output",
+  "page": 9,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "VAC in (N)",
+   "2": "VAC in (L)",
+   "4": "-Vout",
+   "5": "+Vout"
+  },
+  "names": {
+   "VAC_N": "VAC in (N)",
+   "VAC_L": "VAC in (L)"
+  }
+ }
+}

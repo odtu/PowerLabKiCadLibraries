@@ -1,0 +1,113 @@
+{
+ "AP22653W6-7": {
+  "part": "AP22653W6-7",
+  "document": "Diodes AP22653 datasheet DS41186 Rev. 5, Pin Descriptions, SOT26 column",
+  "page": 2,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "IN",
+   "2": "GND",
+   "3": "EN",
+   "4": "FAULT",
+   "5": "ILIM",
+   "6": "OUT"
+  }
+ },
+ "PTPS16890VMAR": {
+  "part": "PTPS16890VMAR",
+  "document": "TI TPS1689 datasheet SLVSHO1B, Table 5-1",
+  "page": "4, 5",
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "ILIM",
+   "2": "IMON",
+   "3": "IREF",
+   "4": "DVDT",
+   "5": "GND",
+   "6": "ADDR0",
+   "7": "OUT",
+   "8": "OUT",
+   "9": "VDD",
+   "10": "IN",
+   "11": "SDA",
+   "12": "SCL",
+   "13": "SMBA/FLT",
+   "14": "AUX/EEDATA/GPIO2",
+   "15": "TEMP/EECLK/GPIO1",
+   "16": "EN/UVLO",
+   "17": "NC",
+   "18": "ADDR1",
+   "19": "PGOOD",
+   "20": "SWEN",
+   "21": "WP#",
+   "22": "IN",
+   "23": "IN",
+   "EP": "IN (exposed pad)"
+  },
+  "pads": {
+   "24": "EP"
+  },
+  "names": {
+   "dV/dT": "DVDT"
+  }
+ },
+ "TPS2492PWR": {
+  "part": "TPS2492PWR",
+  "document": "TI TPS2492 datasheet SLUSA65C, Terminal Functions",
+  "page": 6,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "UVEN",
+   "2": "VREF",
+   "3": "PROG",
+   "4": "TIMER",
+   "5": "OV",
+   "6": "IMON",
+   "7": "GND",
+   "8": "PG",
+   "9": "FLT",
+   "10": "NC",
+   "11": "OUT",
+   "12": "GATE",
+   "13": "SENSE",
+   "14": "VCC"
+  }
+ },
+ "TPS26631RGER": {
+  "part": "TPS26631RGER",
+  "document": "TI TPS2663 datasheet SLVSE94G, Table 5-1, VQFN column",
+  "page": "3, 4",
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "IN",
+   "2": "IN",
+   "3": "B_GATE",
+   "4": "DRV",
+   "5": "IN_SYS",
+   "6": "UVLO",
+   "7": "OVP",
+   "8": "GND",
+   "9": "dVdT",
+   "10": "ILIM",
+   "11": "MODE",
+   "12": "SHDN",
+   "13": "IMON",
+   "14": "FLT",
+   "15": "PGTH",
+   "16": "PGOOD",
+   "17": "OUT",
+   "18": "OUT",
+   "19": "N.C",
+   "20": "N.C",
+   "21": "N.C",
+   "22": "N.C",
+   "23": "N.C",
+   "24": "N.C",
+   "EP": "PowerPAD"
+  },
+  "pads": {
+   "Shield": "EP"
+  },
+  "graphic": ["Shield"]
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "W25Q128JVSIQ": {
+  "part": "W25Q128JVSIQ",
+  "document": "Winbond W25Q128JV datasheet Rev. F, section 3.3",
+  "page": 6,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "/CS",
+   "2": "DO (IO1)",
+   "3": "/WP (IO2)",
+   "4": "GND",
+   "5": "DI (IO0)",
+   "6": "CLK",
+   "7": "/HOLD, /RESET (IO3)",
+   "8": "VCC"
+  }
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "NSR0320MW2T1G": {
+  "part": "NSR0320MW2T1G",
+  "document": "onsemi NSR0320MW2T1 datasheet",
+  "page": 1,
+  "checked": "2026-12-28",
+  "note": "the library numbers it the other way round: pin 2 is the cathode in the symbol and on the footprint",
+  "pins": {
+   "1": "Cathode",
+   "2": "Anode"
+  },
+  "pads": {
+   "1": "2",
+   "2": "1"
+  },
+  "graphic": ["1", "2"]
+ }
+}

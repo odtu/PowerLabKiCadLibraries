@@ -1,0 +1,16 @@
+{
+ "SN74LVC1G32DCKR": {
+  "part": "SN74LVC1G32DCKR",
+  "document": "TI SN74LVC1G32 datasheet SCES219W, Table 4-1",
+  "page": 3,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "A",
+   "2": "B",
+   "3": "GND",
+   "4": "Y",
+   "5": "VCC"
+  },
+  "graphic": ["1", "2", "4"]
+ }
+}

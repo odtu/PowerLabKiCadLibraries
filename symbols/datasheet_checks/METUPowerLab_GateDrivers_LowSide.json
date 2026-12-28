@@ -1,0 +1,97 @@
+{
+ "1EDN8511BXUSA1": {
+  "part": "1EDN8511BXUSA1",
+  "document": "Infineon 1EDN751x/1EDN851x datasheet Rev. 2.3, Table 1",
+  "page": 4,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "VDD",
+   "2": "OUT_SRC",
+   "3": "OUT_SNK",
+   "4": "GND",
+   "5": "IN-",
+   "6": "IN+"
+  }
+ },
+ "UCC27531DBVR": {
+  "part": "UCC27531DBVR",
+  "document": "TI UCC2753x datasheet SLUSBA7G, Pin Functions, UCC27531DBV",
+  "page": 5,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "EN",
+   "2": "IN",
+   "3": "VDD",
+   "4": "GND",
+   "5": "OUTL",
+   "6": "OUTH"
+  }
+ },
+ "UCC27532DBVR": {
+  "part": "UCC27532DBVR",
+  "document": "TI UCC27532 datasheet SLUSBD9A, Table 4-1",
+  "page": 3,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "EN",
+   "2": "IN",
+   "3": "VDD",
+   "4": "GND",
+   "5": "OUTL",
+   "6": "OUTH"
+  }
+ },
+ "UCC27533DBVR": {
+  "part": "UCC27533DBVR",
+  "document": "TI UCC2753x datasheet SLUSBA7G, Pin Functions, UCC27533DBV",
+  "page": 5,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "VDD",
+   "2": "GND",
+   "3": "IN+",
+   "4": "IN-",
+   "5": "OUT"
+  }
+ },
+ "UCC27536DBVR": {
+  "part": "UCC27536DBVR",
+  "document": "TI UCC2753x datasheet SLUSBA7G, Pin Functions, UCC27536DBV",
+  "page": 5,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "EN",
+   "2": "GND",
+   "3": "IN-",
+   "4": "OUT",
+   "5": "VDD"
+  }
+ },
+ "UCC27537DBVR": {
+  "part": "UCC27537DBVR",
+  "document": "TI UCC2753x datasheet SLUSBA7G, Pin Functions, UCC27537DBV",
+  "page": 5,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "EN",
+   "2": "GND",
+   "3": "IN+",
+   "4": "OUT",
+   "5": "VDD"
+  }
+ },
+ "UCC27538DBVR": {
+  "part": "UCC27538DBVR",
+  "document": "TI UCC2753x datasheet SLUSBA7G, Pin Functions, UCC27538DBV",
+  "page": 6,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "VDD",
+   "2": "IN1",
+   "3": "GND",
+   "4": "OUTL",
+   "5": "IN2",
+   "6": "OUTH"
+  }
+ }
+}

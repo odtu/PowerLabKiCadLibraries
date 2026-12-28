@@ -1,0 +1,95 @@
+{
+ "NCP1117ST33T3G": {
+  "part": "NCP1117ST33T3G",
+  "document": "onsemi NCP1117 datasheet, pin configuration (tab = pin 2)",
+  "page": 1,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "Adjust/Ground",
+   "2": "Output",
+   "3": "Input"
+  },
+  "names": {
+   "GND": "Adjust/Ground"
+  }
+ },
+ "TPS70933DBVR": {
+  "part": "TPS70933DBVR",
+  "document": "TI TPS709 datasheet, Table 5-1, TPS709 DBV column",
+  "page": 3,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "IN",
+   "2": "GND",
+   "3": "EN",
+   "4": "NC",
+   "5": "OUT"
+  }
+ },
+ "TPS70950DBVR": {
+  "part": "TPS70950DBVR",
+  "document": "TI TPS709 datasheet, Table 5-1, TPS709 DBV column",
+  "page": 3,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "IN",
+   "2": "GND",
+   "3": "EN",
+   "4": "NC",
+   "5": "OUT"
+  }
+ },
+ "AP2112K-3.3TRG1": {
+  "part": "AP2112K-3.3TRG1",
+  "document": "Diodes AP2112 datasheet, pin assignments and descriptions, SOT25",
+  "page": "1, 2",
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "VIN",
+   "2": "GND",
+   "3": "EN",
+   "4": "NC",
+   "5": "VOUT"
+  },
+  "names": {
+   "IN": "VIN",
+   "OUT": "VOUT"
+  }
+ },
+ "AP7343-33W5-7": {
+  "part": "AP7343-33W5-7",
+  "document": "Diodes AP7343 datasheet, pin assignments and descriptions, SOT25",
+  "page": "1, 2",
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "VIN",
+   "2": "GND",
+   "3": "EN",
+   "4": "NC",
+   "5": "VOUT"
+  },
+  "names": {
+   "IN": "VIN",
+   "OUT": "VOUT"
+  }
+ },
+ "TLV75533PDQNR": {
+  "part": "TLV75533PDQNR",
+  "document": "TI TLV755P datasheet, Table 4-1, DQN column",
+  "page": 3,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "OUT",
+   "2": "GND",
+   "3": "EN",
+   "4": "IN",
+   "EP": "Thermal pad"
+  },
+  "pads": {
+   "5": "EP"
+  },
+  "names": {
+   "EP": "Thermal pad"
+  }
+ }
+}
