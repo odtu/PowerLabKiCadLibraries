@@ -1,0 +1,16 @@
+{
+ "47948-0001": {
+  "part": "47948-0001",
+  "document": "Molex drawing SD-47948-001",
+  "page": 1,
+  "checked": "2026-12-28",
+  "compare": "land",
+  "note": "symmetrical pads; the feed pad was compared by eye (bottom right in Molex's bottom view)",
+  "pads": [
+   ["1", 1.075, -1.075, 1.35, 1.35],
+   ["2", -1.075, -1.075, 1.35, 1.35],
+   ["2", -1.075, 1.075, 1.35, 1.35],
+   ["2", 1.075, 1.075, 1.35, 1.35]
+  ]
+ }
+}

@@ -88,9 +88,9 @@ RULES = OrderedDict([
                                "exactly stacked identical pads are one land with two pin numbers and allowed")),
     ("fp-pad-clearance", (WARNING, "Copper pads with different numbers should be at least 0.15 mm apart (PCBWay standard)")),
     ("fp-datasheet-mismatch", (ERROR, "Pad numbers, positions and sizes must match the maker's drawing recorded in "
-                                      "footprints/datasheet_checks.json")),
+                                      "footprints/datasheet_checks/")),
     ("fp-datasheet-unchecked", (WARNING, "Pads not yet compared with the maker's drawing: no entry in "
-                                         "footprints/datasheet_checks.json (an ERROR for a footprint that a pull "
+                                         "footprints/datasheet_checks/ (an ERROR for a footprint that a pull "
                                          "request adds or changes)")),
 ])
 
@@ -1007,7 +1007,7 @@ def _covers_gap(zone, a, b):
 
 
 # --------------------------------------------------------------------------
-# Comparison with the maker's drawing (footprints/datasheet_checks.json)
+# Comparison with the maker's drawing (footprints/datasheet_checks/)
 #
 # Every entry holds pad positions a person or agent READ FROM THE MAKER'S DOCUMENT
 # (never copied from the footprint), with the document and page. The checker then
@@ -1015,7 +1015,7 @@ def _covers_gap(zone, a, b):
 # even though the file itself is consistent.
 # --------------------------------------------------------------------------
 
-DATASHEET_CHECKS = os.path.join(FOOTPRINTS_DIR, "datasheet_checks.json")
+DATASHEET_CHECKS = os.path.join(FOOTPRINTS_DIR, "datasheet_checks")  # one <Library>.json per footprint library
 DATASHEET_TOLERANCE = 0.1  # mm, pad centre and pad size ("land" entries)
 DATASHEET_FIELDS = ("part", "document", "page", "checked", "compare", "pads")
 _datasheet_checks = None
@@ -1026,13 +1026,17 @@ def datasheet_checks(rep=None):
     global _datasheet_checks
     if _datasheet_checks is None:
         _datasheet_checks = {}
-        if os.path.isfile(DATASHEET_CHECKS):
+        for f in sorted(os.listdir(DATASHEET_CHECKS)) if os.path.isdir(DATASHEET_CHECKS) else []:
+            if not f.endswith(".json"):
+                continue
+            path = os.path.join(DATASHEET_CHECKS, f)
             try:
-                with open(DATASHEET_CHECKS, encoding="utf-8") as fh:
-                    _datasheet_checks = json.load(fh)["footprints"]
-            except (ValueError, KeyError, TypeError) as exc:
+                with open(path, encoding="utf-8") as fh:
+                    entries = json.load(fh)
+                _datasheet_checks.update((f[:-len(".json")] + "/" + name, e) for name, e in entries.items())
+            except (ValueError, AttributeError) as exc:
                 if rep is not None:
-                    rep.add("parse", rel(DATASHEET_CHECKS), 1, "not a valid datasheet check list: %s" % exc)
+                    rep.add("parse", rel(path), 1, "not a valid datasheet check list: %s" % exc)
     return _datasheet_checks
 
 
@@ -1166,17 +1170,17 @@ def check_against_datasheet(root, pads, key, path, rp, rep):
     if entry is None and path in _must_be_listed and not reviewed_reason(
             "fp-datasheet-unchecked", rp, ""):
         rep.add("fp-datasheet-unchecked", rp, root.line, "a new or changed footprint needs an entry in "
-                "footprints/datasheet_checks.json: open the maker's drawing, read the pad numbers and positions from it "
-                "(not from the footprint) and add them; see 'Datasheet check' in HowToCreateNewDesign/DesignRules.md",
-                severity=ERROR)
+                "footprints/datasheet_checks/%s.json: open the maker's drawing, read the pad numbers and positions from it "
+                "(not from the footprint) and add them; see 'Datasheet check' in HowToCreateNewDesign/DesignRules.md"
+                % key.partition("/")[0], severity=ERROR)
         return
     if entry is None:
         rep.add("fp-datasheet-unchecked", rp, root.line, "pads not yet compared with the maker's drawing; read the "
-                "positions from the datasheet and add them to footprints/datasheet_checks.json (DesignRules.md)")
+                "positions from the datasheet and add them to footprints/datasheet_checks/ (DesignRules.md)")
         return
     problem = _entry_problem(entry)
     if problem:
-        rep.add("fp-datasheet-mismatch", rp, root.line, "datasheet_checks.json: %s" % problem)
+        rep.add("fp-datasheet-mismatch", rp, root.line, "its entry in footprints/datasheet_checks/: %s" % problem)
         return
     copper = [p for p in pads if p.number and p.at is not None and len(p.size) >= 2 and _copper_sides(p)]
     if not copper:
@@ -1466,12 +1470,23 @@ def check_footprint_file(path, rep):
     check_against_datasheet(root, pads, "%s/%s" % (parent[:-len(".pretty")], stem), os.path.abspath(path), rp, rep)
 
 
+def _list_file(lib):
+    return os.path.join(DATASHEET_CHECKS, lib + ".json")
+
+
+def _listed_mods(keys, lib=None):
+    """The existing footprint files of these "Library/Footprint" keys."""
+    pairs = [k.partition("/")[::2] for k in sorted(keys)]
+    files = [os.path.join(FOOTPRINTS_DIR, a + ".pretty", b + ".kicad_mod") for a, b in pairs if lib in (None, a)]
+    return [f for f in files if os.path.isfile(f)]
+
+
 def check_datasheet_list(rep):
     """Every entry of the list must belong to a footprint that exists."""
     for key in sorted(datasheet_checks(rep)):
         lib, _, name = key.partition("/")
         if not os.path.isfile(os.path.join(FOOTPRINTS_DIR, lib + ".pretty", name + ".kicad_mod")):
-            rep.add("fp-datasheet-mismatch", rel(DATASHEET_CHECKS), 1, "'%s' has no footprint; rename or remove the "
+            rep.add("fp-datasheet-mismatch", rel(_list_file(lib)), 1, "'%s' has no footprint; rename or remove the "
                     "entry" % key)
 
 
@@ -1504,20 +1519,20 @@ def all_targets():
     return syms, pretties, []
 
 
-def _keys_before(base):
-    """Footprints in the datasheet list where this branch left BASE_REF."""
+def _keys_before(base, name):
+    """Footprints in the datasheet list file `name` (<Library>.json) where this branch left BASE_REF."""
     git = ["git", "-C", REPO_ROOT]
     try:
         fork = subprocess.check_output(git + ["merge-base", base, "HEAD"]).decode().strip()
-        old = subprocess.check_output(git + ["show", fork + ":footprints/datasheet_checks.json"],
+        old = subprocess.check_output(git + ["show", fork + ":footprints/datasheet_checks/" + name],
                                       stderr=subprocess.DEVNULL)
-        return set(json.loads(old.decode("utf-8"))["footprints"])
-    except (OSError, subprocess.CalledProcessError, ValueError, KeyError, TypeError):
+        return {name[:-len(".json")] + "/" + k for k in json.loads(old.decode("utf-8"))}
+    except (OSError, subprocess.CalledProcessError, ValueError, TypeError):
         return set()  # the list is new on this branch
 
 
 def changed_targets(base):
-    cmd = ["git", "-C", REPO_ROOT, "diff", "-z", "--name-only", "--diff-filter=AMR", base + "...HEAD", "--"]
+    cmd = ["git", "-C", REPO_ROOT, "diff", "-z", "--name-only", "--no-renames", "--diff-filter=AMD", base + "...HEAD", "--"]
     try:
         out = subprocess.check_output(cmd)
     except (OSError, subprocess.CalledProcessError) as exc:
@@ -1525,7 +1540,6 @@ def changed_targets(base):
         sys.exit(2)
     names = [n.decode("utf-8", "surrogateescape") for n in out.split(b"\0") if n]
     syms, mods, pretties = [], [], []
-    listed = lambda key: os.path.join(FOOTPRINTS_DIR, *(key.replace("/", ".pretty/", 1) + ".kicad_mod").split("/"))
     for n in names:
         full = os.path.join(REPO_ROOT, *n.split("/"))
         if n.endswith(".kicad_sym") and os.path.isfile(full):
@@ -1533,16 +1547,20 @@ def changed_targets(base):
         elif n.endswith(".kicad_mod") and os.path.isfile(full):
             mods.append(full)
             _must_be_listed.add(os.path.abspath(full))
-        elif os.path.abspath(full) == os.path.abspath(DATASHEET_CHECKS):
-            # The list changed: compare every footprint in it again. An entry may not be dropped
-            # while its footprint stays.
-            mods.extend(f for f in map(listed, datasheet_checks()) if os.path.isfile(f))
-            for f in map(listed, _keys_before(base) - set(datasheet_checks())):
-                if os.path.isfile(f):
-                    mods.append(f)
-                    _must_be_listed.add(os.path.abspath(f))
+        elif _is_list_file(full):
+            # The list changed: compare its footprints again. An entry may not be dropped while its
+            # footprint stays.
+            name = os.path.basename(full)
+            mods.extend(_listed_mods(datasheet_checks(), name[:-len(".json")]))
+            dropped = _listed_mods(_keys_before(base, name) - set(datasheet_checks()))
+            mods.extend(dropped)
+            _must_be_listed.update(map(os.path.abspath, dropped))
     mods = list(OrderedDict.fromkeys(os.path.normpath(m) for m in mods))
     return sorted(syms), pretties, sorted(mods)
+
+
+def _is_list_file(path):
+    return path.endswith(".json") and os.path.dirname(os.path.abspath(path)) == os.path.abspath(DATASHEET_CHECKS)
 
 
 def classify_paths(paths):
@@ -1562,11 +1580,15 @@ def classify_paths(paths):
         elif os.path.isfile(p) and p.endswith(".kicad_sym"):
             syms.append(p)
         elif os.path.isfile(p) and p.endswith(".kicad_mod"):
+            # Named one by one: these are the footprints about to be shared, so they need an entry.
             mods.append(p)
+            _must_be_listed.add(os.path.abspath(p))
+        elif os.path.isfile(p) and _is_list_file(p):
+            mods.extend(_listed_mods(datasheet_checks(), os.path.basename(p)[:-len(".json")]))
         else:
             sys.stderr.write("error: '%s' is not a .kicad_sym file, .kicad_mod file or directory\n" % p)
             sys.exit(2)
-    return syms, pretties, mods
+    return syms, pretties, list(OrderedDict.fromkeys(os.path.normpath(os.path.abspath(m)) for m in mods))
 
 
 # --------------------------------------------------------------------------
@@ -1714,7 +1736,7 @@ def write_markdown(rep, path, n_sym_files, n_symbols, n_fp):
         per_rule[f.rule][f.severity] += 1
     md = ["Checked %d symbol libraries (%d symbols) and %d footprints: **%d error(s)**, %d warning(s)."
           % (n_sym_files, n_symbols, n_fp, n_err, n_warn), "",
-          "**%d of %d** footprints have been compared with the maker's drawing (`footprints/datasheet_checks.json`)."
+          "**%d of %d** footprints have been compared with the maker's drawing (`footprints/datasheet_checks/`)."
           % datasheet_coverage(rep, n_fp), ""]
     if rep.reviewed:
         md += ["%d reviewed exception(s) are not counted (`REVIEWED` in `tools/check_library.py`)."

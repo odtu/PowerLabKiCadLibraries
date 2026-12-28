@@ -1,0 +1,13 @@
+{
+ "6.3x5.9mm": {
+  "part": "25SVPF47M",
+  "document": "Panasonic OS-CON 25SVPF47M datasheet, size C6",
+  "page": 1,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "pads": [
+   ["1", -2.35, 0],
+   ["2", 2.35, 0]
+  ]
+ }
+}

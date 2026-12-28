@@ -1,0 +1,63 @@
+{
+ "2002411212": {
+  "part": "2002411212",
+  "document": "Molex drawing 2002412000 rev D, PCB layout",
+  "page": 2,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "pin order compared by eye; peg hole 7.30 mm from the pins",
+  "pads": [
+   ["1", 2.85, 0],
+   ["2", -2.85, 0]
+  ]
+ },
+ "2125201002": {
+  "part": "2125201002",
+  "document": "Molex drawing 2125200001-SD, PCB layout",
+  "page": 2,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "pin order compared by eye with the positioning peg",
+  "pads": [
+   ["1", 0, 2.1],
+   ["2", 0, -2.1]
+  ]
+ },
+ "2157601002": {
+  "part": "2157601002",
+  "document": "Molex drawing 215760003-SD, PCB layout 2 ckt header",
+  "page": 1,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "circuit 1 is on the right with the pins up and the mating face down: a swapped pair can't be found automatically, compared by eye",
+  "pads": [
+   ["1", 1.5, 0],
+   ["2", -1.5, 0]
+  ]
+ },
+ "XT30(2+2)PW-M": {
+  "part": "XT30PW(2+2)-M.G.B",
+  "document": "Amass XT30PW(2+2)-M specification, installation holes",
+  "page": 3,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "hole positions only: the drawing has no pin numbers and no + / - marks",
+  "pads": [
+   ["1", 0, 0],
+   ["2", 5, 0],
+   ["3", 8.85, 1.23],
+   ["4", 8.85, 3.23]
+  ]
+ },
+ "XT60PW-M": {
+  "part": "XT60PW-M",
+  "document": "Amass XT60PW-M product specification 2025V0",
+  "page": 2,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "pads": [
+   ["1", -3.6, 0],
+   ["2", 3.6, 0]
+  ]
+ }
+}

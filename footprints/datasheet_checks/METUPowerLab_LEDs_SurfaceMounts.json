@@ -1,0 +1,89 @@
+{
+ "0603_Large": {
+  "part": "150060RS75000",
+  "document": "Wuerth 150060RS75000 datasheet, dimensions",
+  "page": 1,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "the library uses pad 2 for the cathode (symbol and silkscreen dot agree); Wuerth calls the cathode 1",
+  "pads": [
+   ["2", -0.575, 0],
+   ["1", 0.575, 0]
+  ]
+ },
+ "0603_Large_NS": {
+  "part": "150060RS75000",
+  "document": "Wuerth 150060RS75000 datasheet, dimensions",
+  "page": 1,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "the library uses pad 2 for the cathode (symbol and silkscreen dot agree); Wuerth calls the cathode 1",
+  "pads": [
+   ["2", -0.575, 0],
+   ["1", 0.575, 0]
+  ]
+ },
+ "0603_Medium": {
+  "part": "150060RS75000",
+  "document": "Wuerth 150060RS75000 datasheet, dimensions",
+  "page": 1,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "the library uses pad 2 for the cathode (symbol and silkscreen dot agree); Wuerth calls the cathode 1",
+  "pads": [
+   ["2", -0.575, 0],
+   ["1", 0.575, 0]
+  ]
+ },
+ "0603_Medium_NS": {
+  "part": "150060RS75000",
+  "document": "Wuerth 150060RS75000 datasheet, dimensions",
+  "page": 1,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "the library uses pad 2 for the cathode (symbol and silkscreen dot agree); Wuerth calls the cathode 1",
+  "pads": [
+   ["2", -0.575, 0],
+   ["1", 0.575, 0]
+  ]
+ },
+ "0603_Small": {
+  "part": "150060RS75000",
+  "document": "Wuerth 150060RS75000 datasheet, dimensions",
+  "page": 1,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "the library uses pad 2 for the cathode (symbol and silkscreen dot agree); Wuerth calls the cathode 1",
+  "pads": [
+   ["2", -0.575, 0],
+   ["1", 0.575, 0]
+  ]
+ },
+ "0603_Small_NS": {
+  "part": "150060RS75000",
+  "document": "Wuerth 150060RS75000 datasheet, dimensions",
+  "page": 1,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "the library uses pad 2 for the cathode (symbol and silkscreen dot agree); Wuerth calls the cathode 1",
+  "pads": [
+   ["2", -0.575, 0],
+   ["1", 0.575, 0]
+  ]
+ },
+ "WS2916B-MINI": {
+  "part": "WS2916B-MINI",
+  "document": "Worldsemi WS2916B-MINI datasheet V1",
+  "page": 2,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "pads": [
+   ["1", -1.4, -1.1],
+   ["2", -1.4, 0],
+   ["3", -1.4, 1.1],
+   ["4", 1.4, 1.1],
+   ["5", 1.4, 0],
+   ["6", 1.4, -1.1]
+  ]
+ }
+}

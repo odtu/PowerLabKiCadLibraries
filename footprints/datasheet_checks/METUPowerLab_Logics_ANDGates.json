@@ -1,0 +1,17 @@
+{
+ "SC-70-5": {
+  "part": "SN74LVC1G08DCKR",
+  "document": "TI TMP235 datasheet, drawing DCK0005A",
+  "page": 23,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "same TI package drawing (DCK), read in another part's datasheet; pads are 0.6 x 0.25 mm, smaller than TI's 0.95 x 0.4 mm",
+  "pads": [
+   ["1", -1.1, -0.65],
+   ["2", -1.1, 0],
+   ["3", -1.1, 0.65],
+   ["4", 1.1, 0.65],
+   ["5", 1.1, -0.65]
+  ]
+ }
+}

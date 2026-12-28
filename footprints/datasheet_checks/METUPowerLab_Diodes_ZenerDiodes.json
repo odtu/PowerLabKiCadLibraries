@@ -1,0 +1,13 @@
+{
+ "SOD-323": {
+  "part": "MM3Z12VT1G",
+  "document": "onsemi MM3Z12V datasheet, case 477 issue K",
+  "page": 7,
+  "checked": "2026-12-28",
+  "compare": "land",
+  "pads": [
+   ["1", -1.115, 0, 0.63, 0.83],
+   ["2", 1.115, 0, 0.63, 0.83]
+  ]
+ }
+}

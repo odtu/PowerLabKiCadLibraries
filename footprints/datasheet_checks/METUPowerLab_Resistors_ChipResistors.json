@@ -1,0 +1,68 @@
+{
+ "0603_Large": {
+  "part": "0603 chip",
+  "document": "Yageo RC_L series datasheet (chip resistor dimensions, same EIA case size)",
+  "page": 4,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "pads": [
+   ["1", -0.675, 0],
+   ["2", 0.675, 0]
+  ]
+ },
+ "0603_Large_NS": {
+  "part": "0603 chip",
+  "document": "Yageo RC_L series datasheet (chip resistor dimensions, same EIA case size)",
+  "page": 4,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "pads": [
+   ["1", -0.675, 0],
+   ["2", 0.675, 0]
+  ]
+ },
+ "0603_Medium": {
+  "part": "0603 chip",
+  "document": "Yageo RC_L series datasheet (chip resistor dimensions, same EIA case size)",
+  "page": 4,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "pads": [
+   ["1", -0.675, 0],
+   ["2", 0.675, 0]
+  ]
+ },
+ "0603_Medium_NS": {
+  "part": "0603 chip",
+  "document": "Yageo RC_L series datasheet (chip resistor dimensions, same EIA case size)",
+  "page": 4,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "pads": [
+   ["1", -0.675, 0],
+   ["2", 0.675, 0]
+  ]
+ },
+ "0603_Small": {
+  "part": "0603 chip",
+  "document": "Yageo RC_L series datasheet (chip resistor dimensions, same EIA case size)",
+  "page": 4,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "pads": [
+   ["1", -0.675, 0],
+   ["2", 0.675, 0]
+  ]
+ },
+ "0603_Small_NS": {
+  "part": "0603 chip",
+  "document": "Yageo RC_L series datasheet (chip resistor dimensions, same EIA case size)",
+  "page": 4,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "pads": [
+   ["1", -0.675, 0],
+   ["2", 0.675, 0]
+  ]
+ }
+}

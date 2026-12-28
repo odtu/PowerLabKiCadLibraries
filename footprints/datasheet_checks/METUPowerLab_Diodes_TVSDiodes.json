@@ -1,0 +1,274 @@
+{
+ "0201_Medium": {
+  "part": "ESDL2012MX4T5G",
+  "document": "onsemi ESDL2012 datasheet, case X4DFN-2",
+  "page": 6,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "terminals are 0.155 mm wide at +-0.18 mm",
+  "pads": [
+   ["1", -0.18, 0],
+   ["2", 0.18, 0]
+  ]
+ },
+ "0201_Medium_NS": {
+  "part": "ESDL2012MX4T5G",
+  "document": "onsemi ESDL2012 datasheet, case X4DFN-2",
+  "page": 6,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "terminals are 0.155 mm wide at +-0.18 mm",
+  "pads": [
+   ["1", -0.18, 0],
+   ["2", 0.18, 0]
+  ]
+ },
+ "0201_Small": {
+  "part": "ESDL2012MX4T5G",
+  "document": "onsemi ESDL2012 datasheet, case X4DFN-2",
+  "page": 6,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "terminals are 0.155 mm wide at +-0.18 mm",
+  "pads": [
+   ["1", -0.18, 0],
+   ["2", 0.18, 0]
+  ]
+ },
+ "0201_Small_NS": {
+  "part": "ESDL2012MX4T5G",
+  "document": "onsemi ESDL2012 datasheet, case X4DFN-2",
+  "page": 6,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "terminals are 0.155 mm wide at +-0.18 mm",
+  "pads": [
+   ["1", -0.18, 0],
+   ["2", 0.18, 0]
+  ]
+ },
+ "0402_Large": {
+  "part": "DESD5V0U1BL-7B",
+  "document": "Diodes Inc. DESD5V0U1BL datasheet, suggested pad layout",
+  "page": 4,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "middle of the maker's 0.40 x 0.70 mm lands",
+  "pads": [
+   ["1", -0.35, 0],
+   ["2", 0.35, 0]
+  ]
+ },
+ "0402_Large_NS": {
+  "part": "DESD5V0U1BL-7B",
+  "document": "Diodes Inc. DESD5V0U1BL datasheet, suggested pad layout",
+  "page": 4,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "middle of the maker's 0.40 x 0.70 mm lands",
+  "pads": [
+   ["1", -0.35, 0],
+   ["2", 0.35, 0]
+  ]
+ },
+ "0402_Medium": {
+  "part": "DESD5V0U1BL-7B",
+  "document": "Diodes Inc. DESD5V0U1BL datasheet, suggested pad layout",
+  "page": 4,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "middle of the maker's 0.40 x 0.70 mm lands",
+  "pads": [
+   ["1", -0.35, 0],
+   ["2", 0.35, 0]
+  ]
+ },
+ "0402_Medium_NS": {
+  "part": "DESD5V0U1BL-7B",
+  "document": "Diodes Inc. DESD5V0U1BL datasheet, suggested pad layout",
+  "page": 4,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "middle of the maker's 0.40 x 0.70 mm lands",
+  "pads": [
+   ["1", -0.35, 0],
+   ["2", 0.35, 0]
+  ]
+ },
+ "0402_Small": {
+  "part": "DESD5V0U1BL-7B",
+  "document": "Diodes Inc. DESD5V0U1BL datasheet, suggested pad layout",
+  "page": 4,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "middle of the maker's 0.40 x 0.70 mm lands",
+  "pads": [
+   ["1", -0.35, 0],
+   ["2", 0.35, 0]
+  ]
+ },
+ "0402_Small_NS": {
+  "part": "DESD5V0U1BL-7B",
+  "document": "Diodes Inc. DESD5V0U1BL datasheet, suggested pad layout",
+  "page": 4,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "middle of the maker's 0.40 x 0.70 mm lands",
+  "pads": [
+   ["1", -0.35, 0],
+   ["2", 0.35, 0]
+  ]
+ },
+ "0603_Large": {
+  "part": "SP0115-01UTG",
+  "document": "Littelfuse SP0115-01UTG datasheet, 1610DFN package dimensions",
+  "page": 5,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "terminal pitch 1.10 mm (BSC); maker land pattern 0.58 x 1.0 mm, 1.70 mm overall",
+  "pads": [
+   ["1", -0.55, 0],
+   ["2", 0.55, 0]
+  ]
+ },
+ "0603_Large_NS": {
+  "part": "SP0115-01UTG",
+  "document": "Littelfuse SP0115-01UTG datasheet, 1610DFN package dimensions",
+  "page": 5,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "terminal pitch 1.10 mm (BSC); maker land pattern 0.58 x 1.0 mm, 1.70 mm overall",
+  "pads": [
+   ["1", -0.55, 0],
+   ["2", 0.55, 0]
+  ]
+ },
+ "0603_Medium": {
+  "part": "SP0115-01UTG",
+  "document": "Littelfuse SP0115-01UTG datasheet, 1610DFN package dimensions",
+  "page": 5,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "terminal pitch 1.10 mm (BSC); maker land pattern 0.58 x 1.0 mm, 1.70 mm overall",
+  "pads": [
+   ["1", -0.55, 0],
+   ["2", 0.55, 0]
+  ]
+ },
+ "0603_Medium_NS": {
+  "part": "SP0115-01UTG",
+  "document": "Littelfuse SP0115-01UTG datasheet, 1610DFN package dimensions",
+  "page": 5,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "terminal pitch 1.10 mm (BSC); maker land pattern 0.58 x 1.0 mm, 1.70 mm overall",
+  "pads": [
+   ["1", -0.55, 0],
+   ["2", 0.55, 0]
+  ]
+ },
+ "0603_Small": {
+  "part": "SP0115-01UTG",
+  "document": "Littelfuse SP0115-01UTG datasheet, 1610DFN package dimensions",
+  "page": 5,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "terminal pitch 1.10 mm (BSC); maker land pattern 0.58 x 1.0 mm, 1.70 mm overall",
+  "pads": [
+   ["1", -0.55, 0],
+   ["2", 0.55, 0]
+  ]
+ },
+ "0603_Small_NS": {
+  "part": "SP0115-01UTG",
+  "document": "Littelfuse SP0115-01UTG datasheet, 1610DFN package dimensions",
+  "page": 5,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "terminal pitch 1.10 mm (BSC); maker land pattern 0.58 x 1.0 mm, 1.70 mm overall",
+  "pads": [
+   ["1", -0.55, 0],
+   ["2", 0.55, 0]
+  ]
+ },
+ "DO-214AA": {
+  "part": "SMBJ48CA-13-F",
+  "document": "SMBJ series datasheet, suggested pad layout",
+  "page": 6,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "pads are 2.0 x 2.1 mm, the maker suggests 2.5 x 2.3 mm",
+  "pads": [
+   ["1", -2.15, 0],
+   ["2", 2.15, 0]
+  ]
+ },
+ "DO-214AC": {
+  "part": "SMAJ54CA",
+  "document": "SMAJ series datasheet, suggested pad layout",
+  "page": 5,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "pads are 2.0 mm long, the maker suggests 2.5 mm",
+  "pads": [
+   ["1", -2.0, 0],
+   ["2", 2.0, 0]
+  ]
+ },
+ "SOD-323": {
+  "part": "CDSOD323-T24SC",
+  "document": "Bourns CDSOD323-TxxSC datasheet, recommended footprint",
+  "page": 3,
+  "checked": "2026-12-28",
+  "compare": "land",
+  "pads": [
+   ["1", -1.1, 0, 0.8, 0.5],
+   ["2", 1.1, 0, 0.8, 0.5]
+  ]
+ },
+ "SOT-23-6": {
+  "part": "USBLC6-2SC6",
+  "document": "ST USBLC6-2 datasheet, Figure 19",
+  "page": "1, 13",
+  "checked": "2026-12-28",
+  "compare": "land",
+  "pads": [
+   ["1", -1.15, -0.95, 1.2, 0.6],
+   ["2", -1.15, 0.0, 1.2, 0.6],
+   ["3", -1.15, 0.95, 1.2, 0.6],
+   ["4", 1.15, 0.95, 1.2, 0.6],
+   ["5", 1.15, 0.0, 1.2, 0.6],
+   ["6", 1.15, -0.95, 1.2, 0.6]
+  ]
+ },
+ "USON-10_DQA": {
+  "part": "TPD4EUSB30DQAR",
+  "document": "TI TPD4EUSB30 datasheet, drawing DQA0010B",
+  "page": 24,
+  "checked": "2026-12-28",
+  "compare": "land",
+  "pads": [
+   ["1", -0.4175, -1.0, 0.565, 0.2],
+   ["2", -0.4175, -0.5, 0.565, 0.2],
+   ["3", -0.4175, 0.0, 0.565, 0.4],
+   ["4", -0.4175, 0.5, 0.565, 0.2],
+   ["5", -0.4175, 1.0, 0.565, 0.2],
+   ["6", 0.4175, 1.0, 0.565, 0.2],
+   ["7", 0.4175, 0.5, 0.565, 0.2],
+   ["8", 0.4175, 0.0, 0.565, 0.4],
+   ["9", 0.4175, -0.5, 0.565, 0.2],
+   ["10", 0.4175, -1.0, 0.565, 0.2]
+  ]
+ },
+ "X1SON-2_DPY0002A": {
+  "part": "TPD1E10B06DPYR",
+  "document": "TI TPD1E10B06 datasheet, drawing DPY0002A",
+  "page": 31,
+  "checked": "2026-12-28",
+  "compare": "land",
+  "pads": [
+   ["1", -0.35, 0, 0.3, 0.5],
+   ["2", 0.35, 0, 0.3, 0.5]
+  ]
+ }
+}

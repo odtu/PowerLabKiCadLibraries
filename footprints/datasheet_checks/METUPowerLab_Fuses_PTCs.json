@@ -1,0 +1,79 @@
+{
+ "0603_Large": {
+  "part": "MF-FSMF020X-2",
+  "document": "Bourns MF-FSMF datasheet, dimensions and land pattern",
+  "page": 2,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "pads": [
+   ["1", -0.72, 0],
+   ["2", 0.72, 0]
+  ]
+ },
+ "0603_Large_NS": {
+  "part": "MF-FSMF020X-2",
+  "document": "Bourns MF-FSMF datasheet, dimensions and land pattern",
+  "page": 2,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "pads": [
+   ["1", -0.72, 0],
+   ["2", 0.72, 0]
+  ]
+ },
+ "0603_Medium": {
+  "part": "MF-FSMF020X-2",
+  "document": "Bourns MF-FSMF datasheet, dimensions and land pattern",
+  "page": 2,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "pads": [
+   ["1", -0.72, 0],
+   ["2", 0.72, 0]
+  ]
+ },
+ "0603_Medium_NS": {
+  "part": "MF-FSMF020X-2",
+  "document": "Bourns MF-FSMF datasheet, dimensions and land pattern",
+  "page": 2,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "pads": [
+   ["1", -0.72, 0],
+   ["2", 0.72, 0]
+  ]
+ },
+ "0603_Small": {
+  "part": "MF-FSMF020X-2",
+  "document": "Bourns MF-FSMF datasheet, dimensions and land pattern",
+  "page": 2,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "pads": [
+   ["1", -0.72, 0],
+   ["2", 0.72, 0]
+  ]
+ },
+ "0603_Small_NS": {
+  "part": "MF-FSMF020X-2",
+  "document": "Bourns MF-FSMF datasheet, dimensions and land pattern",
+  "page": 2,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "pads": [
+   ["1", -0.72, 0],
+   ["2", 0.72, 0]
+  ]
+ },
+ "1812_Style2": {
+  "part": "MF-MSMF style 2",
+  "document": "Bourns MF-MSMF datasheet, recommended pad layout style 2",
+  "page": 7,
+  "checked": "2026-12-28",
+  "compare": "land",
+  "pads": [
+   ["1", -2.39, 0, 1.68, 2.95],
+   ["2", 2.39, 0, 1.68, 2.95]
+  ]
+ }
+}

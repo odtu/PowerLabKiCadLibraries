@@ -1,0 +1,33 @@
+{
+ "SOT-23-5": {
+  "part": "UCC27533DBVR",
+  "document": "TI UCC27533 datasheet, drawing DBV0005A",
+  "page": 48,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "pads are 0.8 x 0.5 mm, smaller than TI's 1.1 x 0.6 mm",
+  "pads": [
+   ["1", -1.3, -0.95],
+   ["2", -1.3, 0],
+   ["3", -1.3, 0.95],
+   ["4", 1.3, 0.95],
+   ["5", 1.3, -0.95]
+  ]
+ },
+ "SOT-23-6": {
+  "part": "UCC27531DBVR",
+  "document": "TI LMR51610 datasheet, drawing DBV0006A",
+  "page": 33,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "same TI package drawing (DBV), read in another part's datasheet; pads are 0.8 x 0.5 mm, smaller than TI's 1.1 x 0.6 mm",
+  "pads": [
+   ["1", -1.3, -0.95],
+   ["2", -1.3, 0.0],
+   ["3", -1.3, 0.95],
+   ["4", 1.3, 0.95],
+   ["5", 1.3, 0.0],
+   ["6", 1.3, -0.95]
+  ]
+ }
+}

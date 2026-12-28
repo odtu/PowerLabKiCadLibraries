@@ -81,16 +81,16 @@ These are the geometric conventions found consistently across the existing libra
 
 ### Datasheet check
 
-`footprints/datasheet_checks.json` holds the pad positions **read from the maker's drawing**. `tools/check_library.py` compares every listed footprint with them, on each pull request and in the weekly audit:
+`footprints/datasheet_checks/<Library>.json` (one file per footprint library) holds the pad positions **read from the maker's drawing**. `tools/check_library.py` compares every listed footprint with them, on each pull request and in the weekly audit:
 
 - a pad in the wrong place, with the wrong number, missing, or mirrored is an **ERROR** (`fp-datasheet-mismatch`);
 - a footprint that the pull request **adds or changes** and that has no entry is an **ERROR** too (`fp-datasheet-unchecked`). This holds for every contributor. An old footprint without an entry only gets a warning in the weekly audit;
 - an entry can't be removed while its footprint stays.
 
-Add an entry with every new footprint:
+Add an entry with every new footprint. In `footprints/datasheet_checks/<Library>.json`, a new library starts with `{ }`:
 
 ```json
-"METUPowerLab_Lib_Name/FootprintName": {
+"FootprintName": {
  "part": "ABM8-24.000MHZ-D2-T",
  "document": "Abracon ABM8 datasheet 07-29-20, recommended land pattern",
  "page": 2,

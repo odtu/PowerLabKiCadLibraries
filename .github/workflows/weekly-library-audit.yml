@@ -4,7 +4,7 @@ name: Weekly library audit
 #  - standards: tools/check_library.py --all, including the pin/pad checks
 #               (symbol pins vs footprint pads, pad sizes, drills, annular rings,
 #               overlapping or too-close pads) and the datasheet check: pads against
-#               the maker's drawing, from footprints/datasheet_checks.json
+#               the maker's drawing, from footprints/datasheet_checks/
 #  - kicad-load: every symbol and footprint library still loads in KiCad 10
 # The results go into one GitHub issue labelled "library-audit", which is
 # updated each week (with a comment, so watchers get notified) and closed
@@ -138,7 +138,7 @@ jobs:
             echo
             echo "Errors are real problems (a pin with no pad, overlapping pads, pads that don't match the maker's drawing, a library KiCad cannot open) and should be fixed."
             echo "Warnings are style or sanity issues worth a look."
-            echo "Datasheet check: the pads of $DATASHEET footprints are compared with the maker's drawing (readings in \`footprints/datasheet_checks.json\`). The other $UNCHECKED still need someone to read their drawing; symbol pin names are not compared."
+            echo "Datasheet check: the pads of $DATASHEET footprints are compared with the maker's drawing (readings in \`footprints/datasheet_checks/\`). The other $UNCHECKED still need someone to read their drawing; symbol pin names are not compared."
             echo
             echo "### KiCad 10 load test"
             if [ "$LOAD_RESULT" != "success" ]; then

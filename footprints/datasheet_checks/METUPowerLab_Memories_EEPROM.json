@@ -1,0 +1,18 @@
+{
+ "SOT-23-6": {
+  "part": "93LC56BT-I/OT",
+  "document": "Microchip 93LC56B datasheet, 6-lead SOT-23 land pattern",
+  "page": 30,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "pads are 0.8 x 0.4 mm, smaller than Microchip's 1.10 x 0.60 mm",
+  "pads": [
+   ["1", -1.4, -0.95],
+   ["2", -1.4, 0.0],
+   ["3", -1.4, 0.95],
+   ["4", 1.4, 0.95],
+   ["5", 1.4, 0.0],
+   ["6", 1.4, -0.95]
+  ]
+ }
+}

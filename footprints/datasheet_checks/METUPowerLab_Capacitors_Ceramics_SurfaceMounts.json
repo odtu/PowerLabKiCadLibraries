@@ -1,0 +1,314 @@
+{
+ "0201": {
+  "part": "0201 chip",
+  "document": "Yageo RC_L series datasheet (chip resistor dimensions, same EIA case size)",
+  "page": 4,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+  "pads": [
+   ["1", -0.225, 0],
+   ["2", 0.225, 0]
+  ]
+ },
+ "0603_Large": {
+  "part": "GCM188 series",
+  "document": "Murata GCM188 datasheet, dimensions",
+  "page": 2,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+  "pads": [
+   ["1", -0.625, 0],
+   ["2", 0.625, 0]
+  ]
+ },
+ "0603_Large_NS": {
+  "part": "GCM188 series",
+  "document": "Murata GCM188 datasheet, dimensions",
+  "page": 2,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+  "pads": [
+   ["1", -0.625, 0],
+   ["2", 0.625, 0]
+  ]
+ },
+ "0603_Medium": {
+  "part": "GCM188 series",
+  "document": "Murata GCM188 datasheet, dimensions",
+  "page": 2,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+  "pads": [
+   ["1", -0.625, 0],
+   ["2", 0.625, 0]
+  ]
+ },
+ "0603_Medium_NS": {
+  "part": "GCM188 series",
+  "document": "Murata GCM188 datasheet, dimensions",
+  "page": 2,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+  "pads": [
+   ["1", -0.625, 0],
+   ["2", 0.625, 0]
+  ]
+ },
+ "0603_Small": {
+  "part": "GCM188 series",
+  "document": "Murata GCM188 datasheet, dimensions",
+  "page": 2,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+  "pads": [
+   ["1", -0.625, 0],
+   ["2", 0.625, 0]
+  ]
+ },
+ "0603_Small_NS": {
+  "part": "GCM188 series",
+  "document": "Murata GCM188 datasheet, dimensions",
+  "page": 2,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+  "pads": [
+   ["1", -0.625, 0],
+   ["2", 0.625, 0]
+  ]
+ },
+ "0805_Large": {
+  "part": "0805 chip",
+  "document": "KEMET C0G (NP0) datasheet, land table density level B",
+  "page": 12,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+  "pads": [
+   ["1", -0.8, 0],
+   ["2", 0.8, 0]
+  ]
+ },
+ "0805_Large_NS": {
+  "part": "0805 chip",
+  "document": "KEMET C0G (NP0) datasheet, land table density level B",
+  "page": 12,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+  "pads": [
+   ["1", -0.8, 0],
+   ["2", 0.8, 0]
+  ]
+ },
+ "0805_Medium": {
+  "part": "0805 chip",
+  "document": "KEMET C0G (NP0) datasheet, land table density level B",
+  "page": 12,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+  "pads": [
+   ["1", -0.8, 0],
+   ["2", 0.8, 0]
+  ]
+ },
+ "0805_Medium_NS": {
+  "part": "0805 chip",
+  "document": "KEMET C0G (NP0) datasheet, land table density level B",
+  "page": 12,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+  "pads": [
+   ["1", -0.8, 0],
+   ["2", 0.8, 0]
+  ]
+ },
+ "0805_Small": {
+  "part": "0805 chip",
+  "document": "KEMET C0G (NP0) datasheet, land table density level B",
+  "page": 12,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+  "pads": [
+   ["1", -0.8, 0],
+   ["2", 0.8, 0]
+  ]
+ },
+ "0805_Small_NS": {
+  "part": "0805 chip",
+  "document": "KEMET C0G (NP0) datasheet, land table density level B",
+  "page": 12,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+  "pads": [
+   ["1", -0.8, 0],
+   ["2", 0.8, 0]
+  ]
+ },
+ "1206_Large": {
+  "part": "1206 chip",
+  "document": "KEMET C0G (NP0) datasheet, land table density level B",
+  "page": 12,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+  "pads": [
+   ["1", -1.33, 0],
+   ["2", 1.33, 0]
+  ]
+ },
+ "1206_Large_NS": {
+  "part": "1206 chip",
+  "document": "KEMET C0G (NP0) datasheet, land table density level B",
+  "page": 12,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+  "pads": [
+   ["1", -1.33, 0],
+   ["2", 1.33, 0]
+  ]
+ },
+ "1206_Medium": {
+  "part": "1206 chip",
+  "document": "KEMET C0G (NP0) datasheet, land table density level B",
+  "page": 12,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+  "pads": [
+   ["1", -1.33, 0],
+   ["2", 1.33, 0]
+  ]
+ },
+ "1206_Medium_NS": {
+  "part": "1206 chip",
+  "document": "KEMET C0G (NP0) datasheet, land table density level B",
+  "page": 12,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+  "pads": [
+   ["1", -1.33, 0],
+   ["2", 1.33, 0]
+  ]
+ },
+ "1206_Small": {
+  "part": "1206 chip",
+  "document": "KEMET C0G (NP0) datasheet, land table density level B",
+  "page": 12,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+  "pads": [
+   ["1", -1.33, 0],
+   ["2", 1.33, 0]
+  ]
+ },
+ "1206_Small_NS": {
+  "part": "1206 chip",
+  "document": "KEMET C0G (NP0) datasheet, land table density level B",
+  "page": 12,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+  "pads": [
+   ["1", -1.33, 0],
+   ["2", 1.33, 0]
+  ]
+ },
+ "1210_Large": {
+  "part": "1210 chip",
+  "document": "KEMET C0G (NP0) datasheet, land table density level B",
+  "page": 12,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+  "pads": [
+   ["1", -1.3, 0],
+   ["2", 1.3, 0]
+  ]
+ },
+ "1210_Large_NS": {
+  "part": "1210 chip",
+  "document": "KEMET C0G (NP0) datasheet, land table density level B",
+  "page": 12,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+  "pads": [
+   ["1", -1.3, 0],
+   ["2", 1.3, 0]
+  ]
+ },
+ "1210_Medium": {
+  "part": "1210 chip",
+  "document": "KEMET C0G (NP0) datasheet, land table density level B",
+  "page": 12,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+  "pads": [
+   ["1", -1.3, 0],
+   ["2", 1.3, 0]
+  ]
+ },
+ "1210_Medium_NS": {
+  "part": "1210 chip",
+  "document": "KEMET C0G (NP0) datasheet, land table density level B",
+  "page": 12,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+  "pads": [
+   ["1", -1.3, 0],
+   ["2", 1.3, 0]
+  ]
+ },
+ "1210_Small": {
+  "part": "1210 chip",
+  "document": "KEMET C0G (NP0) datasheet, land table density level B",
+  "page": 12,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+  "pads": [
+   ["1", -1.3, 0],
+   ["2", 1.3, 0]
+  ]
+ },
+ "1210_Small_NS": {
+  "part": "1210 chip",
+  "document": "KEMET C0G (NP0) datasheet, land table density level B",
+  "page": 12,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+  "pads": [
+   ["1", -1.3, 0],
+   ["2", 1.3, 0]
+  ]
+ },
+ "2220": {
+  "part": "C5750 series",
+  "document": "KEMET C0G (NP0) datasheet, land table density level B",
+  "page": 12,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+  "pads": [
+   ["1", -2.65, 0],
+   ["2", 2.65, 0]
+  ]
+ }
+}

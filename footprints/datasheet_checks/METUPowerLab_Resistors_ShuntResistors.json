@@ -1,0 +1,105 @@
+{
+ "0805_Large": {
+  "part": "PA0805FRE470R003L",
+  "document": "Yageo PA series datasheet (LCSC copy, 28 May 2025)",
+  "page": 4,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "pads": [
+   ["1", -0.765, 0],
+   ["2", 0.765, 0]
+  ]
+ },
+ "0805_Large_NS": {
+  "part": "PA0805FRE470R003L",
+  "document": "Yageo PA series datasheet (LCSC copy, 28 May 2025)",
+  "page": 4,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "pads": [
+   ["1", -0.765, 0],
+   ["2", 0.765, 0]
+  ]
+ },
+ "0805_Medium": {
+  "part": "PA0805FRE470R003L",
+  "document": "Yageo PA series datasheet (LCSC copy, 28 May 2025)",
+  "page": 4,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "pads": [
+   ["1", -0.765, 0],
+   ["2", 0.765, 0]
+  ]
+ },
+ "0805_Medium_NS": {
+  "part": "PA0805FRE470R003L",
+  "document": "Yageo PA series datasheet (LCSC copy, 28 May 2025)",
+  "page": 4,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "pads": [
+   ["1", -0.765, 0],
+   ["2", 0.765, 0]
+  ]
+ },
+ "0805_Small": {
+  "part": "PA0805FRE470R003L",
+  "document": "Yageo PA series datasheet (LCSC copy, 28 May 2025)",
+  "page": 4,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "pads": [
+   ["1", -0.765, 0],
+   ["2", 0.765, 0]
+  ]
+ },
+ "0805_Small_NS": {
+  "part": "PA0805FRE470R003L",
+  "document": "Yageo PA series datasheet (LCSC copy, 28 May 2025)",
+  "page": 4,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "pads": [
+   ["1", -0.765, 0],
+   ["2", 0.765, 0]
+  ]
+ },
+ "2010": {
+  "part": "VMP series",
+  "document": "VMP series current-sense resistor datasheet",
+  "page": 3,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "pads": [
+   ["1", -2.19, 0],
+   ["2", 2.19, 0]
+  ]
+ },
+ "2512": {
+  "part": "SSA2512",
+  "document": "Littelfuse SSA series datasheet",
+  "page": 4,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "L 6.35 mm, terminal 1.00 mm",
+  "pads": [
+   ["1", -2.675, 0],
+   ["2", 2.675, 0]
+  ]
+ },
+ "2512_Kelvin": {
+  "part": "TLR3A20KR0025FTDG",
+  "document": "TE TLR3A datasheet, 4-wire pad layout",
+  "page": 6,
+  "checked": "2026-12-28",
+  "compare": "land",
+  "note": "no pad numbers in the drawing; 1 and 3 are one end of the resistor, 2 and 4 the other",
+  "pads": [
+   ["1", -2.825, -1.225, 2.7, 1.45],
+   ["2", 2.825, -1.225, 2.7, 1.45],
+   ["3", -2.825, 1.225, 2.7, 1.45],
+   ["4", 2.825, 1.225, 2.7, 1.45]
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "DO-214AC": {
+  "part": "ES1D-13-F",
+  "document": "Diodes ES1D datasheet DS14001, SMA pad layout",
+  "page": 4,
+  "checked": "2026-12-28",
+  "compare": "land",
+  "note": "no pad numbers in the drawing; pad 1 = cathode (band) is the library convention",
+  "pads": [
+   ["1", -2, 0, 2.5, 1.7],
+   ["2", 2, 0, 2.5, 1.7]
+  ]
+ }
+}

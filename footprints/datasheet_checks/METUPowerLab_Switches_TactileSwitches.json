@@ -1,0 +1,16 @@
+{
+ "TL6330AF200Q": {
+  "part": "TL6330AF200Q",
+  "document": "E-Switch TL6330 datasheet, recommended PCB layout",
+  "page": 2,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "E-Switch numbers the four pads 1-4; 1 and 2 (one contact) are pad 1, 3 and 4 are pad 2",
+  "pads": [
+   ["1", -2.05, 0.8],
+   ["1", 2.05, 0.8],
+   ["2", -2.05, -0.8],
+   ["2", 2.05, -0.8]
+  ]
+ }
+}

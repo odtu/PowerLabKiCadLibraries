@@ -1,0 +1,13 @@
+{
+ "Schurter_OGN_5x20mm_P22.5mm": {
+  "part": "0031.8201",
+  "document": "Schurter OGN datasheet, drilling diagram",
+  "page": 3,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "pads": [
+   ["1", -11.25, 0],
+   ["2", 11.25, 0]
+  ]
+ }
+}
