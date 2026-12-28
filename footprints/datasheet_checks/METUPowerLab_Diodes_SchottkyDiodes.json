@@ -1,0 +1,14 @@
+{
+ "SOD-323": {
+  "part": "NSR0320MW2T1G",
+  "document": "onsemi NSR0320MW2T1 datasheet, case SOD-323 soldering footprint",
+  "page": 3,
+  "checked": "2026-12-28",
+  "compare": "land",
+  "note": "the library uses pad 2 for the cathode (symbol and silkscreen bar agree); onsemi calls the cathode 1",
+  "pads": [
+   ["2", -1.115, 0, 0.63, 0.83],
+   ["1", 1.115, 0, 0.63, 0.83]
+  ]
+ }
+}

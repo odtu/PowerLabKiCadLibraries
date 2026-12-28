@@ -1,0 +1,14 @@
+{
+ "8.00x13.50mm": {
+  "part": "107AVG063MFBJ",
+  "document": "Cornell Dubilier AVG series datasheet, D 8 lead spacing 3.5 +-0.5 mm",
+  "page": 1,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "holes are 4.0 mm apart, inside the maker's tolerance",
+  "pads": [
+   ["1", -1.75, 0],
+   ["2", 1.75, 0]
+  ]
+ }
+}

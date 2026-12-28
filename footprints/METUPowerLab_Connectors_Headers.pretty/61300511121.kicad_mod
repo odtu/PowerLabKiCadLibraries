@@ -80,4 +80,15 @@
 	(pad "4" thru_hole circle (at 7.62 0) (size 1.7 1.7) (drill 1.1) (layers "*.Cu" "*.Mask") (remove_unused_layers no) (solder_mask_margin 0.1))
 	(pad "5" thru_hole circle (at 10.16 0) (size 1.7 1.7) (drill 1.1) (layers "*.Cu" "*.Mask") (remove_unused_layers no) (solder_mask_margin 0.1))
 	(embedded_fonts no)
+	(model "${METUPOWERLAB_3D}/Connectors/Headers/METUPowerLab_Connectors_Headers_61300511121.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 -90)
+		)
+	)
 )

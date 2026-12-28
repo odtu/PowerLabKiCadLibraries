@@ -1,0 +1,13 @@
+{
+ "Disc_D15.5mm_W5.2mm_P7.5mm": {
+  "part": "B72214S0301K101",
+  "document": "TDK B722* StandarD datasheet (bottom view, mirrored here)",
+  "page": "14, 17",
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "pads": [
+   ["1", -3.75, -0.95],
+   ["2", 3.75, 0.95]
+  ]
+ }
+}

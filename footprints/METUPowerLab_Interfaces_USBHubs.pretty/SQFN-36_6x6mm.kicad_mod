@@ -69,4 +69,15 @@
 	(pad "37" thru_hole circle (at 0 1) (size 0.5 0.5) (drill 0.3) (layers "*.Cu" "*.Mask") (remove_unused_layers no) (solder_mask_margin 0.1))
 	(pad "37" thru_hole circle (at 1 1) (size 0.5 0.5) (drill 0.3) (layers "*.Cu" "*.Mask") (remove_unused_layers no) (solder_mask_margin 0.1))
 	(embedded_fonts no)
+	(model "${METUPOWERLAB_3D}/Interfaces/USBHubs/METUPowerLab_Interfaces_USBHubs_SQFN-36_6x6mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

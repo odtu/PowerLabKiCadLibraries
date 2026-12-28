@@ -1,0 +1,15 @@
+{
+ "RECOM_RAC20-K_THT": {
+  "part": "RAC20-05SK",
+  "document": "RECOM RAC20-K datasheet, recommended footprint (top view)",
+  "page": 9,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "pads": [
+   ["1", -22.86, -10.16],
+   ["2", -22.86, 10.16],
+   ["4", 22.86, 0],
+   ["5", 22.86, -10.16]
+  ]
+ }
+}

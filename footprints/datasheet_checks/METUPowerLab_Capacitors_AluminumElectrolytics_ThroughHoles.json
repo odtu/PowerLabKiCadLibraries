@@ -1,0 +1,13 @@
+{
+ "8.00x20.00mm_Horizontal": {
+  "part": "EEU-FR series",
+  "document": "Panasonic FR-A datasheet, D 8 x L 20 lead pitch 3.5 mm",
+  "page": 1,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "pads": [
+   ["1", -1.75, 0],
+   ["2", 1.75, 0]
+  ]
+ }
+}

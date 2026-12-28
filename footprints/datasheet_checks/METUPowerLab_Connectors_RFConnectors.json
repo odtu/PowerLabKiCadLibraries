@@ -1,0 +1,14 @@
+{
+ "U.FL-R-SMT-1": {
+  "part": "U.FL-R-SMT-1(80)",
+  "document": "Hirose U.FL datasheet, recommended PCB mounting pattern",
+  "page": 3,
+  "checked": "2026-12-28",
+  "compare": "land",
+  "pads": [
+   ["1", 0, 1.525, 1, 1.05],
+   ["2", -1.475, 0, 1.05, 2.2],
+   ["2", 1.475, 0, 1.05, 2.2]
+  ]
+ }
+}

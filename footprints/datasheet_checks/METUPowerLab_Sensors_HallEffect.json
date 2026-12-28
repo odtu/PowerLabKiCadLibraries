@@ -1,0 +1,27 @@
+{
+ "SOT-23W": {
+  "part": "A1220LLHLT-T",
+  "document": "Allegro A1220 datasheet, package LH (SOT-23W) reference land pattern",
+  "page": 13,
+  "checked": "2026-12-28",
+  "compare": "land",
+  "pads": [
+   ["1", -1.2, -0.95, 1.0, 0.7],
+   ["2", -1.2, 0.95, 1.0, 0.7],
+   ["3", 1.2, 0, 1.0, 0.7]
+  ]
+ },
+ "SOT-23_DBZ": {
+  "part": "DRV5055A2EDBZRQ1",
+  "document": "TI LM4041C12 datasheet, drawing DBZ0003A",
+  "page": 31,
+  "checked": "2026-12-28",
+  "compare": "land",
+  "note": "same TI package drawing (DBZ), read in another part's datasheet",
+  "pads": [
+   ["1", -1.05, -0.95, 1.3, 0.6],
+   ["2", -1.05, 0.95, 1.3, 0.6],
+   ["3", 1.05, 0, 1.3, 0.6]
+  ]
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "0430451209": {
+  "part": "0430451209",
+  "document": "Molex drawing SD-43045-004, PCB layout component side",
+  "page": 1,
+  "checked": "2026-12-28",
+  "compare": "land",
+  "note": "circuits run in the same direction in both rows (7 is behind 1)",
+  "pads": [
+   ["1", -7.5, 0, 1.27, 2.92],
+   ["2", -4.5, 0, 1.27, 2.92],
+   ["3", -1.5, 0, 1.27, 2.92],
+   ["4", 1.5, 0, 1.27, 2.92],
+   ["5", 4.5, 0, 1.27, 2.92],
+   ["6", 7.5, 0, 1.27, 2.92],
+   ["7", -7.5, 4.63, 1.27, 2.92],
+   ["8", -4.5, 4.63, 1.27, 2.92],
+   ["9", -1.5, 4.63, 1.27, 2.92],
+   ["10", 1.5, 4.63, 1.27, 2.92],
+   ["11", 4.5, 4.63, 1.27, 2.92],
+   ["12", 7.5, 4.63, 1.27, 2.92],
+   ["Shield", -11.395, -5.47, 3.43, 1.65],
+   ["Shield", 11.395, -5.47, 3.43, 1.65]
+  ]
+ },
+ "0430451809": {
+  "part": "0430451809",
+  "document": "Molex drawing SD-43045-004, PCB layout component side",
+  "page": 1,
+  "checked": "2026-12-28",
+  "compare": "land",
+  "note": "circuits run in the same direction in both rows (10 is behind 1)",
+  "pads": [
+   ["1", -12.0, 0, 1.27, 2.92],
+   ["2", -9.0, 0, 1.27, 2.92],
+   ["3", -6.0, 0, 1.27, 2.92],
+   ["4", -3.0, 0, 1.27, 2.92],
+   ["5", 0.0, 0, 1.27, 2.92],
+   ["6", 3.0, 0, 1.27, 2.92],
+   ["7", 6.0, 0, 1.27, 2.92],
+   ["8", 9.0, 0, 1.27, 2.92],
+   ["9", 12.0, 0, 1.27, 2.92],
+   ["10", -12.0, 4.63, 1.27, 2.92],
+   ["11", -9.0, 4.63, 1.27, 2.92],
+   ["12", -6.0, 4.63, 1.27, 2.92],
+   ["13", -3.0, 4.63, 1.27, 2.92],
+   ["14", 0.0, 4.63, 1.27, 2.92],
+   ["15", 3.0, 4.63, 1.27, 2.92],
+   ["16", 6.0, 4.63, 1.27, 2.92],
+   ["17", 9.0, 4.63, 1.27, 2.92],
+   ["18", 12.0, 4.63, 1.27, 2.92],
+   ["Shield", -15.895, -5.47, 3.43, 1.65],
+   ["Shield", 15.895, -5.47, 3.43, 1.65]
+  ]
+ },
+ "2147210040": {
+  "part": "2147210040",
+  "document": "Molex drawing 214721000-SD, recommended PCB layout",
+  "page": 2,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "pads are 1.5 mm long, Molex shows 1.0 mm",
+  "pads": [
+   ["1", -1.2, 0],
+   ["2", -0.4, 0],
+   ["3", 0.4, 0],
+   ["4", 1.2, 0],
+   ["Shield", -2.5, 1.95],
+   ["Shield", 2.5, 1.95]
+  ]
+ },
+ "384471-E": {
+  "part": "384471-E",
+  "document": "TE customer drawing C-324068-E, PCB layout proposal",
+  "page": 1,
+  "checked": "2026-12-28",
+  "compare": "land",
+  "note": "contact a1 is on the right with the tails towards the viewer",
+  "pads": [
+   ["4", -3.81, 5.9, 1.02, 3.2],
+   ["3", -1.27, 5.9, 1.02, 3.2],
+   ["2", 1.27, 5.9, 1.02, 3.2],
+   ["1", 3.81, 5.9, 1.02, 3.2],
+   ["Shield", -7.535, -2.45, 1.95, 2.7],
+   ["Shield", -7.535, 2.45, 1.95, 2.7],
+   ["Shield", 7.535, -2.45, 1.95, 2.7],
+   ["Shield", 7.535, 2.45, 1.95, 2.7]
+  ]
+ },
+ "B2B-XH-A": {
+  "part": "B2B-XH-A(LF)(SN)",
+  "document": "JST XH connector catalogue, top entry PC board layout",
+  "page": 2,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "hole pitch and order only; the side the latch is on was not compared",
+  "pads": [
+   ["1", -1.25, 0],
+   ["2", 1.25, 0]
+  ]
+ },
+ "B4B-XH-A": {
+  "part": "B4B-XH-A(LF)(SN)",
+  "document": "JST XH connector catalogue, top entry PC board layout",
+  "page": 2,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "hole pitch and order only; the side the latch is on was not compared",
+  "pads": [
+   ["1", -3.75, 0],
+   ["2", -1.25, 0],
+   ["3", 1.25, 0],
+   ["4", 3.75, 0]
+  ]
+ },
+ "SM04B-SRSS-TB": {
+  "part": "SM04B-SRSS-TB(LF)(SN)",
+  "document": "JST SH connector catalogue, side entry PC board layout",
+  "page": "1, 3",
+  "checked": "2026-12-28",
+  "compare": "land",
+  "pads": [
+   ["1", -1.5, -4.775, 0.6, 1.55],
+   ["2", -0.5, -4.775, 0.6, 1.55],
+   ["3", 0.5, -4.775, 0.6, 1.55],
+   ["4", 1.5, -4.775, 0.6, 1.55],
+   ["MP", -2.8, -0.9, 1.2, 1.8],
+   ["MP", 2.8, -0.9, 1.2, 1.8]
+  ]
+ },
+ "SM06B-SRSS-TB": {
+  "part": "SM06B-SRSS-TB(LF)(SN)",
+  "document": "JST SH connector catalogue, side entry PC board layout",
+  "page": "1, 3",
+  "checked": "2026-12-28",
+  "compare": "land",
+  "pads": [
+   ["1", -2.5, -4.775, 0.6, 1.55],
+   ["2", -1.5, -4.775, 0.6, 1.55],
+   ["3", -0.5, -4.775, 0.6, 1.55],
+   ["4", 0.5, -4.775, 0.6, 1.55],
+   ["5", 1.5, -4.775, 0.6, 1.55],
+   ["6", 2.5, -4.775, 0.6, 1.55],
+   ["MP", -3.8, -0.9, 1.2, 1.8],
+   ["MP", 3.8, -0.9, 1.2, 1.8]
+  ]
+ }
+}

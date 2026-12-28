@@ -1,0 +1,20 @@
+{
+ "8-SOIC": {
+  "part": "NE555DR",
+  "document": "TI INA240 datasheet, drawing D0008A",
+  "page": 34,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "same TI package drawing (D), read in another part's datasheet; pads are 1.3 x 0.4 mm, smaller than TI's 1.55 x 0.6 mm",
+  "pads": [
+   ["1", -2.7, -1.905],
+   ["2", -2.7, -0.635],
+   ["3", -2.7, 0.635],
+   ["4", -2.7, 1.905],
+   ["5", 2.7, 1.905],
+   ["6", 2.7, 0.635],
+   ["7", 2.7, -0.635],
+   ["8", 2.7, -1.905]
+  ]
+ }
+}

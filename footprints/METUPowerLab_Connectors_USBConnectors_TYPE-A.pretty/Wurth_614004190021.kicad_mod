@@ -23,4 +23,15 @@
 	(pad "5" thru_hole circle (at -6.57 2.71) (size 3.3 3.3) (drill 2.3) (layers "*.Cu" "*.Mask") (remove_unused_layers no) (solder_mask_margin 0.1))
 	(pad "5" thru_hole circle (at 6.57 2.71) (size 3.3 3.3) (drill 2.3) (layers "*.Cu" "*.Mask") (remove_unused_layers no) (solder_mask_margin 0.1))
 	(embedded_fonts no)
+	(model "${METUPOWERLAB_3D}/Connectors/USBConnectors/TYPE-A/METUPowerLab_Connectors_USBConnectors_TYPE-A_Wurth_614004190021.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

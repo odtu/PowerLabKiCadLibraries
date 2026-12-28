@@ -1,0 +1,190 @@
+{
+ "0805_Medium": {
+  "part": "MLZ2012 series",
+  "document": "TDK MLZ2012 datasheet, recommended land pattern",
+  "page": 11,
+  "checked": "2026-12-28",
+  "compare": "land",
+  "pads": [
+   ["1", -0.9, 0, 0.8, 1.2],
+   ["2", 0.9, 0, 0.8, 1.2]
+  ]
+ },
+ "1210_Large": {
+  "part": "BCL322520RT-2R2M-D",
+  "document": "TDK BCL322520RT-D datasheet, recommended land pattern",
+  "page": 3,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "middle of the maker's 1.0 x 2.5 mm lands; Murata DFE322520F (p 1: 3.2 mm long, terminal 0.6 mm) also fits",
+  "pads": [
+   ["1", -1.3, 0],
+   ["2", 1.3, 0]
+  ]
+ },
+ "1210_Large_NS": {
+  "part": "BCL322520RT-2R2M-D",
+  "document": "TDK BCL322520RT-D datasheet, recommended land pattern",
+  "page": 3,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "middle of the maker's 1.0 x 2.5 mm lands; Murata DFE322520F (p 1: 3.2 mm long, terminal 0.6 mm) also fits",
+  "pads": [
+   ["1", -1.3, 0],
+   ["2", 1.3, 0]
+  ]
+ },
+ "1210_Medium": {
+  "part": "BCL322520RT-2R2M-D",
+  "document": "TDK BCL322520RT-D datasheet, recommended land pattern",
+  "page": 3,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "middle of the maker's 1.0 x 2.5 mm lands; Murata DFE322520F (p 1: 3.2 mm long, terminal 0.6 mm) also fits",
+  "pads": [
+   ["1", -1.3, 0],
+   ["2", 1.3, 0]
+  ]
+ },
+ "1210_Medium_NS": {
+  "part": "BCL322520RT-2R2M-D",
+  "document": "TDK BCL322520RT-D datasheet, recommended land pattern",
+  "page": 3,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "middle of the maker's 1.0 x 2.5 mm lands; Murata DFE322520F (p 1: 3.2 mm long, terminal 0.6 mm) also fits",
+  "pads": [
+   ["1", -1.3, 0],
+   ["2", 1.3, 0]
+  ]
+ },
+ "1210_Small": {
+  "part": "BCL322520RT-2R2M-D",
+  "document": "TDK BCL322520RT-D datasheet, recommended land pattern",
+  "page": 3,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "middle of the maker's 1.0 x 2.5 mm lands; Murata DFE322520F (p 1: 3.2 mm long, terminal 0.6 mm) also fits",
+  "pads": [
+   ["1", -1.3, 0],
+   ["2", 1.3, 0]
+  ]
+ },
+ "1210_Small_NS": {
+  "part": "BCL322520RT-2R2M-D",
+  "document": "TDK BCL322520RT-D datasheet, recommended land pattern",
+  "page": 3,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "middle of the maker's 1.0 x 2.5 mm lands; Murata DFE322520F (p 1: 3.2 mm long, terminal 0.6 mm) also fits",
+  "pads": [
+   ["1", -1.3, 0],
+   ["2", 1.3, 0]
+  ]
+ },
+ "1212_Medium": {
+  "part": "LQH3NPN4R7MMEL",
+  "document": "Murata LQH3NP datasheet, land pattern",
+  "page": 6,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "middle of the maker's 0.8 x 2.7 mm lands",
+  "pads": [
+   ["1", -1.1, 0],
+   ["2", 1.1, 0]
+  ]
+ },
+ "1212_Medium_NS": {
+  "part": "LQH3NPN4R7MMEL",
+  "document": "Murata LQH3NP datasheet, land pattern",
+  "page": 6,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "middle of the maker's 0.8 x 2.7 mm lands",
+  "pads": [
+   ["1", -1.1, 0],
+   ["2", 1.1, 0]
+  ]
+ },
+ "1212_Small": {
+  "part": "LQH3NPN4R7MMEL",
+  "document": "Murata LQH3NP datasheet, land pattern",
+  "page": 6,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "middle of the maker's 0.8 x 2.7 mm lands",
+  "pads": [
+   ["1", -1.1, 0],
+   ["2", 1.1, 0]
+  ]
+ },
+ "1212_Small_NS": {
+  "part": "LQH3NPN4R7MMEL",
+  "document": "Murata LQH3NP datasheet, land pattern",
+  "page": 6,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "middle of the maker's 0.8 x 2.7 mm lands",
+  "pads": [
+   ["1", -1.1, 0],
+   ["2", 1.1, 0]
+  ]
+ },
+ "4x4mm": {
+  "part": "SRN4018-3R3M",
+  "document": "Bourns SRN4018 datasheet REV. 10/26, recommended layout",
+  "page": 1,
+  "checked": "2026-12-28",
+  "compare": "land",
+  "pads": [
+   ["1", -1.525, 0, 1.5, 3.6],
+   ["2", 1.525, 0, 1.5, 3.6]
+  ]
+ },
+ "6x5_7mm": {
+  "part": "EXLA1V0505-4R7-R",
+  "document": "Eaton EXLA1V05 datasheet ELX1220",
+  "page": 2,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "terminals 1.1 mm wide, 2.3 mm apart; the pads are longer than Eaton's land (2.0 mm gap, 4.5 mm overall)",
+  "pads": [
+   ["1", -1.7, 0],
+   ["2", 1.7, 0]
+  ]
+ },
+ "6x6mm": {
+  "part": "VLS6045EX-101M",
+  "document": "TDK VLS6045EX datasheet, shape and dimensions",
+  "page": 4,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "note": "terminals 1.7 mm wide, 2.6 mm apart; Wuerth 74404063 (p 1: 1.55 mm wide, 2.9 mm apart) uses the same footprint",
+  "pads": [
+   ["1", -2.15, 0],
+   ["2", 2.15, 0]
+  ]
+ },
+ "SMNR6045": {
+  "part": "SMNR6045",
+  "document": "SMNR6045 datasheet, land pattern",
+  "page": 2,
+  "checked": "2026-12-28",
+  "compare": "land",
+  "pads": [
+   ["1", -2.25, 0, 1.7, 5.7],
+   ["2", 2.25, 0, 1.7, 5.7]
+  ]
+ },
+ "XAL1010": {
+  "part": "XAL1010-103MEB",
+  "document": "Coilcraft XAL1010 datasheet, document 804-4 (09/08/15), recommended land pattern",
+  "page": 4,
+  "checked": "2026-12-28",
+  "compare": "land",
+  "pads": [
+   ["1", -3.325, 0, 2.38, 9.0],
+   ["2", 3.325, 0, 2.38, 9.0]
+  ]
+ }
+}

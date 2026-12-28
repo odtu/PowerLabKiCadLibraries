@@ -1,0 +1,17 @@
+{
+ "Omron_G5RL-1A-E-HR": {
+  "part": "G5RL-1A-E-HR DC5",
+  "document": "Omron G5RL catalogue, PCB mounting holes (bottom view, mirrored here)",
+  "page": 5,
+  "checked": "2026-12-28",
+  "compare": "leads",
+  "pads": [
+   ["1", -12.5, 3.75],
+   ["3", 7.5, 3.75],
+   ["4", 12.5, 3.75],
+   ["5", 12.5, -3.75],
+   ["6", 7.5, -3.75],
+   ["8", -12.5, -3.75]
+  ]
+ }
+}

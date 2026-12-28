@@ -32,4 +32,15 @@
 	(pad "19" smd rect (at 3.5 -2.275) (size 1.9 0.4) (layers "F.Cu" "F.Mask" "F.Paste") (solder_mask_margin 0.05))
 	(pad "20" smd rect (at 3.5 -2.925) (size 1.9 0.4) (layers "F.Cu" "F.Mask" "F.Paste") (solder_mask_margin 0.05))
 	(embedded_fonts no)
+	(model "${METUPOWERLAB_3D}/Isolators/I2C/METUPowerLab_Isolators_I2C_SSOP-20_RS.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )
