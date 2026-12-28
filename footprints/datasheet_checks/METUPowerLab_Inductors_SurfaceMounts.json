@@ -130,6 +130,17 @@
    ["2", 1.1, 0]
   ]
  },
+ "4x4mm": {
+  "part": "SRN4018-3R3M",
+  "document": "Bourns SRN4018 datasheet REV. 10/26, recommended layout",
+  "page": 1,
+  "checked": "2026-12-28",
+  "compare": "land",
+  "pads": [
+   ["1", -1.525, 0, 1.5, 3.6],
+   ["2", 1.525, 0, 1.5, 3.6]
+  ]
+ },
  "6x5_7mm": {
   "part": "EXLA1V0505-4R7-R",
   "document": "Eaton EXLA1V05 datasheet ELX1220",
