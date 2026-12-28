@@ -36,4 +36,15 @@
 	(pad "" np_thru_hole circle (at -5.715 0) (size 3.25 3.25) (drill 3.25) (layers "*.Cu" "*.Mask") (solder_mask_margin 0.1))
 	(pad "" np_thru_hole circle (at 5.715 0) (size 3.25 3.25) (drill 3.25) (layers "*.Cu" "*.Mask") (solder_mask_margin 0.1))
 	(embedded_fonts no)
+	(model "${METUPOWERLAB_3D}/Connectors/EthernetConnectors/METUPowerLab_Connectors_EthernetConnectors_Wurth_7499111121A.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

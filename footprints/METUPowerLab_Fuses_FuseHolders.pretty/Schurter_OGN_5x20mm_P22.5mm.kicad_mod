@@ -12,4 +12,15 @@
 	(pad "1" thru_hole circle (at -11.25 0) (size 2.5 2.5) (drill 1.3) (layers "*.Cu" "*.Mask") (remove_unused_layers no) (solder_mask_margin 0.1))
 	(pad "2" thru_hole circle (at 11.25 0) (size 2.5 2.5) (drill 1.3) (layers "*.Cu" "*.Mask") (remove_unused_layers no) (solder_mask_margin 0.1))
 	(embedded_fonts no)
+	(model "${METUPOWERLAB_3D}/Fuses/FuseHolders/METUPowerLab_Fuses_FuseHolders_Schurter_OGN_5x20mm_P22.5mm.step"
+		(offset
+			(xyz -11.25 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

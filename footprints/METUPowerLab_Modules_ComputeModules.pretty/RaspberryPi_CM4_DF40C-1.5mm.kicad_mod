@@ -226,4 +226,15 @@
 		(polygon (pts (xy -27.5 -11.5) (xy -19.5 -11.5) (xy -19.5 3.5) (xy -27.5 3.5)))
 	)
 	(embedded_fonts no)
+	(model "${METUPOWERLAB_3D}/Modules/ComputeModules/METUPowerLab_Modules_ComputeModules_RaspberryPi_CM4_DF40C-1.5mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

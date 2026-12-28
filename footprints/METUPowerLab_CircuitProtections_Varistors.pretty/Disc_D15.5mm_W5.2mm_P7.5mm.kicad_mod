@@ -12,4 +12,15 @@
 	(pad "1" thru_hole circle (at -3.75 -0.95) (size 2 2) (drill 1.1) (layers "*.Cu" "*.Mask") (remove_unused_layers no) (solder_mask_margin 0.1))
 	(pad "2" thru_hole circle (at 3.75 0.95) (size 2 2) (drill 1.1) (layers "*.Cu" "*.Mask") (remove_unused_layers no) (solder_mask_margin 0.1))
 	(embedded_fonts no)
+	(model "${METUPOWERLAB_3D}/CircuitProtections/Varistors/METUPowerLab_CircuitProtections_Varistors_Disc_D15.5mm_W5.2mm_P7.5mm.step"
+		(offset
+			(xyz -3.75 1.15 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

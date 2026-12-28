@@ -3,7 +3,8 @@ name: Weekly library audit
 # Every Monday, checks the WHOLE library (not just a PR's changes):
 #  - standards: tools/check_library.py --all, including the pin/pad checks
 #               (symbol pins vs footprint pads, pad sizes, drills, annular rings,
-#               overlapping or too-close pads)
+#               overlapping or too-close pads) and the datasheet check: pads against
+#               the maker's drawing, from footprints/datasheet_checks.json
 #  - kicad-load: every symbol and footprint library still loads in KiCad 10
 # The results go into one GitHub issue labelled "library-audit", which is
 # updated each week (with a comment, so watchers get notified) and closed
@@ -30,6 +31,8 @@ jobs:
     outputs:
       errors: ${{ steps.check.outputs.errors }}
       warnings: ${{ steps.check.outputs.warnings }}
+      unchecked: ${{ steps.check.outputs.unchecked }}
+      datasheet: ${{ steps.check.outputs.datasheet }}
     steps:
       - uses: actions/checkout@v4
 
@@ -41,7 +44,13 @@ jobs:
           python3 tools/check_library.py --all --exit-zero --markdown standards.md | tee standards.log
           total="$(grep -E '^Total: ' standards.log | tail -1)"
           echo "errors=$(sed -E 's/^Total: ([0-9]+) error.*/\1/' <<< "$total")" >> "$GITHUB_OUTPUT"
-          echo "warnings=$(sed -E 's/.* ([0-9]+) warning.*/\1/' <<< "$total")" >> "$GITHUB_OUTPUT"
+          warnings="$(sed -E 's/.* ([0-9]+) warning.*/\1/' <<< "$total")"
+          # Footprints not yet compared with the datasheet are counted apart, so they don't hide other warnings.
+          datasheet="$(sed -nE 's/^Datasheet check: ([0-9]+ of [0-9]+) .*/\1/p' standards.log)"
+          unchecked=$(( ${datasheet##* } - ${datasheet%% *} ))
+          echo "warnings=$(( warnings - unchecked ))" >> "$GITHUB_OUTPUT"
+          echo "unchecked=$unchecked" >> "$GITHUB_OUTPUT"
+          echo "datasheet=$datasheet" >> "$GITHUB_OUTPUT"
 
       - uses: actions/upload-artifact@v4
         with:
@@ -112,6 +121,8 @@ jobs:
           GH_REPO: ${{ github.repository }}
           ERRORS: ${{ needs.standards.outputs.errors }}
           WARNINGS: ${{ needs.standards.outputs.warnings }}
+          UNCHECKED: ${{ needs.standards.outputs.unchecked }}
+          DATASHEET: ${{ needs.standards.outputs.datasheet }}
           LOAD_RESULT: ${{ needs.kicad-load.result }}
           LOAD_FAILURES: ${{ needs.kicad-load.outputs.failures }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
@@ -121,11 +132,13 @@ jobs:
           load_failures="${LOAD_FAILURES:-0}"
           ERRORS="${ERRORS:-0}"
           WARNINGS="${WARNINGS:-0}"
+          UNCHECKED="${UNCHECKED:-0}"
           {
             echo "Weekly audit of the whole library, $today ([workflow run]($RUN_URL))."
             echo
-            echo "Errors are real problems (a pin with no pad, overlapping pads, a library KiCad cannot open) and should be fixed."
-            echo "Warnings are style or sanity issues worth a look. Pad *dimensions* are not compared against the datasheet here; that needs a review with the datasheet open."
+            echo "Errors are real problems (a pin with no pad, overlapping pads, pads that don't match the maker's drawing, a library KiCad cannot open) and should be fixed."
+            echo "Warnings are style or sanity issues worth a look."
+            echo "Datasheet check: the pads of $DATASHEET footprints are compared with the maker's drawing (readings in \`footprints/datasheet_checks.json\`). The other $UNCHECKED still need someone to read their drawing; symbol pin names are not compared."
             echo
             echo "### KiCad 10 load test"
             if [ "$LOAD_RESULT" != "success" ]; then
@@ -143,8 +156,8 @@ jobs:
           gh label create library-audit --color FBCA04 \
             --description "Weekly whole-library audit results" --force > /dev/null
           issue="$(gh issue list --label library-audit --state open --limit 1 --json number --jq '.[0].number // empty')"
-          problems=$(( ERRORS + WARNINGS + load_failures ))
-          line="**$today:** $ERRORS error(s), $WARNINGS warning(s), $load_failures librar(ies) failing to load in KiCad 10. [Run]($RUN_URL)"
+          problems=$(( ERRORS + WARNINGS + UNCHECKED + load_failures ))
+          line="**$today:** $ERRORS error(s), $WARNINGS warning(s), $DATASHEET footprints compared with the datasheet, $load_failures librar(ies) failing to load in KiCad 10. [Run]($RUN_URL)"
 
           if [ "$problems" -eq 0 ]; then
             if [ -n "$issue" ]; then

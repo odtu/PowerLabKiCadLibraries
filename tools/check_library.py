@@ -17,6 +17,7 @@ are printed as GitHub Actions annotations.
 
 import argparse
 import fnmatch
+import json
 import math
 import os
 import re
@@ -86,6 +87,10 @@ RULES = OrderedDict([
     ("fp-pad-overlap", (ERROR, "Copper pads with different numbers must not overlap (that is a short); "
                                "exactly stacked identical pads are one land with two pin numbers and allowed")),
     ("fp-pad-clearance", (WARNING, "Copper pads with different numbers should be at least 0.15 mm apart (PCBWay standard)")),
+    ("fp-datasheet-mismatch", (ERROR, "Pad numbers, positions and sizes must match the maker's drawing recorded in "
+                                      "footprints/datasheet_checks.json")),
+    ("fp-datasheet-unchecked", (WARNING, "Pads not yet compared with the maker's drawing: no entry in "
+                                         "footprints/datasheet_checks.json")),
 ])
 
 ALLOWED_REFERENCES = {"R", "C", "L", "D", "Q", "U", "J", "Y", "F", "FB", "SW", "TP", "AE", "FL"}
@@ -293,6 +298,10 @@ REVIEWED = [
     ("fp-courtyard-keepout", "*/47948-0001.kicad_mod", None, "chip antenna: keepout and courtyard round the radiating area"),
     ("fp-courtyard-keepout", "*/U.FL-R-SMT-1.kicad_mod", None, "U.FL connector: no-trace area under the body from the Hirose drawing"),
     ("fp-courtyard-keepout", "*/RLC2HD.kicad_mod", None, "magnetic encoder readhead: keepout/outline from the datasheet"),
+    ("fp-courtyard-keepout", "*/RaspberryPi_CM4_*.kicad_mod", None,
+     "PCB antenna: no metal under it, 8 x 15 mm cutout from the CM4 datasheet section 3.1"),
+    ("fp-smd-pad-shape", "*/F32Q-1A7x1-11022.kicad_mod", r"custom x2",
+     "Amphenol F32Q: L-shaped anchor pads from the PCB layout in the maker's drawing"),
     ("fp-silk-width", "footprints/METUPowerLab_Graphics.pretty/*", None, "artwork, not a component outline"),
     ("fp-pad-mask-margin", "footprints/METUPowerLab_Mechanicals_Fiducials.pretty/*", None,
      "fiducials need a wide mask opening around the copper"),
@@ -312,6 +321,14 @@ REVIEWED = [
      "TI DQN0004A: pins are 0.22 mm from the exposed pad; a 0.1 mm margin would leave no mask web, 0.05 mm leaves 0.12 mm"),
     ("fp-smd-pad-shape", "*/4-X2SON(1x1mm).kicad_mod", None,
      "TI DQN0004A: diamond exposed pad and chamfered pins from the TLV755P datasheet land pattern"),
+    ("fp-datasheet-unchecked", "footprints/METUPowerLab_TestPoints_*", None, "bare copper, no maker document"),
+    ("fp-datasheet-unchecked", "footprints/METUPowerLab_NetTies_*", None, "copper only, no maker document"),
+    ("fp-datasheet-unchecked", "footprints/METUPowerLab_Jumpers_SolderJumpers.pretty/*", None,
+     "copper only, no maker document"),
+    ("fp-datasheet-unchecked", "footprints/METUPowerLab_Mechanicals_Fiducials.pretty/*", None,
+     "copper only, no maker document"),
+    ("fp-datasheet-unchecked", "footprints/METUPowerLab_Graphics.pretty/*", None, "artwork, no maker document"),
+    ("fp-datasheet-unchecked", "*/SolderPad_*.kicad_mod", None, "copper only, no maker document"),
     ("sym-body-style", "symbols/METUPowerLab_NetTies_*", None, "filled copper drawing, KiCad net-tie style"),
     ("sym-body-style", "symbols/METUPowerLab_Jumpers_SolderJumpers.kicad_sym", None,
      "filled pad drawing, KiCad solder-jumper style"),
@@ -984,6 +1001,196 @@ def _covers_gap(zone, a, b):
     return min(xs) - EPS <= cx <= max(xs) + EPS and min(ys) - EPS <= cy <= max(ys) + EPS
 
 
+# --------------------------------------------------------------------------
+# Comparison with the maker's drawing (footprints/datasheet_checks.json)
+#
+# Every entry holds pad positions a person or agent READ FROM THE MAKER'S DOCUMENT
+# (never copied from the footprint), with the document and page. The checker then
+# compares the footprint with them, so a pad number in the wrong corner is an error
+# even though the file itself is consistent.
+# --------------------------------------------------------------------------
+
+DATASHEET_CHECKS = os.path.join(FOOTPRINTS_DIR, "datasheet_checks.json")
+DATASHEET_TOLERANCE = 0.1  # mm, pad centre and pad size ("land" entries)
+DATASHEET_FIELDS = ("part", "document", "page", "checked", "compare", "pads")
+_datasheet_checks = None
+
+
+def datasheet_checks(rep=None):
+    """{'Library/Footprint': entry}. A broken file is reported once, when rep is given."""
+    global _datasheet_checks
+    if _datasheet_checks is None:
+        _datasheet_checks = {}
+        if os.path.isfile(DATASHEET_CHECKS):
+            try:
+                with open(DATASHEET_CHECKS, encoding="utf-8") as fh:
+                    _datasheet_checks = json.load(fh)["footprints"]
+            except (ValueError, KeyError, TypeError) as exc:
+                if rep is not None:
+                    rep.add("parse", rel(DATASHEET_CHECKS), 1, "not a valid datasheet check list: %s" % exc)
+    return _datasheet_checks
+
+
+def _entry_problem(entry):
+    """What is wrong with a list entry, or None."""
+    if not isinstance(entry, dict):
+        return "the entry is not an object"
+    missing = [k for k in DATASHEET_FIELDS if not entry.get(k)]
+    if missing:
+        return "the entry has no %s" % ", ".join(missing)
+    if entry["compare"] not in ("land", "leads"):
+        return "'compare' must be 'land' (the maker's land pattern) or 'leads' (lead positions from the package drawing)"
+    if "tolerance" in entry and not entry.get("note"):
+        return "a different 'tolerance' needs a 'note' with the reason"
+    want = 5 if entry["compare"] == "land" else 3
+    for p in entry["pads"]:
+        if (not isinstance(p, list) or len(p) != want or not isinstance(p[0], str)
+                or not all(isinstance(v, (int, float)) for v in p[1:])):
+            return "pad %r must be %s" % (p, '["number", x, y, width, height]' if want == 5 else '["number", x, y]')
+    return None
+
+
+def _turn(x, y, quarter, mirror=False):
+    if mirror:
+        x = -x
+    for _ in range(quarter):
+        x, y = y, -x
+    return x, y
+
+
+def _centroid(items):
+    """Mean of the mean position per pad number, so split pads and thermal vias count once."""
+    groups = defaultdict(list)
+    for number, x, y in items:
+        groups[number].append((x, y))
+    means = [(sum(p[0] for p in g) / len(g), sum(p[1] for p in g) / len(g)) for g in groups.values()]
+    return sum(m[0] for m in means) / len(means), sum(m[1] for m in means) / len(means)
+
+
+def _pad_extent(pad):
+    """(x0, y0, x1, y1) including custom-pad primitives, or None for odd angles."""
+    box = pad.bbox()
+    if box is None or pad.shape != "custom":
+        return box
+    pts = [numbers(xy) for xy in walk(pad.node, "xy")]
+    pts = [_turn(p[0], p[1], int(round(pad.rot / 90.0)) % 4) for p in pts if len(p) >= 2]
+    xs = [box[0], box[2]] + [pad.at[0] + p[0] for p in pts]
+    ys = [box[1], box[3]] + [pad.at[1] + p[1] for p in pts]
+    return min(xs), min(ys), max(xs), max(ys)
+
+
+def _compare_pads(pads, entry, quarter, shifted, mirror=False):
+    """Differences between the footprint and the entry, for one orientation of the drawing."""
+    land = entry["compare"] == "land"
+    tol = entry.get("tolerance", DATASHEET_TOLERANCE)
+    want = []
+    for p in entry["pads"]:
+        x, y = _turn(p[1], p[2], quarter, mirror)
+        w, h = (p[3], p[4]) if land else (0, 0)
+        want.append((p[0], x, y) + ((h, w) if quarter % 2 else (w, h)))
+    have = []
+    for p in pads:
+        box = _pad_extent(p)
+        if box is None:
+            return ["pad %s has an angle the check can't compare" % p.label()]
+        have.append((p.number, (box[0] + box[2]) / 2, (box[1] + box[3]) / 2, box[2] - box[0], box[3] - box[1]))
+    if shifted:
+        a, b = _centroid([h[:3] for h in have]), _centroid([w[:3] for w in want])
+        want = [(n, x + a[0] - b[0], y + a[1] - b[1], w, h) for n, x, y, w, h in want]
+    out = []
+    for n, x, y, w, h in want:
+        same = [q for q in have if q[0] == n]
+        if not same:
+            out.append("pad '%s' is missing" % n)
+            continue
+        # Nearest pad; where several sit on the same spot (thermal pad and its vias), the best size.
+        q = min(same, key=lambda q: (round(math.hypot(q[1] - x, q[2] - y), 3), abs(q[3] - w) + abs(q[4] - h)))
+        if land:
+            if max(abs(q[1] - x), abs(q[2] - y)) > tol + EPS:
+                out.append("pad '%s' is at (%.3g, %.3g), the drawing puts it at (%.3g, %.3g)" % (n, q[1], q[2], x, y))
+            elif max(abs(q[3] - w), abs(q[4] - h)) > tol + EPS:
+                out.append("pad '%s' is %.3g x %.3g mm, the drawing says %.3g x %.3g" % (n, q[3], q[4], w, h))
+        elif not any(abs(q[1] - x) <= q[3] / 2 + EPS and abs(q[2] - y) <= q[4] / 2 + EPS for q in same):
+            out.append("lead '%s' at (%.3g, %.3g) is not on its pad (nearest is at (%.3g, %.3g))" % (n, x, y, q[1], q[2]))
+    # Pads the drawing doesn't have there (a second pad '2' in a wrong corner). Thermal vias and
+    # paste windows inside an expected pad are fine.
+    for n, x, y, w, h in have:
+        same = [q for q in want if q[0] == n]
+        if not same:
+            out.append("pad '%s' is not in the drawing" % n)
+        elif land and not any(abs(q[1] - x) <= max(q[3] / 2, tol) + EPS and abs(q[2] - y) <= max(q[4] / 2, tol) + EPS
+                              for q in same):
+            out.append("pad '%s' at (%.3g, %.3g) is not in the drawing" % (n, x, y))
+    if not land:
+        # A pad is fine if a lead stands on it, or if it touches a fine pad of the same number
+        # (split pads, thermal vias): it is then the same piece of copper.
+        ok = [any(q[0] == h[0] and abs(q[1] - h[1]) <= h[3] / 2 + EPS and abs(q[2] - h[2]) <= h[4] / 2 + EPS
+                  for q in want) for h in have]
+        grew = True
+        while grew:
+            grew = False
+            for i, a in enumerate(have):
+                if not ok[i] and any(ok[j] and a[0] == b[0] and abs(a[1] - b[1]) <= (a[3] + b[3]) / 2 + EPS
+                                     and abs(a[2] - b[2]) <= (a[4] + b[4]) / 2 + EPS for j, b in enumerate(have)):
+                    ok[i] = grew = True
+        for h, good in zip(have, ok):
+            if not good and any(q[0] == h[0] for q in want):
+                out.append("pad '%s' at (%.3g, %.3g) has no lead on it in the drawing" % h[:3])
+    return out
+
+
+def _fit_distance(pads, entry, quarter, shifted, mirror=False):
+    """Mean distance in mm from the drawing's leads to the nearest pad with the same number."""
+    want = [(p[0],) + tuple(_turn(p[1], p[2], quarter, mirror)) for p in entry["pads"]]
+    have = []
+    for p in pads:
+        box = _pad_extent(p)
+        have.append((p.number, (box[0] + box[2]) / 2, (box[1] + box[3]) / 2))
+    if shifted:
+        a, b = _centroid(have), _centroid(want)
+        want = [(n, x + a[0] - b[0], y + a[1] - b[1]) for n, x, y in want]
+    return sum(min(math.hypot(q[1] - x, q[2] - y) for q in have if q[0] == n) for n, x, y in want) / len(want)
+
+
+def check_against_datasheet(root, pads, key, rp, rep):
+    entry = datasheet_checks(rep).get(key)
+    if entry is None:
+        rep.add("fp-datasheet-unchecked", rp, root.line, "pads not yet compared with the maker's drawing; read the "
+                "positions from the datasheet and add them to footprints/datasheet_checks.json (DesignRules.md)")
+        return
+    problem = _entry_problem(entry)
+    if problem:
+        rep.add("fp-datasheet-mismatch", rp, root.line, "datasheet_checks.json: %s" % problem)
+        return
+    copper = [p for p in pads if p.number and p.at is not None and len(p.size) >= 2 and _copper_sides(p)]
+    if not copper:
+        rep.add("fp-datasheet-mismatch", rp, root.line, "the footprint has no numbered copper pads")
+        return
+    # The drawing may be turned or have another origin; it may never be mirrored. On a nearly square part
+    # with big pads a mirrored footprint also "fits" once the drawing is turned by 90 degrees (a crystal with
+    # its two pairs of pads swapped), so when the mirrored drawing fits closer, that is an error too.
+    best, close, mirrored = None, None, None
+    for quarter in range(4):
+        for shifted in (False, True):
+            diff = _compare_pads(copper, entry, quarter, shifted)
+            if not diff:
+                off = _fit_distance(copper, entry, quarter, shifted)
+                close = off if close is None else min(close, off)
+            if best is None or len(diff) < len(best):
+                best = diff
+            if not _compare_pads(copper, entry, quarter, shifted, True):
+                off = _fit_distance(copper, entry, quarter, shifted, True)
+                mirrored = off if mirrored is None else min(mirrored, off)
+    if close is not None:
+        if mirrored is None or mirrored > close - 0.02:
+            return
+        best = ["turned to fit, its leads are %.2f mm off the pad centres, mirrored only %.2f mm" % (close, mirrored)]
+    rep.add("fp-datasheet-mismatch", rp, root.line, "%s%s [%s, p. %s]" % (
+        "the footprint is a MIRROR image of the drawing (bottom view read as top view, or pads swapped?): " if mirrored is not None else "",
+        "; ".join(best[:4]) + ("; ... (%d differences)" % len(best) if len(best) > 4 else ""),
+        entry["document"], entry["page"]))
+
+
 _checked_pretty = set()
 
 
@@ -1240,6 +1447,25 @@ def check_footprint_file(path, rep):
                        "missing" if thick is None else "%g" % thick, want_t))
 
 
+    check_against_datasheet(root, pads, "%s/%s" % (parent[:-len(".pretty")], stem), rp, rep)
+
+
+def check_datasheet_list(rep):
+    """Every entry of the list must belong to a footprint that exists."""
+    for key in sorted(datasheet_checks(rep)):
+        lib, _, name = key.partition("/")
+        if not os.path.isfile(os.path.join(FOOTPRINTS_DIR, lib + ".pretty", name + ".kicad_mod")):
+            rep.add("fp-datasheet-mismatch", rel(DATASHEET_CHECKS), 1, "'%s' has no footprint; rename or remove the "
+                    "entry" % key)
+
+
+def datasheet_coverage(rep, n_fp):
+    """(footprints compared with a drawing, footprints that need it)"""
+    skip = sum(1 for f in rep.reviewed if f.rule == "fp-datasheet-unchecked")
+    todo = sum(1 for f in rep.findings if f.rule == "fp-datasheet-unchecked")
+    return n_fp - skip - todo, n_fp - skip
+
+
 def check_pretty_dir(path, rep):
     key = os.path.abspath(path)
     if key not in _checked_pretty:
@@ -1277,6 +1503,14 @@ def changed_targets(base):
             syms.append(full)
         elif n.endswith(".kicad_mod") and os.path.isfile(full):
             mods.append(full)
+        elif os.path.abspath(full) == os.path.abspath(DATASHEET_CHECKS):
+            # The list changed: compare every footprint in it again.
+            for key in datasheet_checks():
+                lib, _, name = key.partition("/")
+                f = os.path.join(FOOTPRINTS_DIR, lib + ".pretty", name + ".kicad_mod")
+                if os.path.isfile(f):
+                    mods.append(f)
+    mods = list(OrderedDict.fromkeys(os.path.normpath(m) for m in mods))
     return sorted(syms), pretties, sorted(mods)
 
 
@@ -1372,6 +1606,9 @@ def main(argv=None):
         check_footprint_file(m, rep)
         n_fp += 1
 
+    if args.all or args.changed:
+        check_datasheet_list(rep)
+
     report(rep, args, len(syms), n_symbols, n_fp)
     if args.markdown:
         write_markdown(rep, args.markdown, len(syms), n_symbols, n_fp)
@@ -1404,6 +1641,9 @@ def report(rep, args, n_sym_files, n_symbols, n_fp):
         if rid in per_rule:
             c = per_rule[rid]
             lines.append("  %-26s %4d error(s) %4d warning(s)" % (rid, c[ERROR], c[WARNING]))
+    if n_fp:
+        lines.append("Datasheet check: %d of %d footprint(s) compared with the maker's drawing"
+                     % datasheet_coverage(rep, n_fp))
     lines.append("Total: %d error(s), %d warning(s)" % (n_err, n_warn))
     if rep.reviewed:
         lines.append("(%d reviewed exception(s) not counted; see REVIEWED in tools/check_library.py)"
@@ -1442,7 +1682,9 @@ def write_markdown(rep, path, n_sym_files, n_symbols, n_fp):
     for f in rep.findings:
         per_rule[f.rule][f.severity] += 1
     md = ["Checked %d symbol libraries (%d symbols) and %d footprints: **%d error(s)**, %d warning(s)."
-          % (n_sym_files, n_symbols, n_fp, n_err, n_warn), ""]
+          % (n_sym_files, n_symbols, n_fp, n_err, n_warn), "",
+          "**%d of %d** footprints have been compared with the maker's drawing (`footprints/datasheet_checks.json`)."
+          % datasheet_coverage(rep, n_fp), ""]
     if rep.reviewed:
         md += ["%d reviewed exception(s) are not counted (`REVIEWED` in `tools/check_library.py`)."
                % len(rep.reviewed), ""]
@@ -1453,8 +1695,10 @@ def write_markdown(rep, path, n_sym_files, n_symbols, n_fp):
                 md.append("| `%s` | %d | %d | %s |" % (rid, per_rule[rid][ERROR], per_rule[rid][WARNING], desc))
         md.append("")
     by_file = OrderedDict()
+    unchecked = [f for f in rep.findings if f.rule == "fp-datasheet-unchecked"]
     for f in sorted(rep.findings, key=lambda f: (f.severity != ERROR, f.path, f.line, f.rule)):
-        by_file.setdefault(f.path, []).append(f)
+        if f.rule != "fp-datasheet-unchecked":  # listed once, in short, below
+            by_file.setdefault(f.path, []).append(f)
     body = []
     for fpath, items in by_file.items():
         body.append("")
@@ -1473,8 +1717,14 @@ def write_markdown(rep, path, n_sym_files, n_symbols, n_fp):
         shown.append(line)
         used += len(line) + 1
     if by_file:
-        text += "\n<details><summary>All findings (%d)</summary>\n%s\n\n</details>\n" % (len(rep.findings),
-                                                                                         "\n".join(shown))
+        text += "\n<details><summary>All findings (%d)</summary>\n%s\n\n</details>\n" % (len(rep.findings) - len(unchecked), "\n".join(shown))
+    if unchecked:
+        names = ["- `%s`" % f.path[len("footprints/"):].replace(".pretty/", "/").replace(".kicad_mod", "")
+                 for f in sorted(unchecked, key=lambda f: f.path)]
+        block = "\n<details><summary>Not yet compared with the maker's drawing (%d)</summary>\n\n%s\n\n</details>\n" % (
+            len(names), "\n".join(names))
+        if len(text) + len(block) <= MARKDOWN_LIMIT:
+            text += block
     with open(path, "w", encoding="utf-8") as fh:
         fh.write(text)
 

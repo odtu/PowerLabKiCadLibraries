@@ -41,4 +41,15 @@
 		(options (clearance outline) (anchor circle))
 		(primitives (gr_poly (pts (xy -1.05 -0.975) (xy -1.05 0.975) (xy 0.25 0.975) (xy 0.25 0.625) (xy 1.05 0.625) (xy 1.05 -0.975)) (width 0) (fill yes))))
 	(embedded_fonts no)
+	(model "${METUPOWERLAB_3D}/Connectors/FPCConnectors/METUPowerLab_Connectors_FPCConnectors_F32Q-1A7x1-11022.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

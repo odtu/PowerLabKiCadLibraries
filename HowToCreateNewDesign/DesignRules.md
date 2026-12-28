@@ -79,6 +79,35 @@ These are the geometric conventions found consistently across the existing libra
 - **THT/mechanical pad shapes**: `circle`/`thru_hole` for plated THT signal pads, `np_thru_hole` for non-plated mechanical mounting holes only — never use `np_thru_hole` for something that carries a signal.
 - **Grid**: every pin's electrical connection point (the schematic symbol's `(at X Y ...)`, not the pin `length`) must land on the 1.27 mm (50 mil) grid, so wires snap to it cleanly. This is already true across the whole symbol library — keep it that way; pin `length` itself can vary freely to fit the body outline.
 
+### Datasheet check
+
+`footprints/datasheet_checks.json` holds the pad positions **read from the maker's drawing**. `tools/check_library.py` compares every listed footprint with them, on each pull request and in the weekly audit:
+
+- a pad in the wrong place, with the wrong number, missing, or mirrored is an **ERROR** (`fp-datasheet-mismatch`);
+- a footprint with no entry gets a **warning** (`fp-datasheet-unchecked`): nobody has compared it with its datasheet yet.
+
+Add an entry with every new footprint:
+
+```json
+"METUPowerLab_Lib_Name/FootprintName": {
+ "part": "ABM8-24.000MHZ-D2-T",
+ "document": "Abracon ABM8 datasheet 07-29-20, recommended land pattern",
+ "page": 2,
+ "checked": "2026-12-28",
+ "compare": "land",
+ "pads": [["1", -1.15, 0.875, 1.3, 1.05], ["2", 1.15, 0.875, 1.3, 1.05]]
+}
+```
+
+- **Read the numbers from the drawing, never from the footprint.** An entry copied from the footprint always passes and hides the error it should find.
+- Top view, in mm, x to the right and **y down** (as in KiCad). If the drawing is a bottom view, mirror it first and say so in `document`. The origin and rotation are free.
+- `"compare": "land"`: the maker gives a land pattern. Each pad is `[number, x, y, width, height]` and must match within 0.1 mm.
+- `"compare": "leads"`: there is only a package drawing, or our pads differ in size on purpose. Each entry is `[number, x, y]`, the middle of the lead's foot (or of the pad in the maker's land pattern), and must lie on the pad with that number.
+- `note` (optional) explains anything unusual, such as two terminals sharing a number. `tolerance` (optional, mm) needs a `note`.
+- If the check reports a difference, open the drawing again. Fix the footprint if it is wrong; fix the entry only if you misread the drawing.
+
+The check does not compare symbol pin names: read those against the pin table yourself. On a part whose pads look the same turned around (a two-pad diode, a single row of pins) it also can't tell which end is pin 1: check the polarity mark on the silkscreen.
+
 ### Thermal / high-current pads (shield, ground, VIN, and other big pads)
 
 Any pad whose job is primarily heat spreading or carrying high current — a shield/exposed pad, a ground or thermal tab (e.g. `SL`/`PGND`/`AGND` on a power stage), a `VIN`/`VOUT`/drain/source pad on a switching part, or any SMD pad noticeably larger than a standard signal lead — gets extra copper and thermal vias underneath it, not just a single `F.Cu` pad:

@@ -22,4 +22,15 @@
 	(pad "9" smd rect (at 2.2 -0.5) (size 1.4 0.3) (layers "F.Cu" "F.Mask" "F.Paste") (solder_mask_margin 0.05))
 	(pad "10" smd rect (at 2.2 -1) (size 1.4 0.3) (layers "F.Cu" "F.Mask" "F.Paste") (solder_mask_margin 0.05))
 	(embedded_fonts no)
+	(model "${METUPOWERLAB_3D}/Interfaces/USBSwitches/METUPowerLab_Interfaces_USBSwitches_MSOP-10_846AP.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

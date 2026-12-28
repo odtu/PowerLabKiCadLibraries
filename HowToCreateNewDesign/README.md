@@ -6,7 +6,7 @@ A pull request from someone with write access to this repository is **merged aut
 
 - To keep a pull request open for review, add the **`hold`** label (or open it as a draft). Remove the label to let it merge.
 - A pull request whose files are already identical on `main` (a duplicate) is closed automatically.
-- The checks can't confirm that pinouts, pad sizes or ratings match the datasheet. **That stays your responsibility** before you share.
+- Pads are compared with the datasheet only for footprints listed in `footprints/datasheet_checks.json` ([how to add yours](DesignRules.md#datasheet-check)). The checks can't confirm symbol pin names or ratings. **Those stay your responsibility** before you share.
 
 ### Automatic checks on pull requests
 
