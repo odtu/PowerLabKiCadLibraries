@@ -12,225 +12,225 @@
   ]
  },
  "0603_Large": {
-  "part": "GCM188 series",
-  "document": "Murata GCM188 datasheet, dimensions",
-  "page": 2,
+  "part": "0603 chip",
+  "document": "Yageo RC_L series datasheet (chip resistor dimensions, same EIA case size)",
+  "page": 4,
   "checked": "2026-12-28",
   "compare": "leads",
   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
   "pads": [
-   ["1", -0.625, 0],
-   ["2", 0.625, 0]
+   ["1", -0.675, 0],
+   ["2", 0.675, 0]
   ]
  },
  "0603_Large_NS": {
-  "part": "GCM188 series",
-  "document": "Murata GCM188 datasheet, dimensions",
-  "page": 2,
+  "part": "0603 chip",
+  "document": "Yageo RC_L series datasheet (chip resistor dimensions, same EIA case size)",
+  "page": 4,
   "checked": "2026-12-28",
   "compare": "leads",
   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
   "pads": [
-   ["1", -0.625, 0],
-   ["2", 0.625, 0]
+   ["1", -0.675, 0],
+   ["2", 0.675, 0]
   ]
  },
  "0603_Medium": {
-  "part": "GCM188 series",
-  "document": "Murata GCM188 datasheet, dimensions",
-  "page": 2,
+  "part": "0603 chip",
+  "document": "Yageo RC_L series datasheet (chip resistor dimensions, same EIA case size)",
+  "page": 4,
   "checked": "2026-12-28",
   "compare": "leads",
   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
   "pads": [
-   ["1", -0.625, 0],
-   ["2", 0.625, 0]
+   ["1", -0.675, 0],
+   ["2", 0.675, 0]
   ]
  },
  "0603_Medium_NS": {
-  "part": "GCM188 series",
-  "document": "Murata GCM188 datasheet, dimensions",
-  "page": 2,
+  "part": "0603 chip",
+  "document": "Yageo RC_L series datasheet (chip resistor dimensions, same EIA case size)",
+  "page": 4,
   "checked": "2026-12-28",
   "compare": "leads",
   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
   "pads": [
-   ["1", -0.625, 0],
-   ["2", 0.625, 0]
+   ["1", -0.675, 0],
+   ["2", 0.675, 0]
   ]
  },
  "0603_Small": {
-  "part": "GCM188 series",
-  "document": "Murata GCM188 datasheet, dimensions",
-  "page": 2,
+  "part": "0603 chip",
+  "document": "Yageo RC_L series datasheet (chip resistor dimensions, same EIA case size)",
+  "page": 4,
   "checked": "2026-12-28",
   "compare": "leads",
   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
   "pads": [
-   ["1", -0.625, 0],
-   ["2", 0.625, 0]
+   ["1", -0.675, 0],
+   ["2", 0.675, 0]
   ]
  },
  "0603_Small_NS": {
-  "part": "GCM188 series",
-  "document": "Murata GCM188 datasheet, dimensions",
-  "page": 2,
+  "part": "0603 chip",
+  "document": "Yageo RC_L series datasheet (chip resistor dimensions, same EIA case size)",
+  "page": 4,
   "checked": "2026-12-28",
   "compare": "leads",
   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
   "pads": [
-   ["1", -0.625, 0],
-   ["2", 0.625, 0]
+   ["1", -0.675, 0],
+   ["2", 0.675, 0]
   ]
  },
  "0805_Large": {
   "part": "0805 chip",
-  "document": "KEMET C0G (NP0) datasheet, land table density level B",
-  "page": 12,
+  "document": "Yageo RC_L series datasheet (chip resistor dimensions, same EIA case size)",
+  "page": 4,
   "checked": "2026-12-28",
   "compare": "leads",
   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
   "pads": [
-   ["1", -0.8, 0],
-   ["2", 0.8, 0]
+   ["1", -0.825, 0],
+   ["2", 0.825, 0]
   ]
  },
  "0805_Large_NS": {
   "part": "0805 chip",
-  "document": "KEMET C0G (NP0) datasheet, land table density level B",
-  "page": 12,
+  "document": "Yageo RC_L series datasheet (chip resistor dimensions, same EIA case size)",
+  "page": 4,
   "checked": "2026-12-28",
   "compare": "leads",
   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
   "pads": [
-   ["1", -0.8, 0],
-   ["2", 0.8, 0]
+   ["1", -0.825, 0],
+   ["2", 0.825, 0]
   ]
  },
  "0805_Medium": {
   "part": "0805 chip",
-  "document": "KEMET C0G (NP0) datasheet, land table density level B",
-  "page": 12,
+  "document": "Yageo RC_L series datasheet (chip resistor dimensions, same EIA case size)",
+  "page": 4,
   "checked": "2026-12-28",
   "compare": "leads",
   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
   "pads": [
-   ["1", -0.8, 0],
-   ["2", 0.8, 0]
+   ["1", -0.825, 0],
+   ["2", 0.825, 0]
   ]
  },
  "0805_Medium_NS": {
   "part": "0805 chip",
-  "document": "KEMET C0G (NP0) datasheet, land table density level B",
-  "page": 12,
+  "document": "Yageo RC_L series datasheet (chip resistor dimensions, same EIA case size)",
+  "page": 4,
   "checked": "2026-12-28",
   "compare": "leads",
   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
   "pads": [
-   ["1", -0.8, 0],
-   ["2", 0.8, 0]
+   ["1", -0.825, 0],
+   ["2", 0.825, 0]
   ]
  },
  "0805_Small": {
   "part": "0805 chip",
-  "document": "KEMET C0G (NP0) datasheet, land table density level B",
-  "page": 12,
+  "document": "Yageo RC_L series datasheet (chip resistor dimensions, same EIA case size)",
+  "page": 4,
   "checked": "2026-12-28",
   "compare": "leads",
   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
   "pads": [
-   ["1", -0.8, 0],
-   ["2", 0.8, 0]
+   ["1", -0.825, 0],
+   ["2", 0.825, 0]
   ]
  },
  "0805_Small_NS": {
   "part": "0805 chip",
-  "document": "KEMET C0G (NP0) datasheet, land table density level B",
-  "page": 12,
+  "document": "Yageo RC_L series datasheet (chip resistor dimensions, same EIA case size)",
+  "page": 4,
   "checked": "2026-12-28",
   "compare": "leads",
   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
   "pads": [
-   ["1", -0.8, 0],
-   ["2", 0.8, 0]
+   ["1", -0.825, 0],
+   ["2", 0.825, 0]
   ]
  },
  "1206_Large": {
   "part": "1206 chip",
-  "document": "KEMET C0G (NP0) datasheet, land table density level B",
-  "page": 12,
+  "document": "Yageo RC_L series datasheet (chip resistor dimensions, same EIA case size)",
+  "page": 4,
   "checked": "2026-12-28",
   "compare": "leads",
   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
   "pads": [
-   ["1", -1.33, 0],
-   ["2", 1.33, 0]
+   ["1", -1.325, 0],
+   ["2", 1.325, 0]
   ]
  },
  "1206_Large_NS": {
   "part": "1206 chip",
-  "document": "KEMET C0G (NP0) datasheet, land table density level B",
-  "page": 12,
+  "document": "Yageo RC_L series datasheet (chip resistor dimensions, same EIA case size)",
+  "page": 4,
   "checked": "2026-12-28",
   "compare": "leads",
   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
   "pads": [
-   ["1", -1.33, 0],
-   ["2", 1.33, 0]
+   ["1", -1.325, 0],
+   ["2", 1.325, 0]
   ]
  },
  "1206_Medium": {
   "part": "1206 chip",
-  "document": "KEMET C0G (NP0) datasheet, land table density level B",
-  "page": 12,
+  "document": "Yageo RC_L series datasheet (chip resistor dimensions, same EIA case size)",
+  "page": 4,
   "checked": "2026-12-28",
   "compare": "leads",
   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
   "pads": [
-   ["1", -1.33, 0],
-   ["2", 1.33, 0]
+   ["1", -1.325, 0],
+   ["2", 1.325, 0]
   ]
  },
  "1206_Medium_NS": {
   "part": "1206 chip",
-  "document": "KEMET C0G (NP0) datasheet, land table density level B",
-  "page": 12,
+  "document": "Yageo RC_L series datasheet (chip resistor dimensions, same EIA case size)",
+  "page": 4,
   "checked": "2026-12-28",
   "compare": "leads",
   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
   "pads": [
-   ["1", -1.33, 0],
-   ["2", 1.33, 0]
+   ["1", -1.325, 0],
+   ["2", 1.325, 0]
   ]
  },
  "1206_Small": {
   "part": "1206 chip",
-  "document": "KEMET C0G (NP0) datasheet, land table density level B",
-  "page": 12,
+  "document": "Yageo RC_L series datasheet (chip resistor dimensions, same EIA case size)",
+  "page": 4,
   "checked": "2026-12-28",
   "compare": "leads",
   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
   "pads": [
-   ["1", -1.33, 0],
-   ["2", 1.33, 0]
+   ["1", -1.325, 0],
+   ["2", 1.325, 0]
   ]
  },
  "1206_Small_NS": {
   "part": "1206 chip",
-  "document": "KEMET C0G (NP0) datasheet, land table density level B",
-  "page": 12,
+  "document": "Yageo RC_L series datasheet (chip resistor dimensions, same EIA case size)",
+  "page": 4,
   "checked": "2026-12-28",
   "compare": "leads",
   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
   "pads": [
-   ["1", -1.33, 0],
-   ["2", 1.33, 0]
+   ["1", -1.325, 0],
+   ["2", 1.325, 0]
   ]
  },
  "1210_Large": {
   "part": "1210 chip",
-  "document": "KEMET C0G (NP0) datasheet, land table density level B",
-  "page": 12,
+  "document": "Yageo RC_L series datasheet (chip resistor dimensions, same EIA case size)",
+  "page": 4,
   "checked": "2026-12-28",
   "compare": "leads",
   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
@@ -241,8 +241,8 @@
  },
  "1210_Large_NS": {
   "part": "1210 chip",
-  "document": "KEMET C0G (NP0) datasheet, land table density level B",
-  "page": 12,
+  "document": "Yageo RC_L series datasheet (chip resistor dimensions, same EIA case size)",
+  "page": 4,
   "checked": "2026-12-28",
   "compare": "leads",
   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
@@ -253,8 +253,8 @@
  },
  "1210_Medium": {
   "part": "1210 chip",
-  "document": "KEMET C0G (NP0) datasheet, land table density level B",
-  "page": 12,
+  "document": "Yageo RC_L series datasheet (chip resistor dimensions, same EIA case size)",
+  "page": 4,
   "checked": "2026-12-28",
   "compare": "leads",
   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
@@ -265,8 +265,8 @@
  },
  "1210_Medium_NS": {
   "part": "1210 chip",
-  "document": "KEMET C0G (NP0) datasheet, land table density level B",
-  "page": 12,
+  "document": "Yageo RC_L series datasheet (chip resistor dimensions, same EIA case size)",
+  "page": 4,
   "checked": "2026-12-28",
   "compare": "leads",
   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
@@ -277,8 +277,8 @@
  },
  "1210_Small": {
   "part": "1210 chip",
-  "document": "KEMET C0G (NP0) datasheet, land table density level B",
-  "page": 12,
+  "document": "Yageo RC_L series datasheet (chip resistor dimensions, same EIA case size)",
+  "page": 4,
   "checked": "2026-12-28",
   "compare": "leads",
   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
@@ -289,8 +289,8 @@
  },
  "1210_Small_NS": {
   "part": "1210 chip",
-  "document": "KEMET C0G (NP0) datasheet, land table density level B",
-  "page": 12,
+  "document": "Yageo RC_L series datasheet (chip resistor dimensions, same EIA case size)",
+  "page": 4,
   "checked": "2026-12-28",
   "compare": "leads",
   "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
@@ -300,12 +300,12 @@
   ]
  },
  "2220": {
-  "part": "C5750 series",
-  "document": "KEMET C0G (NP0) datasheet, land table density level B",
+  "part": "C5750X7S2A226M280KB",
+  "document": "KEMET C0G (NP0) datasheet, land pattern table (same EIA case size)",
   "page": 12,
   "checked": "2026-12-28",
   "compare": "leads",
-  "note": "EIA case size: any chip capacitor of this size fits; terminal centre from length and terminal width",
+  "note": "EIA case size 2220: middle of the lands",
   "pads": [
    ["1", -2.65, 0],
    ["2", 2.65, 0]
