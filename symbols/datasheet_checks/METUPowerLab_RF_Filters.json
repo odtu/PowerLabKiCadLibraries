@@ -1,0 +1,14 @@
+{
+ "2450FM07D0034001T": {
+  "part": "2450FM07D0034001T",
+  "document": "Johanson 2450FM07D0034 datasheet Ver. 1.2, terminal configuration",
+  "page": 1,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "IN",
+   "2": "GND",
+   "3": "OUT",
+   "4": "GND"
+  }
+ }
+}

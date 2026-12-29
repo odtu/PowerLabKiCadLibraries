@@ -1,0 +1,66 @@
+{
+ "INA240A4DR": {
+  "part": "INA240A4DR",
+  "document": "TI INA240 datasheet SBOS662C, Table 6-1, D (SOIC) column",
+  "page": 3,
+  "checked": "2026-12-28",
+  "note": "pin 4 is NC, TI: reserved, connect to ground or leave floating; the symbol calls it GND",
+  "pins": {
+   "1": "IN-",
+   "2": "GND",
+   "3": "REF2",
+   "4": "NC",
+   "5": "OUT",
+   "6": "VS",
+   "7": "REF1",
+   "8": "IN+"
+  },
+  "names": {
+   "-": "IN-",
+   "+": "IN+",
+   "V+": "VS",
+   "4:GND": "NC"
+  },
+  "graphic": ["5"]
+ },
+ "INA240A1DR": {
+  "part": "INA240A1DR",
+  "document": "TI INA240 datasheet SBOS662C, Table 6-1, D (SOIC) column",
+  "page": 3,
+  "checked": "2026-12-28",
+  "note": "pin 4 is NC, TI: reserved, connect to ground or leave floating; the symbol calls it GND",
+  "pins": {
+   "1": "IN-",
+   "2": "GND",
+   "3": "REF2",
+   "4": "NC",
+   "5": "OUT",
+   "6": "VS",
+   "7": "REF1",
+   "8": "IN+"
+  },
+  "names": {
+   "-": "IN-",
+   "+": "IN+",
+   "V+": "VS",
+   "4:GND": "NC"
+  },
+  "graphic": ["5"]
+ },
+ "INA241A2QDGKRQ1": {
+  "part": "INA241A2QDGKRQ1",
+  "document": "TI INA241A-Q1 datasheet SBOSA31D, Table 5-1",
+  "page": "2, 3",
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "IN-",
+   "2": "GND",
+   "3": "REF2",
+   "4": "NC",
+   "5": "OUT",
+   "6": "VS",
+   "7": "REF1",
+   "8": "IN+"
+  }
+ }
+}

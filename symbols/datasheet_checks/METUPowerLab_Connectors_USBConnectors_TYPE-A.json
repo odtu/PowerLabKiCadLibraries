@@ -1,0 +1,19 @@
+{
+ "614004190021": {
+  "part": "614004190021",
+  "document": "Wuerth 614004190021 drawing (contact positions); contact names from the USB 2.0 standard",
+  "page": 1,
+  "checked": "2026-12-28",
+  "note": "Wuerth names no signals in the drawing; the USB 2.0 standard fixes them for a Standard-A receptacle",
+  "pins": {
+   "1": "VBUS",
+   "2": "D-",
+   "3": "D+",
+   "4": "GND",
+   "5": "Shell"
+  },
+  "names": {
+   "Shield": "Shell"
+  }
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "ADM3260ARSZ": {
+  "part": "ADM3260ARSZ",
+  "document": "Analog Devices ADM3260 datasheet Rev. 0 (Chinese), Table 16",
+  "page": 11,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "GNDP",
+   "2": "SCL2",
+   "3": "SDA2",
+   "4": "VDDP",
+   "5": "GNDP",
+   "6": "NC",
+   "7": "GNDP",
+   "8": "PDIS",
+   "9": "VIN",
+   "10": "GNDP",
+   "11": "GNDISO",
+   "12": "VISO",
+   "13": "VSEL",
+   "14": "GNDISO",
+   "15": "NC",
+   "16": "GNDISO",
+   "17": "VDDISO",
+   "18": "SDA1",
+   "19": "SCL1",
+   "20": "GNDISO"
+  }
+ }
+}

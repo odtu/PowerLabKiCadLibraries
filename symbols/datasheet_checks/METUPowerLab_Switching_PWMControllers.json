@@ -1,0 +1,58 @@
+{
+ "TL494CDR": {
+  "part": "TL494CDR",
+  "document": "TI TL494 datasheet, Table 4-1",
+  "page": 3,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "1IN+",
+   "2": "1IN-",
+   "3": "FEEDBACK",
+   "4": "DTC",
+   "5": "CT",
+   "6": "RT",
+   "7": "GND",
+   "8": "C1",
+   "9": "E1",
+   "10": "E2",
+   "11": "C2",
+   "12": "VCC",
+   "13": "OUTPUT CTRL",
+   "14": "REF",
+   "15": "2IN-",
+   "16": "2IN+"
+  }
+ },
+ "LM5146RGYR": {
+  "part": "LM5146RGYR",
+  "document": "TI LM5146 datasheet, pin functions",
+  "page": "4, 5",
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "EN/UVLO",
+   "2": "RT",
+   "3": "SS/TRK",
+   "4": "COMP",
+   "5": "FB",
+   "6": "AGND",
+   "7": "SYNCOUT",
+   "8": "SYNCIN",
+   "9": "NC",
+   "10": "PGOOD",
+   "11": "ILIM",
+   "12": "PGND",
+   "13": "LO",
+   "14": "VCC",
+   "15": "EP",
+   "16": "NC",
+   "17": "BST",
+   "18": "HO",
+   "19": "SW",
+   "20": "VIN",
+   "EP": "EP"
+  },
+  "pads": {
+   "21": "EP"
+  }
+ }
+}

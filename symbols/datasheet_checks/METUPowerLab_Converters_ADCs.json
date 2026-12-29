@@ -1,0 +1,20 @@
+{
+ "ADS1115IDGSR": {
+  "part": "ADS1115IDGSR",
+  "document": "TI ADS1115 datasheet SBAS444E, Table 4-1, ADS1115 column",
+  "page": 3,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "ADDR",
+   "2": "ALERT/RDY",
+   "3": "GND",
+   "4": "AIN0",
+   "5": "AIN1",
+   "6": "AIN2",
+   "7": "AIN3",
+   "8": "VDD",
+   "9": "SDA",
+   "10": "SCL"
+  }
+ }
+}

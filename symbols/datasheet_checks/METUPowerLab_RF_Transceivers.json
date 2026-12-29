@@ -1,0 +1,35 @@
+{
+ "SX1281IMLTRT": {
+  "part": "SX1281IMLTRT",
+  "document": "Semtech SX1280/SX1281 datasheet Rev. 3.2, Table 2-1",
+  "page": 17,
+  "checked": "2026-12-28",
+  "pins": {
+   "0": "GND",
+   "1": "VR_PA",
+   "2": "VDD_IN",
+   "3": "NRESET",
+   "4": "XTA",
+   "5": "GND",
+   "6": "XTB",
+   "7": "BUSY",
+   "8": "DIO1",
+   "9": "DIO2",
+   "10": "DIO3",
+   "11": "VBAT_IO",
+   "12": "DCC_FB",
+   "13": "GND",
+   "14": "DCC_SW",
+   "15": "VBAT",
+   "16": "MISO_TX",
+   "17": "MOSI_RX",
+   "18": "SCK_RTSN",
+   "19": "NSS_CTS",
+   "20": "GND",
+   "21": "GND",
+   "22": "RFIO",
+   "23": "GND",
+   "24": "GND"
+  }
+ }
+}

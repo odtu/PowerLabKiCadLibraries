@@ -1,0 +1,76 @@
+{
+ "Blue": {
+  "part": "150060BS75000",
+  "document": "Wuerth 150060BS75000 datasheet, schematic",
+  "page": 1,
+  "checked": "2026-12-28",
+  "note": "the library numbers it the other way round: pin 2 is the cathode in the symbol and on the footprint",
+  "pins": {
+   "1": "Cathode (-)",
+   "2": "Anode (+)"
+  },
+  "pads": {
+   "1": "2",
+   "2": "1"
+  },
+  "graphic": ["1", "2"]
+ },
+ "Green ": {
+  "part": "150060GS75000",
+  "document": "Wuerth 150060GS75000 datasheet, schematic",
+  "page": 1,
+  "checked": "2026-12-28",
+  "note": "the library numbers it the other way round: pin 2 is the cathode in the symbol and on the footprint",
+  "pins": {
+   "1": "Cathode (-)",
+   "2": "Anode (+)"
+  },
+  "pads": {
+   "1": "2",
+   "2": "1"
+  },
+  "graphic": ["1", "2"]
+ },
+ "Red": {
+  "part": "150060RS75000",
+  "document": "Wuerth 150060RS75000 datasheet, schematic",
+  "page": 1,
+  "checked": "2026-12-28",
+  "note": "the library numbers it the other way round: pin 2 is the cathode in the symbol and on the footprint",
+  "pins": {
+   "1": "Cathode (-)",
+   "2": "Anode (+)"
+  },
+  "pads": {
+   "1": "2",
+   "2": "1"
+  },
+  "graphic": ["1", "2"]
+ },
+ "White": {
+  "part": "150060WS75000",
+  "document": "Wuerth 150060WS75000 datasheet, schematic",
+  "page": 1,
+  "checked": "2026-12-28",
+  "note": "Wuerth numbers the white LED the other way round than the other colours; pin 2 is the cathode here too",
+  "pins": {
+   "1": "Anode (+)",
+   "2": "Cathode (-)"
+  },
+  "graphic": ["1", "2"]
+ },
+ "WS2916B-MINI": {
+  "part": "WS2916B-MINI",
+  "document": "Worldsemi WS2916B-MINI datasheet V1.0, PIN function",
+  "page": 2,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "DI",
+   "2": "GND",
+   "3": "BI",
+   "4": "NC",
+   "5": "VDD",
+   "6": "DO"
+  }
+ }
+}

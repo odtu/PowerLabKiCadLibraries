@@ -1,0 +1,101 @@
+{
+ "ABM8-24.000MHZ-D2-T": {
+  "part": "ABM8-24.000MHZ-D2-T",
+  "document": "Abracon ABM8 datasheet 07-29-20, outline drawing",
+  "page": 2,
+  "checked": "2026-12-28",
+  "note": "terminals 2 and 4 are both pin 2 in the library",
+  "pins": {
+   "1": "crystal",
+   "2": "GND",
+   "3": "crystal",
+   "4": "GND"
+  },
+  "pads": {
+   "2": ["2", "4"]
+  },
+  "graphic": ["1", "2", "3"]
+ },
+ "402F2001XIAR": {
+  "part": "402F2001XIAR",
+  "document": "CTS 402 datasheet 008-0330-0 Rev. G, package drawing and note 2",
+  "page": 3,
+  "checked": "2026-12-28",
+  "note": "terminals 2 and 4 are both pin 2 in the library",
+  "pins": {
+   "1": "crystal",
+   "2": "ground (metal lid)",
+   "3": "crystal",
+   "4": "ground (metal lid)"
+  },
+  "pads": {
+   "2": ["2", "4"]
+  },
+  "graphic": ["1", "2", "3"]
+ },
+ "830069882": {
+  "part": "830069882",
+  "document": "Wuerth/IQD 830069882 datasheet, pad connection table",
+  "page": 1,
+  "checked": "2026-12-28",
+  "note": "terminals 2 and 4 are both pin 2 in the library",
+  "pins": {
+   "1": "Crystal",
+   "2": "GND and lid",
+   "3": "Crystal",
+   "4": "GND and lid"
+  },
+  "pads": {
+   "2": ["2", "4"]
+  },
+  "graphic": ["1", "2", "3"]
+ },
+ "FL0800011Q": {
+  "part": "FL0800011Q",
+  "document": "Diodes FL series datasheet DS40067 Rev. 2, Pin Functions",
+  "page": 1,
+  "checked": "2026-12-28",
+  "note": "terminals 2 and 4 are both pin 2 in the library",
+  "pins": {
+   "1": "Xtal",
+   "2": "Case",
+   "3": "Xtal",
+   "4": "Case"
+  },
+  "pads": {
+   "2": ["2", "4"]
+  },
+  "graphic": ["1", "2", "3"]
+ },
+ "ASE-8.000MHZ-LC-T": {
+  "part": "ASE-8.000MHZ-LC-T",
+  "document": "Abracon ASE datasheet 02-18-22, pin function table",
+  "page": 5,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "Tri-State (STBY)",
+   "2": "GND/Case",
+   "3": "Output",
+   "4": "Vdd"
+  },
+  "names": {
+   "ST": "Tri-State (STBY)",
+   "OUT": "Output"
+  }
+ },
+ "OW7EL89CENUNFAYLC-52M": {
+  "part": "OW7EL89CENUNFAYLC-52M",
+  "document": "YXC YSO510TP datasheet, pin description, clipped sine wave",
+  "page": 2,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "No Connect (NC)",
+   "2": "Ground (GND)",
+   "3": "Output",
+   "4": "Supply Voltage (VDD)"
+  },
+  "names": {
+   "OUT": "Output"
+  }
+ }
+}

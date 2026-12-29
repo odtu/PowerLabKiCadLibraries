@@ -1,0 +1,48 @@
+{
+ "EPC23102": {
+  "part": "EPC23102",
+  "document": "EPC EPC23102 datasheet, pin table",
+  "page": 2,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "HSIN",
+   "2": "LSIN",
+   "3": "STB",
+   "4": "VDD",
+   "5": "VDRV",
+   "6": "RDRV",
+   "7": "AGND",
+   "8": "PGND",
+   "9": "SW",
+   "10": "VIN",
+   "11": "VPHASE",
+   "12": "RBOOT",
+   "13": "VBOOT"
+  }
+ },
+ "LMG2100R044RARR": {
+  "part": "LMG2100R044RARR",
+  "document": "TI LMG2100R044 datasheet, pin functions",
+  "page": 3,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "NC",
+   "2": "NC",
+   "3": "NC",
+   "4": "NC",
+   "5": "SW",
+   "6": "PGND",
+   "7": "VIN",
+   "8": "NC",
+   "9": "NC",
+   "10": "HB",
+   "11": "HS",
+   "12": "HI",
+   "13": "LI",
+   "14": "VCC",
+   "15": "AGND",
+   "16": "NC",
+   "17": "PGND"
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "TPS55289QWRYQRQ1": {
+  "part": "TPS55289QWRYQRQ1",
+  "document": "TI TPS55289-Q1 datasheet SLVSGT5, Table 4-1",
+  "page": "3, 4",
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "EN/UVLO",
+   "2": "MODE",
+   "3": "SCL",
+   "4": "SDA",
+   "5": "DITH/SYNC",
+   "6": "FSW",
+   "7": "VIN",
+   "8": "SW1",
+   "9": "PGND",
+   "10": "SW2",
+   "11": "VOUT",
+   "12": "ISP",
+   "13": "ISN",
+   "14": "FB/INT",
+   "15": "COMP",
+   "16": "CDC",
+   "17": "AGND",
+   "18": "VCC",
+   "19": "BOOT2",
+   "20": "BOOT1",
+   "21": "EXTVCC"
+  }
+ }
+}

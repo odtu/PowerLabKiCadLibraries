@@ -1,0 +1,35 @@
+{
+ "7499111121A": {
+  "part": "7499111121A",
+  "document": "Wuerth 7499111121A datasheet rev. 003.000, schematic",
+  "page": 2,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "D1+",
+   "2": "D1-",
+   "3": "D2+",
+   "4": "D3+",
+   "5": "D3-",
+   "6": "D2-",
+   "7": "D4+",
+   "8": "D4-",
+   "9": "VCC",
+   "10": "GND",
+   "11": "Yellow +",
+   "12": "Yellow -",
+   "13": "Green +",
+   "14": "Green -",
+   "SH": "shield"
+  },
+  "pads": {
+   "15": "SH"
+  },
+  "names": {
+   "VCC/CT": "VCC",
+   "Yellow_A": "Yellow +",
+   "Yellow_K": "Yellow -",
+   "Green_A": "Green +",
+   "Green_K": "Green -"
+  }
+ }
+}

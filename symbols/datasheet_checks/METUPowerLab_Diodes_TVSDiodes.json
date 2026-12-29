@@ -1,0 +1,153 @@
+{
+ "CDSOD323-T24SC": {
+  "part": "CDSOD323-T24SC",
+  "document": "Bourns CDSOD323-TxxSC datasheet",
+  "page": 1,
+  "checked": "2026-12-28",
+  "note": "bidirectional: either way round is right",
+  "pins": {
+   "1": "bidirectional TVS terminal",
+   "2": "bidirectional TVS terminal"
+  },
+  "graphic": ["1", "2"]
+ },
+ "CDSOD323-T24LC-Q": {
+  "part": "CDSOD323-T24LC-Q",
+  "document": "Bourns CDSOD323-TxxLC-Q datasheet",
+  "page": 1,
+  "checked": "2026-12-28",
+  "note": "bidirectional: either way round is right",
+  "pins": {
+   "1": "bidirectional TVS terminal",
+   "2": "bidirectional TVS terminal"
+  },
+  "graphic": ["1", "2"]
+ },
+ "CPDQC3V3C-HF": {
+  "part": "CPDQC3V3C-HF",
+  "document": "Comchip CPDQC3V3C-HF datasheet QW-G7086 Rev. E, circuit diagram",
+  "page": 1,
+  "checked": "2026-12-28",
+  "note": "bidirectional: either way round is right",
+  "pins": {
+   "1": "bidirectional TVS terminal",
+   "2": "bidirectional TVS terminal"
+  },
+  "graphic": ["1", "2"]
+ },
+ "DESD5V0U1BL-7B": {
+  "part": "DESD5V0U1BL-7B",
+  "document": "Diodes DESD5V0U1BL datasheet, device schematic",
+  "page": 1,
+  "checked": "2026-12-28",
+  "note": "bidirectional: either way round is right",
+  "pins": {
+   "1": "bidirectional TVS terminal",
+   "2": "bidirectional TVS terminal"
+  },
+  "graphic": ["1", "2"]
+ },
+ "TPD1E10B06DPYR": {
+  "part": "TPD1E10B06DPYR",
+  "document": "TI TPD1E10B06 datasheet SLLSEB1G, Table 4-1",
+  "page": 3,
+  "checked": "2026-12-28",
+  "note": "bidirectional: either pin to the line, the other to ground",
+  "pins": {
+   "1": "ESD protected I/O",
+   "2": "ESD protected I/O"
+  },
+  "graphic": ["1", "2"]
+ },
+ "ESDL2012MX4T5G": {
+  "part": "ESDL2012MX4T5G",
+  "document": "onsemi ESDL2012 datasheet, pin configuration and schematic",
+  "page": 1,
+  "checked": "2026-12-28",
+  "note": "bidirectional: either way round is right",
+  "pins": {
+   "1": "bidirectional TVS terminal",
+   "2": "bidirectional TVS terminal"
+  },
+  "graphic": ["1", "2"]
+ },
+ "SMAJ54CA": {
+  "part": "SMAJ54CA",
+  "document": "Diodes SMAJ5.0(C)A-SMAJ200(C)A datasheet DS19005 Rev. 19, marking of the bidirectional (CA) type",
+  "page": 1,
+  "checked": "2026-12-28",
+  "note": "bidirectional: either way round is right",
+  "pins": {
+   "1": "bidirectional TVS terminal",
+   "2": "bidirectional TVS terminal"
+  },
+  "graphic": ["1", "2"]
+ },
+ "SMBJ48CA-13-F": {
+  "part": "SMBJ48CA-13-F",
+  "document": "Diodes SMBJ5.0(C)A-SMBJ200A datasheet DS19002 Rev. 20, marking of the bidirectional (CA) type",
+  "page": 1,
+  "checked": "2026-12-28",
+  "note": "bidirectional: either way round is right",
+  "pins": {
+   "1": "bidirectional TVS terminal",
+   "2": "bidirectional TVS terminal"
+  },
+  "graphic": ["1", "2"]
+ },
+ "SMBJ36CA-13-F": {
+  "part": "SMBJ36CA-13-F",
+  "document": "Diodes SMBJ5.0(C)A-SMBJ200A datasheet DS19002 Rev. 20, marking of the bidirectional (CA) type",
+  "page": 1,
+  "checked": "2026-12-28",
+  "note": "bidirectional: either way round is right",
+  "pins": {
+   "1": "bidirectional TVS terminal",
+   "2": "bidirectional TVS terminal"
+  },
+  "graphic": ["1", "2"]
+ },
+ "SP0115-01UTG": {
+  "part": "SP0115-01UTG",
+  "document": "Littelfuse SP0115-01UTG datasheet, 03/29/23, pinout and functional block diagram",
+  "page": 1,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "bidirectional TVS terminal",
+   "2": "bidirectional TVS terminal"
+  },
+  "graphic": ["1", "2"]
+ },
+ "TPD4EUSB30DQAR": {
+  "part": "TPD4EUSB30DQAR",
+  "document": "TI TPD4EUSB30 datasheet SLVSAC2G, Table 5-1, DQA column",
+  "page": 3,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "D1+",
+   "2": "D1-",
+   "3": "GND",
+   "4": "D2+",
+   "5": "D2-",
+   "6": "N.C.",
+   "7": "N.C.",
+   "8": "GND",
+   "9": "N.C.",
+   "10": "N.C."
+  }
+ },
+ "USBLC6-2SC6": {
+  "part": "USBLC6-2SC6",
+  "document": "ST USBLC6-2 datasheet DS4260 Rev. 7, functional diagram",
+  "page": 1,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "I/O1",
+   "2": "GND",
+   "3": "I/O2",
+   "4": "I/O2",
+   "5": "VBUS",
+   "6": "I/O1"
+  }
+ }
+}

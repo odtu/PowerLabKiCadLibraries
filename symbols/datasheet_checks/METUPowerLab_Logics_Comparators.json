@@ -1,0 +1,48 @@
+{
+ "LM211DT": {
+  "part": "LM211DT",
+  "document": "ST LM211 datasheet Rev. 4, pin connections",
+  "page": 1,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "Ground",
+   "2": "Non-inverting input",
+   "3": "Inverting input",
+   "4": "VCC-",
+   "5": "Balance",
+   "6": "Strobe/Balance",
+   "7": "Output",
+   "8": "VCC+"
+  },
+  "names": {
+   "GND": "Ground",
+   "+": "Non-inverting input",
+   "-": "Inverting input",
+   "V-": "VCC-",
+   "BLC": "Balance",
+   "Strbe": "Strobe/Balance",
+   "V+": "VCC+"
+  },
+  "graphic": ["7"]
+ },
+ "TS391ILT": {
+  "part": "TS391ILT",
+  "document": "ST TS391 datasheet DocID6324 Rev. 8, Figure 2, TS391ILT",
+  "page": 4,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "OUT",
+   "2": "VCC-",
+   "3": "IN-",
+   "4": "IN+",
+   "5": "VCC+"
+  },
+  "names": {
+   "V-": "VCC-",
+   "-": "IN-",
+   "+": "IN+",
+   "V+": "VCC+"
+  },
+  "graphic": ["1"]
+ }
+}

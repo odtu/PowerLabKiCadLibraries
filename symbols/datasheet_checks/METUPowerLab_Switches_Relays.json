@@ -1,0 +1,21 @@
+{
+ "G5RL-1A-E-HR DC5": {
+  "part": "G5RL-1A-E-HR DC5",
+  "document": "Omron G5RL catalogue, terminal arrangement G5RL-1A-E (bottom view)",
+  "page": 5,
+  "checked": "2026-12-28",
+  "note": "Omron draws the contacts without names; the coil has no polarity",
+  "pins": {
+   "1": "Coil",
+   "3": "COM (moving contact)",
+   "4": "NO (fixed contact)",
+   "5": "NO (fixed contact)",
+   "6": "COM (moving contact)",
+   "8": "Coil"
+  },
+  "names": {
+   "COIL_A": "Coil",
+   "COIL_B": "Coil"
+  }
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "LM5050-1": {
+  "part": "LM5050-1",
+  "document": "TI LM5050-1 datasheet SNVS629F, Pin Functions",
+  "page": 3,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "VS",
+   "2": "GND",
+   "3": "OFF",
+   "4": "IN",
+   "5": "GATE",
+   "6": "OUT"
+  }
+ },
+ "LM74700QDBVRQ1": {
+  "part": "LM74700QDBVRQ1",
+  "document": "TI LM74700-Q1 datasheet SNOSD17G, Table 5-1",
+  "page": 3,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "VCAP",
+   "2": "GND",
+   "3": "EN",
+   "4": "CATHODE",
+   "5": "GATE",
+   "6": "ANODE"
+  }
+ }
+}

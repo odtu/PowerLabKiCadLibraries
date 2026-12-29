@@ -1,0 +1,21 @@
+{
+ "ES1D-13-F": {
+  "part": "ES1D-13-F",
+  "document": "Diodes ES1A-ES1G datasheet DS14001 Rev. 17, marking (cathode band)",
+  "page": 1,
+  "checked": "2026-12-28",
+  "note": "the maker gives no pin numbers; pin 1 = cathode is the library convention",
+  "pins": {
+   "A": "Anode",
+   "K": "Cathode"
+  },
+  "pads": {
+   "1": "K",
+   "2": "A"
+  },
+  "names": {
+   "K": "Cathode",
+   "A": "Anode"
+  }
+ }
+}

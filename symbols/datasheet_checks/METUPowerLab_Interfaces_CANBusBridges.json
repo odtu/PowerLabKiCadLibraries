@@ -1,0 +1,50 @@
+{
+ "SN65HVD230DR": {
+  "part": "SN65HVD230DR",
+  "document": "TI SN65HVD230 datasheet SLOS346O, Pin Functions",
+  "page": 5,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "D",
+   "2": "GND",
+   "3": "VCC",
+   "4": "R",
+   "5": "Vref",
+   "6": "CANL",
+   "7": "CANH",
+   "8": "RS"
+  }
+ },
+ "SN65HVD230QDRQ1": {
+  "part": "SN65HVD230QDRQ1",
+  "document": "TI SN65HVD230Q-Q1 datasheet SGLS398A, pinout",
+  "page": 1,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "D",
+   "2": "GND",
+   "3": "VCC",
+   "4": "R",
+   "5": "Vref",
+   "6": "CANL",
+   "7": "CANH",
+   "8": "RS"
+  }
+ },
+ "TCAN1044AVDRQ1": {
+  "part": "TCAN1044AVDRQ1",
+  "document": "TI TCAN1044A-Q1 datasheet SLLSFJ3D, Table 5-1 (V version)",
+  "page": 3,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "TXD",
+   "2": "GND",
+   "3": "VCC",
+   "4": "RXD",
+   "5": "VIO",
+   "6": "CANL",
+   "7": "CANH",
+   "8": "STB"
+  }
+ }
+}

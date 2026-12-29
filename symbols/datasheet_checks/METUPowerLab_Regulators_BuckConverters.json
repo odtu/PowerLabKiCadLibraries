@@ -1,0 +1,88 @@
+{
+ "LMR38020FSDDAR": {
+  "part": "LMR38020FSDDAR",
+  "document": "TI LMR38020 datasheet, Table 6-1",
+  "page": 3,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "GND",
+   "2": "EN",
+   "3": "VIN",
+   "4": "RT/SYNC",
+   "5": "FB",
+   "6": "PG",
+   "7": "BOOT",
+   "8": "SW",
+   "EP": "Thermal pad"
+  },
+  "pads": {
+   "Shield": "EP"
+  },
+  "graphic": ["Shield"]
+ },
+ "LMR51610XDBVR": {
+  "part": "LMR51610XDBVR",
+  "document": "TI LMR51610 datasheet, Table 5-1",
+  "page": 3,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "CB",
+   "2": "GND",
+   "3": "FB",
+   "4": "EN",
+   "5": "VIN",
+   "6": "SW"
+  }
+ },
+ "TPS561201DDCR": {
+  "part": "TPS561201DDCR",
+  "document": "TI TPS561201 datasheet, Pin Functions",
+  "page": 3,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "GND",
+   "2": "SW",
+   "3": "VIN",
+   "4": "VFB",
+   "5": "EN",
+   "6": "VBST"
+  }
+ },
+ "LMR51430YDDCR": {
+  "part": "LMR51430YDDCR",
+  "document": "TI LMR51430 datasheet, Table 6-1",
+  "page": 3,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "GND",
+   "2": "SW",
+   "3": "VIN",
+   "4": "FB",
+   "5": "EN",
+   "6": "CB"
+  }
+ },
+ "MP4571GQB-Z": {
+  "part": "MP4571GQB-Z",
+  "document": "MPS MP4571 datasheet Rev. 1.1, Pin Functions",
+  "page": 5,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "BST",
+   "2": "SW",
+   "3": "PG",
+   "4": "FB",
+   "5": "FREQ",
+   "6": "VCC",
+   "7": "GND",
+   "8": "IN",
+   "9": "NC",
+   "10": "NC",
+   "11": "CCM/SYNCO",
+   "12": "EN"
+  },
+  "names": {
+   "VIN": "IN"
+  }
+ }
+}

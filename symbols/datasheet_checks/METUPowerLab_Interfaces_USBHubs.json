@@ -1,0 +1,50 @@
+{
+ "USB2512B-I_M2": {
+  "part": "USB2512B-I_M2",
+  "document": "Microchip USB251xB datasheet DS00001692E, Figure 3-1",
+  "page": 7,
+  "checked": "2026-12-28",
+  "pins": {
+   "1": "USBDM_DN1/PRT_DIS_M1",
+   "2": "USBDP_DN1/PRT_DIS_P1",
+   "3": "USBDM_DN2/PRT_DIS_M2",
+   "4": "USBDP_DN2/PRT_DIS_P2",
+   "5": "VDDA33",
+   "6": "NC",
+   "7": "NC",
+   "8": "NC",
+   "9": "NC",
+   "10": "VDDA33",
+   "11": "TEST",
+   "12": "PRTPWR1/BC_EN1",
+   "13": "OCS_N1",
+   "14": "CRFILT",
+   "15": "VDD33",
+   "16": "PRTPWR2/BC_EN2",
+   "17": "OCS_N2",
+   "18": "NC",
+   "19": "NC",
+   "20": "NC",
+   "21": "NC",
+   "22": "SDA/SMBDATA/NON_REM1",
+   "23": "VDD33",
+   "24": "SCL/SMBCLK/CFG_SEL0",
+   "25": "HS_IND/CFG_SEL1",
+   "26": "RESET_N",
+   "27": "VBUS_DET",
+   "28": "SUSP_IND/LOCAL_PWR/NON_REM0",
+   "29": "VDDA33",
+   "30": "USBDM_UP",
+   "31": "USBDP_UP",
+   "32": "XTALOUT",
+   "33": "XTALIN/CLKIN",
+   "34": "PLLFILT",
+   "35": "RBIAS",
+   "36": "VDDA33",
+   "EP": "Ground pad (VSS)"
+  },
+  "pads": {
+   "37": "EP"
+  }
+ }
+}
