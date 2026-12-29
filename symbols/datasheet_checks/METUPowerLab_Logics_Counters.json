@@ -34,7 +34,7 @@
    "Q8": "\"8\"",
    "Q9": "\"9\"",
    "CO": "CARRY OUT",
-   "~{CLK_INH}": "CLOCK INHIBIT",
+   "CLK_INH": "CLOCK INHIBIT",
    "CLK": "CLOCK",
    "RST": "RESET"
   }

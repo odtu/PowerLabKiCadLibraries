@@ -132,7 +132,7 @@
 				(number "12" (effects (font (size 1.27 1.27))))
 			)
 			(pin input line (at -10.16 10.16 0) (length 2.54)
-				(name "~{CLK_INH}" (effects (font (size 1.27 1.27))))
+				(name "CLK_INH" (effects (font (size 1.27 1.27))))
 				(number "13" (effects (font (size 1.27 1.27))))
 			)
 			(pin input clock (at -10.16 12.7 0) (length 2.54)
