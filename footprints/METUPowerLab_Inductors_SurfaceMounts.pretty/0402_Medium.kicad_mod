@@ -1,0 +1,214 @@
+(footprint "0402_Medium"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Inductor 0402 Medium, Murata LQW15AN_80 land pattern")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "fab01740-03dd-4474-a7fa-35b238bd3c81")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "0402 Medium"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "406dffc3-82e1-40b6-8856-b2fa8c3588d9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fdf92acd-7a86-4655-9f9b-ad834d2a67b3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Inductor 0402 Medium, Murata LQW15AN_80 land pattern"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ba869929-77ce-4d97-a2e2-4c267dc3a3ed")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -0.96 -0.58)
+		(end 0.96 -0.58)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "7eb14345-bea7-4c88-965c-45c5c8904961")
+	)
+	(fp_line
+		(start 0.96 -0.58)
+		(end 0.96 0.58)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "ab59f765-278a-4b5c-8681-6457b6b1d482")
+	)
+	(fp_line
+		(start 0.96 0.58)
+		(end -0.96 0.58)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "49b31a63-695c-4b08-958e-9334e9f8129c")
+	)
+	(fp_line
+		(start -0.96 0.58)
+		(end -0.96 -0.58)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "4aa619ef-6013-4b27-8924-6b75596e2624")
+	)
+	(fp_line
+		(start -0.5 -0.3)
+		(end 0.5 -0.3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "e31fd6c3-0c9c-43cf-bbfe-3ba88587f0b5")
+	)
+	(fp_line
+		(start 0.5 -0.3)
+		(end 0.5 0.3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "a61b75e4-fe53-47e9-95d2-afb2502c9e03")
+	)
+	(fp_line
+		(start 0.5 0.3)
+		(end -0.5 0.3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "2cd7d50f-2715-4bec-b4b0-d05e54cc4520")
+	)
+	(fp_line
+		(start -0.5 0.3)
+		(end -0.5 -0.3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "8fdac164-1812-4612-9e71-84404f79b4ca")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 1.33 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "895204fd-4193-4e67-ad50-bbe2f3026e12")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -0.505 0)
+		(size 0.41 0.66)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(thermal_bridge_angle 45)
+		(uuid "59355b9c-56c4-4550-aaea-e2bfac67b597")
+	)
+	(pad "2" smd rect
+		(at 0.505 0)
+		(size 0.41 0.66)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(thermal_bridge_angle 45)
+		(uuid "5e1cbe54-40ea-41c2-8382-94747c06ce9a")
+	)
+	(zone
+		(layers "F.Cu")
+		(uuid "d5d113fb-da48-497f-bd3a-05fb35c50a8b")
+		(name "Inductor Keepout")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy -0.3 -0.33)
+				(xy 0.3 -0.33)
+				(xy 0.3 0.33)
+				(xy -0.3 0.33)
+			)
+		)
+	)
+	(embedded_fonts no)
+	(model "${METUPOWERLAB_3D}/Inductors/SurfaceMounts/METUPowerLab_Inductors_SurfaceMounts_0402.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

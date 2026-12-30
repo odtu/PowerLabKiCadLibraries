@@ -11,6 +11,18 @@
    ["2", 0.225, 0]
   ]
  },
+ "0402_Medium": {
+  "part": "GJM1555C1HR80BB01D",
+  "document": "Murata GJM1555C1HR80BB01 reference sheet (13 March 2017), table 1, reflow land dimensions, chip code 15",
+  "page": 22,
+  "checked": "2026-12-30",
+  "compare": "land",
+  "note": "middle of the ranges: a 0.3-0.5 gap, b 0.35-0.45 pad length, c 0.4-0.6 pad width",
+  "pads": [
+   ["1", -0.4, 0, 0.4, 0.5],
+   ["2", 0.4, 0, 0.4, 0.5]
+  ]
+ },
  "0603_Large": {
   "part": "0603 chip",
   "document": "Yageo RC_L series datasheet (chip resistor dimensions, same EIA case size)",

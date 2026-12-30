@@ -1,4 +1,26 @@
 {
+ "0402_Medium": {
+  "part": "LQW15AN3N0B80D",
+  "document": "Murata LQW15AN_80 specification JELF243A_0100K-01, 12.1 land dimensions (a 0.6, b 1.42, c 0.66)",
+  "page": 13,
+  "checked": "2026-12-30",
+  "compare": "land",
+  "pads": [
+   ["1", -0.505, 0, 0.41, 0.66],
+   ["2", 0.505, 0, 0.41, 0.66]
+  ]
+ },
+ "0402_Small": {
+  "part": "LQW15AN2N5C00D",
+  "document": "Murata LQW15AN_00 specification JELF243A_0050AE-01, 12.1 land dimensions (a 0.50, b 1.2, c 0.65)",
+  "page": 12,
+  "checked": "2026-12-30",
+  "compare": "land",
+  "pads": [
+   ["1", -0.425, 0, 0.35, 0.65],
+   ["2", 0.425, 0, 0.35, 0.65]
+  ]
+ },
  "0805_Medium": {
   "part": "MLZ2012 series",
   "document": "TDK MLZ2012 datasheet, recommended land pattern",
