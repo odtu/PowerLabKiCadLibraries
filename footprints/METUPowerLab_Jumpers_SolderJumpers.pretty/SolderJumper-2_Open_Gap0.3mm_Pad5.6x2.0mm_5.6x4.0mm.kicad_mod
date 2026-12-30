@@ -1,0 +1,167 @@
+(footprint "SolderJumper-2_Open_Gap0.3mm_Pad5.6x2.0mm_5.6x4.0mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "2-pad solder jumper SMD for high current, open: pads 5.6 mm wide with a 0.3 mm gap, bridged by hand with solder over the full width. Pad 2 is 4 mm long, so a wire can be soldered on it when the jumper is left open. No solder paste")
+	(tags "solder jumper open high current motor phase")
+	(property "Reference" "REF**"
+		(at 0 -3.2 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "0fcbf339-6977-4097-9451-fe8e7050e8d9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "SolderJumper-2_Open_Gap0.3mm_Pad5.6x2.0mm_5.6x4.0mm"
+		(at 0 5.4 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4b928f12-af6b-4525-8f96-5efefd56cf6f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://github.com/odtu/Powerlab/blob/master/KiCAD/PCB_DESIGN_RULES.md"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8bb9b986-4c67-44a5-be2a-735aeffb350c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "2-pad open solder jumper SMD for a motor phase, 5.6 mm wide"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "64630900-0b0d-4a50-896e-11956217c6bf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd exclude_from_pos_files exclude_from_bom allow_soldermask_bridges)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -2.8 -0.65)
+		(end 2.8 0.65)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Mask")
+		(uuid "a74d0e44-7065-4a1b-97f4-789509d110e2")
+	)
+	(fp_line
+		(start -3.05 -2.4)
+		(end 3.05 -2.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "11f9e91e-ff40-476d-a38b-d3b5cbc58056")
+	)
+	(fp_line
+		(start 3.05 -2.4)
+		(end 3.05 4.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7793a24a-2c0c-42a6-a673-174e7d7bcfbc")
+	)
+	(fp_line
+		(start 3.05 4.4)
+		(end -3.05 4.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "03289c8d-ae75-4ff4-9baf-a84a1ae58c7b")
+	)
+	(fp_line
+		(start -3.05 4.4)
+		(end -3.05 -2.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9a58c2be-2b1c-4173-8931-b15e515685ba")
+	)
+	(fp_line
+		(start -2.8 -2.15)
+		(end 2.8 -2.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ed5984e9-ce60-4e86-8156-9d2729d111d9")
+	)
+	(fp_line
+		(start 2.8 -2.15)
+		(end 2.8 4.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d1df01a7-a355-48b6-96d1-7f497ab6171c")
+	)
+	(fp_line
+		(start 2.8 4.15)
+		(end -2.8 4.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a1b7d6cd-0167-4ef2-be32-954392207d89")
+	)
+	(fp_line
+		(start -2.8 4.15)
+		(end -2.8 -2.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9a5ba3e4-cb75-4305-91fd-6793b4b19498")
+	)
+	(pad "1" smd rect
+		(at 0 -1.15)
+		(size 5.6 2)
+		(layers "F.Cu" "F.Mask")
+		(solder_mask_margin 0.1)
+		(uuid "425581e6-c405-4f8c-85ee-3dc1efb070a9")
+	)
+	(pad "2" smd rect
+		(at 0 2.15)
+		(size 5.6 4)
+		(layers "F.Cu" "F.Mask")
+		(solder_mask_margin 0.1)
+		(uuid "941d4426-73a5-4538-8e18-8fffb6a83c59")
+	)
+	(embedded_fonts no)
+)
