@@ -3,7 +3,7 @@
 	(generator "pcbnew")
 	(generator_version "9.0")
 	(layer "F.Cu")
-	(descr "Molex 47948-0001 2.4 GHz SMD on-ground MID chip antenna 3.2 x 3.2 x 4.0 mm; pads from the Molex sales drawing 479480001 rev E (recommended PCB layout, 4 x 1.35 mm, 0.80 mm apart), pad 1 = feeding pad, pads 2 = GND; keepout/courtyard = Molex PCB keep-out 4.00 x 4.00 mm (literature 987650-5702 rev 6), no other parts in it; origin at the antenna centre")
+	(descr "Molex 47948-0001 2.4 GHz SMD on-ground MID chip antenna 3.2 x 3.2 x 4.0 mm; pads from the Molex sales drawing 479480001 rev E (recommended PCB layout, 4 x 1.35 mm, 0.80 mm apart), pad 1 = feeding pad, pads 2 = solder pads only, no net (PS-479480001 9.3); keepout/courtyard = Molex PCB keep-out 4.00 x 4.00 mm (literature 987650-5702 rev 6), no other parts in it; origin at the antenna centre")
 	(property "Reference" "${REFERENCE}"
 		(at 0 -3.5 0)
 		(unlocked yes)
