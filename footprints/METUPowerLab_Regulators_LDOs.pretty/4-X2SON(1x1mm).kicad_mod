@@ -156,26 +156,6 @@
 		)
 		(uuid "3b48576b-7450-458b-b43d-8c4de181f8a1")
 	)
-	(pad "5" smd custom
-		(at 0 0)
-		(size 0.2 0.2)
-		(layers "B.Cu" "B.Mask")
-		(solder_mask_margin 0.05)
-		(options
-			(clearance outline)
-			(anchor rect)
-		)
-		(primitives
-			(gr_poly
-				(pts
-					(xy 0 -0.3394) (xy 0.3394 0) (xy 0 0.3394) (xy -0.3394 0)
-				)
-				(width 0)
-				(fill yes)
-			)
-		)
-		(uuid "6cea5d9e-fe40-49cb-9657-8d1fab18f372")
-	)
 	(pad "" smd custom
 		(at 0 0)
 		(size 0.2 0.2)
@@ -194,15 +174,6 @@
 			)
 		)
 		(uuid "86dfda81-67fb-42c6-88cb-30bba35e8e0b")
-	)
-	(pad "5" thru_hole circle
-		(at 0 0)
-		(size 0.5 0.5)
-		(drill 0.3)
-		(layers "*.Cu" "*.Mask")
-		(remove_unused_layers no)
-		(solder_mask_margin 0.05)
-		(uuid "d47c08d1-c57c-4f30-ab69-290e79188466")
 	)
 	(fp_line
 		(start -0.2 -0.65)
