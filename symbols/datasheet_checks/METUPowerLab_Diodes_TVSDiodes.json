@@ -107,6 +107,18 @@
   },
   "graphic": ["1", "2"]
  },
+ "SMBJ26CA-13-F": {
+  "part": "SMBJ26CA-13-F",
+  "document": "Diodes SMBJ5.0(C)A-SMBJ200A datasheet DS19002 Rev. 20, marking of the bidirectional (CA) type",
+  "page": 1,
+  "checked": "2026-12-31",
+  "note": "bidirectional: either way round is right",
+  "pins": {
+   "1": "bidirectional TVS terminal",
+   "2": "bidirectional TVS terminal"
+  },
+  "graphic": ["1", "2"]
+ },
  "SP0115-01UTG": {
   "part": "SP0115-01UTG",
   "document": "Littelfuse SP0115-01UTG datasheet, 03/29/23, pinout and functional block diagram",
