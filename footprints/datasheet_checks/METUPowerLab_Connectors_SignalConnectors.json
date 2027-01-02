@@ -113,6 +113,580 @@
    ["4", 3.75, 0]
   ]
  },
+ "B3B-XH-A": {
+  "part": "B3B-XH-A(LF)(SN)",
+  "document": "JST XH connector catalogue, top entry PC board layout",
+  "page": "2, 5",
+  "checked": "2027-01-01",
+  "compare": "leads",
+  "note": "JST gives holes, no pad sizes; seen from the top with the two latch slots at the bottom, circuit 1 is on the right",
+  "pads": [
+   ["1", 2.5, 0],
+   ["2", 0, 0],
+   ["3", -2.5, 0]
+  ]
+ },
+ "B5B-XH-A": {
+  "part": "B5B-XH-A(LF)(SN)",
+  "document": "JST XH connector catalogue, top entry PC board layout",
+  "page": "2, 5",
+  "checked": "2027-01-01",
+  "compare": "leads",
+  "note": "JST gives holes, no pad sizes; seen from the top with the two latch slots at the bottom, circuit 1 is on the right",
+  "pads": [
+   ["1", 5, 0],
+   ["2", 2.5, 0],
+   ["3", 0, 0],
+   ["4", -2.5, 0],
+   ["5", -5, 0]
+  ]
+ },
+ "B6B-XH-A": {
+  "part": "B6B-XH-A(LF)(SN)",
+  "document": "JST XH connector catalogue, top entry PC board layout",
+  "page": "2, 5",
+  "checked": "2027-01-01",
+  "compare": "leads",
+  "note": "JST gives holes, no pad sizes; seen from the top with the two latch slots at the bottom, circuit 1 is on the right",
+  "pads": [
+   ["1", 6.25, 0],
+   ["2", 3.75, 0],
+   ["3", 1.25, 0],
+   ["4", -1.25, 0],
+   ["5", -3.75, 0],
+   ["6", -6.25, 0]
+  ]
+ },
+ "B7B-XH-A": {
+  "part": "B7B-XH-A(LF)(SN)",
+  "document": "JST XH connector catalogue, top entry PC board layout",
+  "page": "2, 5",
+  "checked": "2027-01-01",
+  "compare": "leads",
+  "note": "JST gives holes, no pad sizes; seen from the top with the two latch slots at the bottom, circuit 1 is on the right",
+  "pads": [
+   ["1", 7.5, 0],
+   ["2", 5, 0],
+   ["3", 2.5, 0],
+   ["4", 0, 0],
+   ["5", -2.5, 0],
+   ["6", -5, 0],
+   ["7", -7.5, 0]
+  ]
+ },
+ "B8B-XH-A": {
+  "part": "B8B-XH-A(LF)(SN)",
+  "document": "JST XH connector catalogue, top entry PC board layout",
+  "page": "2, 5",
+  "checked": "2027-01-01",
+  "compare": "leads",
+  "note": "JST gives holes, no pad sizes; seen from the top with the two latch slots at the bottom, circuit 1 is on the right",
+  "pads": [
+   ["1", 8.75, 0],
+   ["2", 6.25, 0],
+   ["3", 3.75, 0],
+   ["4", 1.25, 0],
+   ["5", -1.25, 0],
+   ["6", -3.75, 0],
+   ["7", -6.25, 0],
+   ["8", -8.75, 0]
+  ]
+ },
+ "B9B-XH-A": {
+  "part": "B9B-XH-A(LF)(SN)",
+  "document": "JST XH connector catalogue, top entry PC board layout",
+  "page": "2, 5",
+  "checked": "2027-01-01",
+  "compare": "leads",
+  "note": "JST gives holes, no pad sizes; seen from the top with the two latch slots at the bottom, circuit 1 is on the right",
+  "pads": [
+   ["1", 10, 0],
+   ["2", 7.5, 0],
+   ["3", 5, 0],
+   ["4", 2.5, 0],
+   ["5", 0, 0],
+   ["6", -2.5, 0],
+   ["7", -5, 0],
+   ["8", -7.5, 0],
+   ["9", -10, 0]
+  ]
+ },
+ "B10B-XH-A": {
+  "part": "B10B-XH-A(LF)(SN)",
+  "document": "JST XH connector catalogue, top entry PC board layout",
+  "page": "2, 5",
+  "checked": "2027-01-01",
+  "compare": "leads",
+  "note": "JST gives holes, no pad sizes; seen from the top with the two latch slots at the bottom, circuit 1 is on the right",
+  "pads": [
+   ["1", 11.25, 0],
+   ["2", 8.75, 0],
+   ["3", 6.25, 0],
+   ["4", 3.75, 0],
+   ["5", 1.25, 0],
+   ["6", -1.25, 0],
+   ["7", -3.75, 0],
+   ["8", -6.25, 0],
+   ["9", -8.75, 0],
+   ["10", -11.25, 0]
+  ]
+ },
+ "B11B-XH-A": {
+  "part": "B11B-XH-A(LF)(SN)",
+  "document": "JST XH connector catalogue, top entry PC board layout",
+  "page": "2, 5",
+  "checked": "2027-01-01",
+  "compare": "leads",
+  "note": "JST gives holes, no pad sizes; seen from the top with the two latch slots at the bottom, circuit 1 is on the right",
+  "pads": [
+   ["1", 12.5, 0],
+   ["2", 10, 0],
+   ["3", 7.5, 0],
+   ["4", 5, 0],
+   ["5", 2.5, 0],
+   ["6", 0, 0],
+   ["7", -2.5, 0],
+   ["8", -5, 0],
+   ["9", -7.5, 0],
+   ["10", -10, 0],
+   ["11", -12.5, 0]
+  ]
+ },
+ "B12B-XH-A": {
+  "part": "B12B-XH-A(LF)(SN)",
+  "document": "JST XH connector catalogue, top entry PC board layout",
+  "page": "2, 5",
+  "checked": "2027-01-01",
+  "compare": "leads",
+  "note": "JST gives holes, no pad sizes; seen from the top with the two latch slots at the bottom, circuit 1 is on the right",
+  "pads": [
+   ["1", 13.75, 0],
+   ["2", 11.25, 0],
+   ["3", 8.75, 0],
+   ["4", 6.25, 0],
+   ["5", 3.75, 0],
+   ["6", 1.25, 0],
+   ["7", -1.25, 0],
+   ["8", -3.75, 0],
+   ["9", -6.25, 0],
+   ["10", -8.75, 0],
+   ["11", -11.25, 0],
+   ["12", -13.75, 0]
+  ]
+ },
+ "B13B-XH-A": {
+  "part": "B13B-XH-A(LF)(SN)",
+  "document": "JST XH connector catalogue, top entry PC board layout",
+  "page": "2, 5",
+  "checked": "2027-01-01",
+  "compare": "leads",
+  "note": "JST gives holes, no pad sizes; seen from the top with the two latch slots at the bottom, circuit 1 is on the right",
+  "pads": [
+   ["1", 15, 0],
+   ["2", 12.5, 0],
+   ["3", 10, 0],
+   ["4", 7.5, 0],
+   ["5", 5, 0],
+   ["6", 2.5, 0],
+   ["7", 0, 0],
+   ["8", -2.5, 0],
+   ["9", -5, 0],
+   ["10", -7.5, 0],
+   ["11", -10, 0],
+   ["12", -12.5, 0],
+   ["13", -15, 0]
+  ]
+ },
+ "B14B-XH-A": {
+  "part": "B14B-XH-A(LF)(SN)",
+  "document": "JST XH connector catalogue, top entry PC board layout",
+  "page": "2, 5",
+  "checked": "2027-01-01",
+  "compare": "leads",
+  "note": "JST gives holes, no pad sizes; seen from the top with the two latch slots at the bottom, circuit 1 is on the right",
+  "pads": [
+   ["1", 16.25, 0],
+   ["2", 13.75, 0],
+   ["3", 11.25, 0],
+   ["4", 8.75, 0],
+   ["5", 6.25, 0],
+   ["6", 3.75, 0],
+   ["7", 1.25, 0],
+   ["8", -1.25, 0],
+   ["9", -3.75, 0],
+   ["10", -6.25, 0],
+   ["11", -8.75, 0],
+   ["12", -11.25, 0],
+   ["13", -13.75, 0],
+   ["14", -16.25, 0]
+  ]
+ },
+ "B15B-XH-A": {
+  "part": "B15B-XH-A(LF)(SN)",
+  "document": "JST XH connector catalogue, top entry PC board layout",
+  "page": "2, 5",
+  "checked": "2027-01-01",
+  "compare": "leads",
+  "note": "JST gives holes, no pad sizes; seen from the top with the two latch slots at the bottom, circuit 1 is on the right",
+  "pads": [
+   ["1", 17.5, 0],
+   ["2", 15, 0],
+   ["3", 12.5, 0],
+   ["4", 10, 0],
+   ["5", 7.5, 0],
+   ["6", 5, 0],
+   ["7", 2.5, 0],
+   ["8", 0, 0],
+   ["9", -2.5, 0],
+   ["10", -5, 0],
+   ["11", -7.5, 0],
+   ["12", -10, 0],
+   ["13", -12.5, 0],
+   ["14", -15, 0],
+   ["15", -17.5, 0]
+  ]
+ },
+ "B16B-XH-A": {
+  "part": "B16B-XH-A(LF)(SN)",
+  "document": "JST XH connector catalogue, top entry PC board layout",
+  "page": "2, 5",
+  "checked": "2027-01-01",
+  "compare": "leads",
+  "note": "JST gives holes, no pad sizes; seen from the top with the two latch slots at the bottom, circuit 1 is on the right",
+  "pads": [
+   ["1", 18.75, 0],
+   ["2", 16.25, 0],
+   ["3", 13.75, 0],
+   ["4", 11.25, 0],
+   ["5", 8.75, 0],
+   ["6", 6.25, 0],
+   ["7", 3.75, 0],
+   ["8", 1.25, 0],
+   ["9", -1.25, 0],
+   ["10", -3.75, 0],
+   ["11", -6.25, 0],
+   ["12", -8.75, 0],
+   ["13", -11.25, 0],
+   ["14", -13.75, 0],
+   ["15", -16.25, 0],
+   ["16", -18.75, 0]
+  ]
+ },
+ "B20B-XH-A": {
+  "part": "B20B-XH-A(LF)(SN)",
+  "document": "JST XH connector catalogue, top entry PC board layout",
+  "page": "2, 5",
+  "checked": "2027-01-01",
+  "compare": "leads",
+  "note": "JST gives holes, no pad sizes; seen from the top with the two latch slots at the bottom, circuit 1 is on the right",
+  "pads": [
+   ["1", 23.75, 0],
+   ["2", 21.25, 0],
+   ["3", 18.75, 0],
+   ["4", 16.25, 0],
+   ["5", 13.75, 0],
+   ["6", 11.25, 0],
+   ["7", 8.75, 0],
+   ["8", 6.25, 0],
+   ["9", 3.75, 0],
+   ["10", 1.25, 0],
+   ["11", -1.25, 0],
+   ["12", -3.75, 0],
+   ["13", -6.25, 0],
+   ["14", -8.75, 0],
+   ["15", -11.25, 0],
+   ["16", -13.75, 0],
+   ["17", -16.25, 0],
+   ["18", -18.75, 0],
+   ["19", -21.25, 0],
+   ["20", -23.75, 0]
+  ]
+ },
+ "S2B-XH-A": {
+  "part": "S2B-XH-A(LF)(SN)",
+  "document": "JST XH connector catalogue, side entry PC board layout",
+  "page": "2, 5",
+  "checked": "2027-01-01",
+  "compare": "leads",
+  "note": "JST gives holes, no pad sizes; seen from the top with the cable entry at the top, circuit 1 is on the right",
+  "pads": [
+   ["1", 1.25, 0],
+   ["2", -1.25, 0]
+  ]
+ },
+ "S3B-XH-A": {
+  "part": "S3B-XH-A(LF)(SN)",
+  "document": "JST XH connector catalogue, side entry PC board layout",
+  "page": "2, 5",
+  "checked": "2027-01-01",
+  "compare": "leads",
+  "note": "JST gives holes, no pad sizes; seen from the top with the cable entry at the top, circuit 1 is on the right",
+  "pads": [
+   ["1", 2.5, 0],
+   ["2", 0, 0],
+   ["3", -2.5, 0]
+  ]
+ },
+ "S4B-XH-A": {
+  "part": "S4B-XH-A(LF)(SN)",
+  "document": "JST XH connector catalogue, side entry PC board layout",
+  "page": "2, 5",
+  "checked": "2027-01-01",
+  "compare": "leads",
+  "note": "JST gives holes, no pad sizes; seen from the top with the cable entry at the top, circuit 1 is on the right",
+  "pads": [
+   ["1", 3.75, 0],
+   ["2", 1.25, 0],
+   ["3", -1.25, 0],
+   ["4", -3.75, 0]
+  ]
+ },
+ "S5B-XH-A": {
+  "part": "S5B-XH-A(LF)(SN)",
+  "document": "JST XH connector catalogue, side entry PC board layout",
+  "page": "2, 5",
+  "checked": "2027-01-01",
+  "compare": "leads",
+  "note": "JST gives holes, no pad sizes; seen from the top with the cable entry at the top, circuit 1 is on the right",
+  "pads": [
+   ["1", 5, 0],
+   ["2", 2.5, 0],
+   ["3", 0, 0],
+   ["4", -2.5, 0],
+   ["5", -5, 0]
+  ]
+ },
+ "S6B-XH-A": {
+  "part": "S6B-XH-A(LF)(SN)",
+  "document": "JST XH connector catalogue, side entry PC board layout",
+  "page": "2, 5",
+  "checked": "2027-01-01",
+  "compare": "leads",
+  "note": "JST gives holes, no pad sizes; seen from the top with the cable entry at the top, circuit 1 is on the right",
+  "pads": [
+   ["1", 6.25, 0],
+   ["2", 3.75, 0],
+   ["3", 1.25, 0],
+   ["4", -1.25, 0],
+   ["5", -3.75, 0],
+   ["6", -6.25, 0]
+  ]
+ },
+ "S7B-XH-A": {
+  "part": "S7B-XH-A(LF)(SN)",
+  "document": "JST XH connector catalogue, side entry PC board layout",
+  "page": "2, 5",
+  "checked": "2027-01-01",
+  "compare": "leads",
+  "note": "JST gives holes, no pad sizes; seen from the top with the cable entry at the top, circuit 1 is on the right",
+  "pads": [
+   ["1", 7.5, 0],
+   ["2", 5, 0],
+   ["3", 2.5, 0],
+   ["4", 0, 0],
+   ["5", -2.5, 0],
+   ["6", -5, 0],
+   ["7", -7.5, 0]
+  ]
+ },
+ "S8B-XH-A": {
+  "part": "S8B-XH-A(LF)(SN)",
+  "document": "JST XH connector catalogue, side entry PC board layout",
+  "page": "2, 5",
+  "checked": "2027-01-01",
+  "compare": "leads",
+  "note": "JST gives holes, no pad sizes; seen from the top with the cable entry at the top, circuit 1 is on the right",
+  "pads": [
+   ["1", 8.75, 0],
+   ["2", 6.25, 0],
+   ["3", 3.75, 0],
+   ["4", 1.25, 0],
+   ["5", -1.25, 0],
+   ["6", -3.75, 0],
+   ["7", -6.25, 0],
+   ["8", -8.75, 0]
+  ]
+ },
+ "S9B-XH-A": {
+  "part": "S9B-XH-A(LF)(SN)",
+  "document": "JST XH connector catalogue, side entry PC board layout",
+  "page": "2, 5",
+  "checked": "2027-01-01",
+  "compare": "leads",
+  "note": "JST gives holes, no pad sizes; seen from the top with the cable entry at the top, circuit 1 is on the right",
+  "pads": [
+   ["1", 10, 0],
+   ["2", 7.5, 0],
+   ["3", 5, 0],
+   ["4", 2.5, 0],
+   ["5", 0, 0],
+   ["6", -2.5, 0],
+   ["7", -5, 0],
+   ["8", -7.5, 0],
+   ["9", -10, 0]
+  ]
+ },
+ "S10B-XH-A": {
+  "part": "S10B-XH-A(LF)(SN)",
+  "document": "JST XH connector catalogue, side entry PC board layout",
+  "page": "2, 5",
+  "checked": "2027-01-01",
+  "compare": "leads",
+  "note": "JST gives holes, no pad sizes; seen from the top with the cable entry at the top, circuit 1 is on the right",
+  "pads": [
+   ["1", 11.25, 0],
+   ["2", 8.75, 0],
+   ["3", 6.25, 0],
+   ["4", 3.75, 0],
+   ["5", 1.25, 0],
+   ["6", -1.25, 0],
+   ["7", -3.75, 0],
+   ["8", -6.25, 0],
+   ["9", -8.75, 0],
+   ["10", -11.25, 0]
+  ]
+ },
+ "S11B-XH-A": {
+  "part": "S11B-XH-A(LF)(SN)",
+  "document": "JST XH connector catalogue, side entry PC board layout",
+  "page": "2, 5",
+  "checked": "2027-01-01",
+  "compare": "leads",
+  "note": "JST gives holes, no pad sizes; seen from the top with the cable entry at the top, circuit 1 is on the right",
+  "pads": [
+   ["1", 12.5, 0],
+   ["2", 10, 0],
+   ["3", 7.5, 0],
+   ["4", 5, 0],
+   ["5", 2.5, 0],
+   ["6", 0, 0],
+   ["7", -2.5, 0],
+   ["8", -5, 0],
+   ["9", -7.5, 0],
+   ["10", -10, 0],
+   ["11", -12.5, 0]
+  ]
+ },
+ "S12B-XH-A": {
+  "part": "S12B-XH-A(LF)(SN)",
+  "document": "JST XH connector catalogue, side entry PC board layout",
+  "page": "2, 5",
+  "checked": "2027-01-01",
+  "compare": "leads",
+  "note": "JST gives holes, no pad sizes; seen from the top with the cable entry at the top, circuit 1 is on the right",
+  "pads": [
+   ["1", 13.75, 0],
+   ["2", 11.25, 0],
+   ["3", 8.75, 0],
+   ["4", 6.25, 0],
+   ["5", 3.75, 0],
+   ["6", 1.25, 0],
+   ["7", -1.25, 0],
+   ["8", -3.75, 0],
+   ["9", -6.25, 0],
+   ["10", -8.75, 0],
+   ["11", -11.25, 0],
+   ["12", -13.75, 0]
+  ]
+ },
+ "S13B-XH-A": {
+  "part": "S13B-XH-A(LF)(SN)",
+  "document": "JST XH connector catalogue, side entry PC board layout",
+  "page": "2, 5",
+  "checked": "2027-01-01",
+  "compare": "leads",
+  "note": "JST gives holes, no pad sizes; seen from the top with the cable entry at the top, circuit 1 is on the right",
+  "pads": [
+   ["1", 15, 0],
+   ["2", 12.5, 0],
+   ["3", 10, 0],
+   ["4", 7.5, 0],
+   ["5", 5, 0],
+   ["6", 2.5, 0],
+   ["7", 0, 0],
+   ["8", -2.5, 0],
+   ["9", -5, 0],
+   ["10", -7.5, 0],
+   ["11", -10, 0],
+   ["12", -12.5, 0],
+   ["13", -15, 0]
+  ]
+ },
+ "S14B-XH-A": {
+  "part": "S14B-XH-A(LF)(SN)",
+  "document": "JST XH connector catalogue, side entry PC board layout",
+  "page": "2, 5",
+  "checked": "2027-01-01",
+  "compare": "leads",
+  "note": "JST gives holes, no pad sizes; seen from the top with the cable entry at the top, circuit 1 is on the right",
+  "pads": [
+   ["1", 16.25, 0],
+   ["2", 13.75, 0],
+   ["3", 11.25, 0],
+   ["4", 8.75, 0],
+   ["5", 6.25, 0],
+   ["6", 3.75, 0],
+   ["7", 1.25, 0],
+   ["8", -1.25, 0],
+   ["9", -3.75, 0],
+   ["10", -6.25, 0],
+   ["11", -8.75, 0],
+   ["12", -11.25, 0],
+   ["13", -13.75, 0],
+   ["14", -16.25, 0]
+  ]
+ },
+ "S15B-XH-A": {
+  "part": "S15B-XH-A(LF)(SN)",
+  "document": "JST XH connector catalogue, side entry PC board layout",
+  "page": "2, 5",
+  "checked": "2027-01-01",
+  "compare": "leads",
+  "note": "JST gives holes, no pad sizes; seen from the top with the cable entry at the top, circuit 1 is on the right",
+  "pads": [
+   ["1", 17.5, 0],
+   ["2", 15, 0],
+   ["3", 12.5, 0],
+   ["4", 10, 0],
+   ["5", 7.5, 0],
+   ["6", 5, 0],
+   ["7", 2.5, 0],
+   ["8", 0, 0],
+   ["9", -2.5, 0],
+   ["10", -5, 0],
+   ["11", -7.5, 0],
+   ["12", -10, 0],
+   ["13", -12.5, 0],
+   ["14", -15, 0],
+   ["15", -17.5, 0]
+  ]
+ },
+ "S16B-XH-A": {
+  "part": "S16B-XH-A(LF)(SN)",
+  "document": "JST XH connector catalogue, side entry PC board layout",
+  "page": "2, 5",
+  "checked": "2027-01-01",
+  "compare": "leads",
+  "note": "JST gives holes, no pad sizes; seen from the top with the cable entry at the top, circuit 1 is on the right",
+  "pads": [
+   ["1", 18.75, 0],
+   ["2", 16.25, 0],
+   ["3", 13.75, 0],
+   ["4", 11.25, 0],
+   ["5", 8.75, 0],
+   ["6", 6.25, 0],
+   ["7", 3.75, 0],
+   ["8", 1.25, 0],
+   ["9", -1.25, 0],
+   ["10", -3.75, 0],
+   ["11", -6.25, 0],
+   ["12", -8.75, 0],
+   ["13", -11.25, 0],
+   ["14", -13.75, 0],
+   ["15", -16.25, 0],
+   ["16", -18.75, 0]
+  ]
+ },
  "SM04B-SRSS-TB": {
   "part": "SM04B-SRSS-TB(LF)(SN)",
   "document": "JST SH connector catalogue, side entry PC board layout",
